@@ -6,7 +6,21 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1DFC5E84CF5B394D3C0BA5AE /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587BC6328FA3DCAEAA0AB1FF /* AppConstants.swift */; };
+		9DF813778FA6EE310D8DE072 /* PrayerAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D04AC99404022ECE3BAADCA /* PrayerAttributes.swift */; };
+		C8FD1A52F8CF75C802B591D7 /* MosqueTranslationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 015485A2D0CF2C10DCED0E22 /* MosqueTranslationService.swift */; };
+		D1AAAA0D2F5C9A0000400512 /* HudarineWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D1AAAA012F5C9A0000400512 /* HudarineWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
+		D1AAAA0A2F5C9A0000400512 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F18218142F5C89AD00400512 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D1AAAA062F5C9A0000400512;
+			remoteInfo = HudarineWidgetExtension;
+		};
 		F182182C2F5C89AF00400512 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = F18218142F5C89AD00400512 /* Project object */;
@@ -23,15 +37,54 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		D1AAAA0C2F5C9A0000400512 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D1AAAA0D2F5C9A0000400512 /* HudarineWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		015485A2D0CF2C10DCED0E22 /* MosqueTranslationService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MosqueTranslationService.swift; path = Hudarine/Core/MosqueTranslationService.swift; sourceTree = "<group>"; };
+		2D04AC99404022ECE3BAADCA /* PrayerAttributes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PrayerAttributes.swift; path = Hudarine/Core/PrayerAttributes.swift; sourceTree = "<group>"; };
+		587BC6328FA3DCAEAA0AB1FF /* AppConstants.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppConstants.swift; path = Hudarine/Core/AppConstants.swift; sourceTree = "<group>"; };
+		D1AAAA012F5C9A0000400512 /* HudarineWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HudarineWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		F182181C2F5C89AD00400512 /* Hudarine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hudarine.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F182182B2F5C89AF00400512 /* HudarineTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HudarineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F18218352F5C89AF00400512 /* HudarineUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HudarineUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F18218852F5C8C9700400512 /* Hudarine.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = Hudarine.xcodeproj; sourceTree = "<group>"; };
+		F1D204952F62DB8100871127 /* HudarineWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HudarineWidgetExtension.entitlements; sourceTree = "<group>"; };
+		F1D204962F62DC2F00871127 /* HudarineWidgetExtension-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "HudarineWidgetExtension-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F1D2054C2F634F7600871127 /* Exceptions for "Hudarine" folder in "Hudarine" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F182181B2F5C89AD00400512 /* Hudarine */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		D1AAAA022F5C9A0000400512 /* HudarineWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HudarineWidget;
+			sourceTree = "<group>";
+		};
 		F182181E2F5C89AD00400512 /* Hudarine */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F1D2054C2F634F7600871127 /* Exceptions for "Hudarine" folder in "Hudarine" target */,
+			);
 			path = Hudarine;
 			sourceTree = "<group>";
 		};
@@ -48,6 +101,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		D1AAAA032F5C9A0000400512 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F18218192F5C89AD00400512 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -75,10 +135,17 @@
 		F18218132F5C89AD00400512 = {
 			isa = PBXGroup;
 			children = (
+				F1D204962F62DC2F00871127 /* HudarineWidgetExtension-Info.plist */,
+				F1D204952F62DB8100871127 /* HudarineWidgetExtension.entitlements */,
+				F18218852F5C8C9700400512 /* Hudarine.xcodeproj */,
 				F182181E2F5C89AD00400512 /* Hudarine */,
+				D1AAAA022F5C9A0000400512 /* HudarineWidget */,
 				F182182E2F5C89AF00400512 /* HudarineTests */,
 				F18218382F5C89AF00400512 /* HudarineUITests */,
 				F182181D2F5C89AD00400512 /* Products */,
+				587BC6328FA3DCAEAA0AB1FF /* AppConstants.swift */,
+				015485A2D0CF2C10DCED0E22 /* MosqueTranslationService.swift */,
+				2D04AC99404022ECE3BAADCA /* PrayerAttributes.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -88,6 +155,14 @@
 				F182181C2F5C89AD00400512 /* Hudarine.app */,
 				F182182B2F5C89AF00400512 /* HudarineTests.xctest */,
 				F18218352F5C89AF00400512 /* HudarineUITests.xctest */,
+				D1AAAA012F5C9A0000400512 /* HudarineWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F18218862F5C8C9700400512 /* Products */ = {
+			isa = PBXGroup;
+			children = (
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,6 +170,26 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		D1AAAA062F5C9A0000400512 /* HudarineWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1AAAA092F5C9A0000400512 /* Build configuration list for PBXNativeTarget "HudarineWidgetExtension" */;
+			buildPhases = (
+				D1AAAA052F5C9A0000400512 /* Sources */,
+				D1AAAA032F5C9A0000400512 /* Frameworks */,
+				D1AAAA042F5C9A0000400512 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D1AAAA022F5C9A0000400512 /* HudarineWidget */,
+			);
+			name = HudarineWidgetExtension;
+			productName = HudarineWidgetExtension;
+			productReference = D1AAAA012F5C9A0000400512 /* HudarineWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		F182181B2F5C89AD00400512 /* Hudarine */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = F182183F2F5C89AF00400512 /* Build configuration list for PBXNativeTarget "Hudarine" */;
@@ -102,17 +197,17 @@
 				F18218182F5C89AD00400512 /* Sources */,
 				F18218192F5C89AD00400512 /* Frameworks */,
 				F182181A2F5C89AD00400512 /* Resources */,
+				D1AAAA0C2F5C9A0000400512 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				D1AAAA0B2F5C9A0000400512 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				F182181E2F5C89AD00400512 /* Hudarine */,
 			);
 			name = Hudarine;
-			packageProductDependencies = (
-			);
 			productName = Hudarine;
 			productReference = F182181C2F5C89AD00400512 /* Hudarine.app */;
 			productType = "com.apple.product-type.application";
@@ -134,8 +229,6 @@
 				F182182E2F5C89AF00400512 /* HudarineTests */,
 			);
 			name = HudarineTests;
-			packageProductDependencies = (
-			);
 			productName = HudarineTests;
 			productReference = F182182B2F5C89AF00400512 /* HudarineTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -157,8 +250,6 @@
 				F18218382F5C89AF00400512 /* HudarineUITests */,
 			);
 			name = HudarineUITests;
-			packageProductDependencies = (
-			);
 			productName = HudarineUITests;
 			productReference = F18218352F5C89AF00400512 /* HudarineUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -173,6 +264,9 @@
 				LastSwiftUpdateCheck = 2630;
 				LastUpgradeCheck = 2630;
 				TargetAttributes = {
+					D1AAAA062F5C9A0000400512 = {
+						CreatedOnToolsVersion = 26.3;
+					};
 					F182181B2F5C89AD00400512 = {
 						CreatedOnToolsVersion = 26.3;
 					};
@@ -198,16 +292,30 @@
 			preferredProjectObjectVersion = 77;
 			productRefGroup = F182181D2F5C89AD00400512 /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = F18218862F5C8C9700400512 /* Products */;
+					ProjectRef = F18218852F5C8C9700400512 /* Hudarine.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				F182181B2F5C89AD00400512 /* Hudarine */,
 				F182182A2F5C89AF00400512 /* HudarineTests */,
 				F18218342F5C89AF00400512 /* HudarineUITests */,
+				D1AAAA062F5C9A0000400512 /* HudarineWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		D1AAAA042F5C9A0000400512 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F182181A2F5C89AD00400512 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -232,6 +340,16 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		D1AAAA052F5C9A0000400512 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1DFC5E84CF5B394D3C0BA5AE /* AppConstants.swift in Sources */,
+				C8FD1A52F8CF75C802B591D7 /* MosqueTranslationService.swift in Sources */,
+				9DF813778FA6EE310D8DE072 /* PrayerAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F18218182F5C89AD00400512 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -256,6 +374,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		D1AAAA0B2F5C9A0000400512 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D1AAAA062F5C9A0000400512 /* HudarineWidgetExtension */;
+			targetProxy = D1AAAA0A2F5C9A0000400512 /* PBXContainerItemProxy */;
+		};
 		F182182D2F5C89AF00400512 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = F182181B2F5C89AD00400512 /* Hudarine */;
@@ -269,6 +392,68 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		D1AAAA072F5C9A0000400512 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = HudarineWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 25FS3X3RCW;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "HudarineWidgetExtension-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = HudarineWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yns.Hudarine.HudarineWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D1AAAA082F5C9A0000400512 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = HudarineWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 25FS3X3RCW;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "HudarineWidgetExtension-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = HudarineWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yns.Hudarine.HudarineWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		F182183D2F5C89AF00400512 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -395,11 +580,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Hudarine/Hudarine.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 25FS3X3RCW;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Hudarine/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Hudarine needs your location to accurately calculate the direction of the Qibla.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Hudarine needs access to device motion to provide a smooth compass experience.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -427,11 +616,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Hudarine/Hudarine.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 25FS3X3RCW;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Hudarine/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Hudarine needs your location to accurately calculate the direction of the Qibla.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Hudarine needs access to device motion to provide a smooth compass experience.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -541,6 +734,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		D1AAAA092F5C9A0000400512 /* Build configuration list for PBXNativeTarget "HudarineWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D1AAAA072F5C9A0000400512 /* Debug */,
+				D1AAAA082F5C9A0000400512 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		F18218172F5C89AD00400512 /* Build configuration list for PBXProject "Hudarine" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

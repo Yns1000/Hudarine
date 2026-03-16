@@ -1,6 +1,7 @@
 {
   "images" : [
     {
+      "filename" : "IMG_580D2BE267CA-1.jpeg",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -12,6 +13,7 @@
           "value" : "dark"
         }
       ],
+      "filename" : "IMG_C9FCF7033AD4-1.jpeg",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -23,6 +25,7 @@
           "value" : "tinted"
         }
       ],
+      "filename" : "IMG_AF7E6924F27D-1.jpeg",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"

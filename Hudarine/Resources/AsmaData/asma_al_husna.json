@@ -1,0 +1,893 @@
+[
+  {
+    "number": 1,
+    "name": "الرَّحْمَنُ",
+    "transliteration": "Ar Rahmaan",
+    "en": {
+      "meaning": "The Beneficent"
+    },
+    "audioFile": "asma_1.mp3"
+  },
+  {
+    "number": 2,
+    "name": "الرَّحِيمُ",
+    "transliteration": "Ar Raheem",
+    "en": {
+      "meaning": "The Merciful"
+    },
+    "audioFile": "asma_2.mp3"
+  },
+  {
+    "number": 3,
+    "name": "الْمَلِكُ",
+    "transliteration": "Al Malik",
+    "en": {
+      "meaning": "The King / Eternal Lord"
+    },
+    "audioFile": "asma_3.mp3"
+  },
+  {
+    "number": 4,
+    "name": "الْقُدُّوسُ",
+    "transliteration": "Al Quddus",
+    "en": {
+      "meaning": "The Purest"
+    },
+    "audioFile": "asma_4.mp3"
+  },
+  {
+    "number": 5,
+    "name": "السَّلاَمُ",
+    "transliteration": "As Salaam",
+    "en": {
+      "meaning": "The Source of Peace"
+    },
+    "audioFile": "asma_5.mp3"
+  },
+  {
+    "number": 6,
+    "name": "الْمُؤْمِنُ",
+    "transliteration": "Al Mu'min",
+    "en": {
+      "meaning": "The inspirer of faith"
+    },
+    "audioFile": "asma_6.mp3"
+  },
+  {
+    "number": 7,
+    "name": "الْمُهَيْمِنُ",
+    "transliteration": "Al Muhaymin",
+    "en": {
+      "meaning": "The Guardian"
+    },
+    "audioFile": "asma_7.mp3"
+  },
+  {
+    "number": 8,
+    "name": "الْعَزِيزُ",
+    "transliteration": "Al Azeez",
+    "en": {
+      "meaning": "The Precious / The Most Mighty"
+    },
+    "audioFile": "asma_8.mp3"
+  },
+  {
+    "number": 9,
+    "name": "الْجَبَّارُ",
+    "transliteration": "Al Jabbaar",
+    "en": {
+      "meaning": "The Compeller"
+    },
+    "audioFile": "asma_9.mp3"
+  },
+  {
+    "number": 10,
+    "name": "الْمُتَكَبِّرُ",
+    "transliteration": "Al Mutakabbir",
+    "en": {
+      "meaning": "The Greatest"
+    },
+    "audioFile": "asma_10.mp3"
+  },
+  {
+    "number": 11,
+    "name": "الْخَالِقُ",
+    "transliteration": "Al Khaaliq",
+    "en": {
+      "meaning": "The Creator"
+    },
+    "audioFile": "asma_11.mp3"
+  },
+  {
+    "number": 12,
+    "name": "الْبَارِئُ",
+    "transliteration": "Al Baari",
+    "en": {
+      "meaning": "The Maker of Order"
+    },
+    "audioFile": "asma_12.mp3"
+  },
+  {
+    "number": 13,
+    "name": "الْمُصَوِّرُ",
+    "transliteration": "Al Musawwir",
+    "en": {
+      "meaning": "The Shaper of Beauty"
+    },
+    "audioFile": "asma_13.mp3"
+  },
+  {
+    "number": 14,
+    "name": "الْغَفَّارُ",
+    "transliteration": "Al Ghaffaar",
+    "en": {
+      "meaning": "The Forgiving"
+    },
+    "audioFile": "asma_14.mp3"
+  },
+  {
+    "number": 15,
+    "name": "الْقَهَّارُ",
+    "transliteration": "Al Qahhaar",
+    "en": {
+      "meaning": "The Subduer"
+    },
+    "audioFile": "asma_15.mp3"
+  },
+  {
+    "number": 16,
+    "name": "الْوَهَّابُ",
+    "transliteration": "Al Wahhaab",
+    "en": {
+      "meaning": "The Giver of All"
+    },
+    "audioFile": "asma_16.mp3"
+  },
+  {
+    "number": 17,
+    "name": "الرَّزَّاقُ",
+    "transliteration": "Ar Razzaaq",
+    "en": {
+      "meaning": "The Sustainer"
+    },
+    "audioFile": "asma_17.mp3"
+  },
+  {
+    "number": 18,
+    "name": "الْفَتَّاحُ",
+    "transliteration": "Al Fattaah",
+    "en": {
+      "meaning": "The Opener"
+    },
+    "audioFile": "asma_18.mp3"
+  },
+  {
+    "number": 19,
+    "name": "اَلْعَلِيْمُ",
+    "transliteration": "Al 'Aleem",
+    "en": {
+      "meaning": "The Knower of all"
+    },
+    "audioFile": "asma_19.mp3"
+  },
+  {
+    "number": 20,
+    "name": "الْقَابِضُ",
+    "transliteration": "Al Qaabid",
+    "en": {
+      "meaning": "The Constrictor"
+    },
+    "audioFile": "asma_20.mp3"
+  },
+  {
+    "number": 21,
+    "name": "الْبَاسِطُ",
+    "transliteration": "Al Baasit",
+    "en": {
+      "meaning": "The Reliever"
+    },
+    "audioFile": "asma_21.mp3"
+  },
+  {
+    "number": 22,
+    "name": "الْخَافِضُ",
+    "transliteration": "Al Khaafid",
+    "en": {
+      "meaning": "The Abaser"
+    },
+    "audioFile": "asma_22.mp3"
+  },
+  {
+    "number": 23,
+    "name": "الرَّافِعُ",
+    "transliteration": "Ar Raafi'",
+    "en": {
+      "meaning": "The Exalter"
+    },
+    "audioFile": "asma_23.mp3"
+  },
+  {
+    "number": 24,
+    "name": "الْمُعِزُّ",
+    "transliteration": "Al Mu'iz",
+    "en": {
+      "meaning": "The Bestower of Honour"
+    },
+    "audioFile": "asma_24.mp3"
+  },
+  {
+    "number": 25,
+    "name": "المُذِلُّ",
+    "transliteration": "Al Mudhil",
+    "en": {
+      "meaning": "The Humiliator"
+    },
+    "audioFile": "asma_25.mp3"
+  },
+  {
+    "number": 26,
+    "name": "السَّمِيعُ",
+    "transliteration": "As Samee'",
+    "en": {
+      "meaning": "The Hearer of all"
+    },
+    "audioFile": "asma_26.mp3"
+  },
+  {
+    "number": 27,
+    "name": "الْبَصِيرُ",
+    "transliteration": "Al Baseer",
+    "en": {
+      "meaning": "The Seer of all"
+    },
+    "audioFile": "asma_27.mp3"
+  },
+  {
+    "number": 28,
+    "name": "الْحَكَمُ",
+    "transliteration": "Al Hakam",
+    "en": {
+      "meaning": "The Judge"
+    },
+    "audioFile": "asma_28.mp3"
+  },
+  {
+    "number": 29,
+    "name": "الْعَدْلُ",
+    "transliteration": "Al 'Adl",
+    "en": {
+      "meaning": "The Just"
+    },
+    "audioFile": "asma_29.mp3"
+  },
+  {
+    "number": 30,
+    "name": "اللَّطِيفُ",
+    "transliteration": "Al Lateef",
+    "en": {
+      "meaning": "The Subtle One"
+    },
+    "audioFile": "asma_30.mp3"
+  },
+  {
+    "number": 31,
+    "name": "الْخَبِيرُ",
+    "transliteration": "Al Khabeer",
+    "en": {
+      "meaning": "The All Aware"
+    },
+    "audioFile": "asma_31.mp3"
+  },
+  {
+    "number": 32,
+    "name": "الْحَلِيمُ",
+    "transliteration": "Al Haleem",
+    "en": {
+      "meaning": "The Forebearing"
+    },
+    "audioFile": "asma_32.mp3"
+  },
+  {
+    "number": 33,
+    "name": "الْعَظِيمُ",
+    "transliteration": "Al 'Azeem",
+    "en": {
+      "meaning": "The Maginificent"
+    },
+    "audioFile": "asma_33.mp3"
+  },
+  {
+    "number": 34,
+    "name": "الْغَفُورُ",
+    "transliteration": "Al Ghafoor",
+    "en": {
+      "meaning": "The Great Forgiver"
+    },
+    "audioFile": "asma_34.mp3"
+  },
+  {
+    "number": 35,
+    "name": "الشَّكُورُ",
+    "transliteration": "Ash Shakoor",
+    "en": {
+      "meaning": "The Rewarder of Thankfulness"
+    },
+    "audioFile": "asma_35.mp3"
+  },
+  {
+    "number": 36,
+    "name": "الْعَلِيُّ",
+    "transliteration": "Al 'Aliyy",
+    "en": {
+      "meaning": "The Highest"
+    },
+    "audioFile": "asma_36.mp3"
+  },
+  {
+    "number": 37,
+    "name": "الْكَبِيرُ",
+    "transliteration": "Al Kabeer",
+    "en": {
+      "meaning": "The Greatest"
+    },
+    "audioFile": "asma_37.mp3"
+  },
+  {
+    "number": 38,
+    "name": "الْحَفِيظُ",
+    "transliteration": "Al Hafeez",
+    "en": {
+      "meaning": "The Preserver"
+    },
+    "audioFile": "asma_38.mp3"
+  },
+  {
+    "number": 39,
+    "name": "المُقيِت",
+    "transliteration": "Al Muqeet",
+    "en": {
+      "meaning": "The Nourisher"
+    },
+    "audioFile": "asma_39.mp3"
+  },
+  {
+    "number": 40,
+    "name": "الْحسِيبُ",
+    "transliteration": "Al Haseeb",
+    "en": {
+      "meaning": "The Reckoner"
+    },
+    "audioFile": "asma_40.mp3"
+  },
+  {
+    "number": 41,
+    "name": "الْجَلِيلُ",
+    "transliteration": "Al Jaleel",
+    "en": {
+      "meaning": "The Majestic"
+    },
+    "audioFile": "asma_41.mp3"
+  },
+  {
+    "number": 42,
+    "name": "الْكَرِيمُ",
+    "transliteration": "Al Kareem",
+    "en": {
+      "meaning": "The Generous"
+    },
+    "audioFile": "asma_42.mp3"
+  },
+  {
+    "number": 43,
+    "name": "الرَّقِيبُ",
+    "transliteration": "Ar Raqeeb",
+    "en": {
+      "meaning": "The Watchful One"
+    },
+    "audioFile": "asma_43.mp3"
+  },
+  {
+    "number": 44,
+    "name": "الْمُجِيبُ",
+    "transliteration": "Al Mujeeb ",
+    "en": {
+      "meaning": "The Responder to Prayer"
+    },
+    "audioFile": "asma_44.mp3"
+  },
+  {
+    "number": 45,
+    "name": "الْوَاسِعُ",
+    "transliteration": "Al Waasi'",
+    "en": {
+      "meaning": "The All Comprehending"
+    },
+    "audioFile": "asma_45.mp3"
+  },
+  {
+    "number": 46,
+    "name": "الْحَكِيمُ",
+    "transliteration": "Al Hakeem",
+    "en": {
+      "meaning": "The Perfectly Wise"
+    },
+    "audioFile": "asma_46.mp3"
+  },
+  {
+    "number": 47,
+    "name": "الْوَدُودُ",
+    "transliteration": "Al Wudood",
+    "en": {
+      "meaning": "The Loving One"
+    },
+    "audioFile": "asma_47.mp3"
+  },
+  {
+    "number": 48,
+    "name": "الْمَجِيدُ",
+    "transliteration": "Al Majeed",
+    "en": {
+      "meaning": "The Most Glorious One"
+    },
+    "audioFile": "asma_48.mp3"
+  },
+  {
+    "number": 49,
+    "name": "الْبَاعِثُ",
+    "transliteration": "Al Baa'ith",
+    "en": {
+      "meaning": "The Resurrector"
+    },
+    "audioFile": "asma_49.mp3"
+  },
+  {
+    "number": 50,
+    "name": "الشَّهِيدُ",
+    "transliteration": "Ash Shaheed",
+    "en": {
+      "meaning": "The Witness"
+    },
+    "audioFile": "asma_50.mp3"
+  },
+  {
+    "number": 51,
+    "name": "الْحَقُّ",
+    "transliteration": "Al Haqq",
+    "en": {
+      "meaning": "The Truth"
+    },
+    "audioFile": "asma_51.mp3"
+  },
+  {
+    "number": 52,
+    "name": "الْوَكِيلُ",
+    "transliteration": "Al Wakeel",
+    "en": {
+      "meaning": "The Trustee"
+    },
+    "audioFile": "asma_52.mp3"
+  },
+  {
+    "number": 53,
+    "name": "الْقَوِيُّ",
+    "transliteration": "Al Qawiyy",
+    "en": {
+      "meaning": "The Possessor of all strength"
+    },
+    "audioFile": "asma_53.mp3"
+  },
+  {
+    "number": 54,
+    "name": "الْمَتِينُ",
+    "transliteration": "Al Mateen",
+    "en": {
+      "meaning": "The Forceful"
+    },
+    "audioFile": "asma_54.mp3"
+  },
+  {
+    "number": 55,
+    "name": "الْوَلِيُّ",
+    "transliteration": "Al Waliyy",
+    "en": {
+      "meaning": "The Protector"
+    },
+    "audioFile": "asma_55.mp3"
+  },
+  {
+    "number": 56,
+    "name": "الْحَمِيدُ",
+    "transliteration": "Al Hameed",
+    "en": {
+      "meaning": "The Praised"
+    },
+    "audioFile": "asma_56.mp3"
+  },
+  {
+    "number": 57,
+    "name": "الْمُحْصِي",
+    "transliteration": "Al Muhsi",
+    "en": {
+      "meaning": "The Appraiser"
+    },
+    "audioFile": "asma_57.mp3"
+  },
+  {
+    "number": 58,
+    "name": "الْمُبْدِئُ",
+    "transliteration": "Al Mubdi",
+    "en": {
+      "meaning": "The Originator"
+    },
+    "audioFile": "asma_58.mp3"
+  },
+  {
+    "number": 59,
+    "name": "الْمُعِيدُ",
+    "transliteration": "Al Mu'eed",
+    "en": {
+      "meaning": "The Restorer"
+    },
+    "audioFile": "asma_59.mp3"
+  },
+  {
+    "number": 60,
+    "name": "الْمُحْيِي",
+    "transliteration": "Al Muhiy",
+    "en": {
+      "meaning": "The Giver of life"
+    },
+    "audioFile": "asma_60.mp3"
+  },
+  {
+    "number": 61,
+    "name": "اَلْمُمِيتُ",
+    "transliteration": "Al Mumeet",
+    "en": {
+      "meaning": "The Taker of life"
+    },
+    "audioFile": "asma_61.mp3"
+  },
+  {
+    "number": 62,
+    "name": "الْحَيُّ",
+    "transliteration": "Al Haiyy",
+    "en": {
+      "meaning": "The Ever Living"
+    },
+    "audioFile": "asma_62.mp3"
+  },
+  {
+    "number": 63,
+    "name": "الْقَيُّومُ",
+    "transliteration": "Al Qayyoom",
+    "en": {
+      "meaning": "The Self Existing"
+    },
+    "audioFile": "asma_63.mp3"
+  },
+  {
+    "number": 64,
+    "name": "الْوَاجِدُ",
+    "transliteration": "Al Waajid",
+    "en": {
+      "meaning": "The Finder"
+    },
+    "audioFile": "asma_64.mp3"
+  },
+  {
+    "number": 65,
+    "name": "الْمَاجِدُ",
+    "transliteration": "Al Maajid",
+    "en": {
+      "meaning": "The Glorious"
+    },
+    "audioFile": "asma_65.mp3"
+  },
+  {
+    "number": 66,
+    "name": "الْواحِدُ",
+    "transliteration": "Al Waahid",
+    "en": {
+      "meaning": "The Only One"
+    },
+    "audioFile": "asma_66.mp3"
+  },
+  {
+    "number": 67,
+    "name": "اَلاَحَدُ",
+    "transliteration": "Al Ahad",
+    "en": {
+      "meaning": "The One"
+    },
+    "audioFile": "asma_67.mp3"
+  },
+  {
+    "number": 68,
+    "name": "الصَّمَدُ",
+    "transliteration": "As Samad",
+    "en": {
+      "meaning": "The Supreme Provider"
+    },
+    "audioFile": "asma_68.mp3"
+  },
+  {
+    "number": 69,
+    "name": "الْقَادِرُ",
+    "transliteration": "Al Qaadir",
+    "en": {
+      "meaning": "The Powerful"
+    },
+    "audioFile": "asma_69.mp3"
+  },
+  {
+    "number": 70,
+    "name": "الْمُقْتَدِرُ",
+    "transliteration": "Al Muqtadir",
+    "en": {
+      "meaning": "The Creator of all power"
+    },
+    "audioFile": "asma_70.mp3"
+  },
+  {
+    "number": 71,
+    "name": "الْمُقَدِّمُ",
+    "transliteration": "Al Muqaddim",
+    "en": {
+      "meaning": "The Expediter"
+    },
+    "audioFile": "asma_71.mp3"
+  },
+  {
+    "number": 72,
+    "name": "الْمُؤَخِّرُ",
+    "transliteration": "Al Mu’akhir",
+    "en": {
+      "meaning": "The Delayer"
+    },
+    "audioFile": "asma_72.mp3"
+  },
+  {
+    "number": 73,
+    "name": "الأوَّلُ",
+    "transliteration": "Al Awwal",
+    "en": {
+      "meaning": "The First"
+    },
+    "audioFile": "asma_73.mp3"
+  },
+  {
+    "number": 74,
+    "name": "الآخِرُ",
+    "transliteration": "Al Aakhir",
+    "en": {
+      "meaning": "The Last"
+    },
+    "audioFile": "asma_74.mp3"
+  },
+  {
+    "number": 75,
+    "name": "الظَّاهِرُ",
+    "transliteration": "Az Zaahir",
+    "en": {
+      "meaning": "The Manifest"
+    },
+    "audioFile": "asma_75.mp3"
+  },
+  {
+    "number": 76,
+    "name": "الْبَاطِنُ",
+    "transliteration": "Al Baatin",
+    "en": {
+      "meaning": "The Hidden"
+    },
+    "audioFile": "asma_76.mp3"
+  },
+  {
+    "number": 77,
+    "name": "الْوَالِي",
+    "transliteration": "Al Waali",
+    "en": {
+      "meaning": "The Governor"
+    },
+    "audioFile": "asma_77.mp3"
+  },
+  {
+    "number": 78,
+    "name": "الْمُتَعَالِي",
+    "transliteration": "Al Muta’ali",
+    "en": {
+      "meaning": "The Supreme One"
+    },
+    "audioFile": "asma_78.mp3"
+  },
+  {
+    "number": 79,
+    "name": "الْبَرُّ",
+    "transliteration": "Al Barr",
+    "en": {
+      "meaning": "The Doer of Good"
+    },
+    "audioFile": "asma_79.mp3"
+  },
+  {
+    "number": 80,
+    "name": "التَّوَابُ",
+    "transliteration": "At Tawwaab",
+    "en": {
+      "meaning": "The Guide to Repentence"
+    },
+    "audioFile": "asma_80.mp3"
+  },
+  {
+    "number": 81,
+    "name": "الْمُنْتَقِمُ",
+    "transliteration": "Al Muntaqim",
+    "en": {
+      "meaning": "The Avenger"
+    },
+    "audioFile": "asma_81.mp3"
+  },
+  {
+    "number": 82,
+    "name": "العَفُوُّ",
+    "transliteration": "Al Afuww",
+    "en": {
+      "meaning": "The Forgiver"
+    },
+    "audioFile": "asma_82.mp3"
+  },
+  {
+    "number": 83,
+    "name": "الرَّؤُوفُ",
+    "transliteration": "Ar Ra’oof",
+    "en": {
+      "meaning": "The Clement"
+    },
+    "audioFile": "asma_83.mp3"
+  },
+  {
+    "number": 84,
+    "name": "مَالِكُ الْمُلْكِ",
+    "transliteration": "Maalik Ul Mulk",
+    "en": {
+      "meaning": "The Owner / Soverign of All"
+    },
+    "audioFile": "asma_84.mp3"
+  },
+  {
+    "number": 85,
+    "name": "ذُوالْجَلاَلِ وَالإكْرَامِ",
+    "transliteration": "Dhu Al Jalaali Wa Al Ikraam",
+    "en": {
+      "meaning": "Possessor of Majesty and Bounty"
+    },
+    "audioFile": "asma_85.mp3"
+  },
+  {
+    "number": 86,
+    "name": "الْمُقْسِطُ",
+    "transliteration": "Al Muqsit",
+    "en": {
+      "meaning": "The Equitable One"
+    },
+    "audioFile": "asma_86.mp3"
+  },
+  {
+    "number": 87,
+    "name": "الْجَامِعُ",
+    "transliteration": "Al Jaami'",
+    "en": {
+      "meaning": "The Gatherer"
+    },
+    "audioFile": "asma_87.mp3"
+  },
+  {
+    "number": 88,
+    "name": "الْغَنِيُّ",
+    "transliteration": "Al Ghaniyy",
+    "en": {
+      "meaning": "The Rich One"
+    },
+    "audioFile": "asma_88.mp3"
+  },
+  {
+    "number": 89,
+    "name": "الْمُغْنِي",
+    "transliteration": "Al Mughi",
+    "en": {
+      "meaning": "The Enricher"
+    },
+    "audioFile": "asma_89.mp3"
+  },
+  {
+    "number": 90,
+    "name": "اَلْمَانِعُ",
+    "transliteration": "Al Maani'",
+    "en": {
+      "meaning": "The Preventer of harm"
+    },
+    "audioFile": "asma_90.mp3"
+  },
+  {
+    "number": 91,
+    "name": "الضَّارَّ",
+    "transliteration": "Ad Daaarr",
+    "en": {
+      "meaning": "The Creator of the harmful"
+    },
+    "audioFile": "asma_91.mp3"
+  },
+  {
+    "number": 92,
+    "name": "النَّافِعُ",
+    "transliteration": "An Naafi’",
+    "en": {
+      "meaning": "The Bestower of Benefits"
+    },
+    "audioFile": "asma_92.mp3"
+  },
+  {
+    "number": 93,
+    "name": "النُّورُ",
+    "transliteration": "An Noor",
+    "en": {
+      "meaning": "The Light"
+    },
+    "audioFile": "asma_93.mp3"
+  },
+  {
+    "number": 94,
+    "name": "الْهَادِي",
+    "transliteration": "Al Haadi",
+    "en": {
+      "meaning": "The Guider"
+    },
+    "audioFile": "asma_94.mp3"
+  },
+  {
+    "number": 95,
+    "name": "الْبَدِيعُ",
+    "transliteration": "Al Badi'",
+    "en": {
+      "meaning": "The Originator"
+    },
+    "audioFile": "asma_95.mp3"
+  },
+  {
+    "number": 96,
+    "name": "اَلْبَاقِي",
+    "transliteration": "Al Baaqi",
+    "en": {
+      "meaning": "The Everlasting One"
+    },
+    "audioFile": "asma_96.mp3"
+  },
+  {
+    "number": 97,
+    "name": "الْوَارِثُ",
+    "transliteration": "Al Waarith",
+    "en": {
+      "meaning": "The Inhertior"
+    },
+    "audioFile": "asma_97.mp3"
+  },
+  {
+    "number": 98,
+    "name": "الرَّشِيدُ",
+    "transliteration": "Ar Rasheed",
+    "en": {
+      "meaning": "The Most Righteous Guide"
+    },
+    "audioFile": "asma_98.mp3"
+  },
+  {
+    "number": 99,
+    "name": "الصَّبُورُ",
+    "transliteration": "As Saboor",
+    "en": {
+      "meaning": "The Patient One"
+    },
+    "audioFile": "asma_99.mp3"
+  }
+]
