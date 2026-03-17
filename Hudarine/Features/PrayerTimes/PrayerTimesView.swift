@@ -25,7 +25,11 @@ struct PrayerTimesView: View {
         .navigationTitle("Prayer")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItem(placement: .topBarLeading) {
+            ToolbarItemGroup(placement: .topBarLeading) {
+                if viewModel.savedMosques.count > 1 {
+                    pageIndicator
+                }
+
                 Button {
                     showPrayerSettings = true
                 } label: {
@@ -115,13 +119,6 @@ struct PrayerTimesView: View {
             guard oldValue != newValue else { return }
             viewModel.switchToMosque(at: newValue)
         }
-        .overlay(alignment: .topLeading) {
-            if viewModel.savedMosques.count > 1 {
-                pageIndicator
-                    .padding(.top, -44)
-                    .padding(.leading, Theme.Spacing.md)
-            }
-        }
     }
 
     private var pageIndicator: some View {
@@ -142,7 +139,7 @@ struct PrayerTimesView: View {
         .padding(.vertical, 6)
         .background(
             Capsule()
-                .fill(.ultraThinMaterial)
+                .fill(Color(UIColor.secondarySystemGroupedBackground))
                 .overlay(
                     Capsule()
                         .strokeBorder(
@@ -281,15 +278,7 @@ struct PrayerTimesView: View {
     }
 
     private var loadingState: some View {
-        VStack(spacing: Theme.Spacing.lg) {
-            Spacer().frame(height: 80)
-            ProgressView()
-                .controlSize(.large)
-                .tint(Theme.Colors.primary)
-            Text("Loading prayer times…")
-                .font(Theme.Typography.callout)
-                .foregroundStyle(Theme.Colors.textSecondary)
-        }
+        HudaLoadingView("Loading prayer times…")
     }
 
     private func errorState(message: String) -> some View {
@@ -688,7 +677,7 @@ struct PrayerTimesView: View {
             if prayer.isCurrent {
                 ZStack {
                     RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                        .fill(.ultraThinMaterial)
+                        .fill(Color(UIColor.secondarySystemGroupedBackground))
 
                     RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
                         .strokeBorder(
@@ -703,7 +692,7 @@ struct PrayerTimesView: View {
             } else if prayer.isNext {
                 ZStack {
                     RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                        .fill(.ultraThinMaterial)
+                        .fill(Color(UIColor.secondarySystemGroupedBackground))
 
                     RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
                         .strokeBorder(
@@ -717,92 +706,61 @@ struct PrayerTimesView: View {
                 }
             } else {
                 RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                    .fill(.ultraThinMaterial)
-                    .overlay(
-                        RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                            .strokeBorder(
-                                LinearGradient(
-                                    colors: [
-                                        Theme.Colors.glassBorderBright,
-                                        Theme.Colors.glassBorderFaint,
-                                        Theme.Colors.glassBorderMid,
-                                    ],
-                                    startPoint: .topLeading,
-                                    endPoint: .bottomTrailing
-                                ),
-                                lineWidth: 0.5
-                            )
-                    )
+                    .fill(Color(UIColor.secondarySystemGroupedBackground))
             }
         }
     }
 
     @ViewBuilder
     private var eidPrayerBanner: some View {
-        if viewModel.aidPrayerTime != nil || viewModel.aidPrayerTime2 != nil {
-            VStack(spacing: Theme.Spacing.sm) {
-                HStack(spacing: Theme.Spacing.sm) {
-                    Image(systemName: "moon.stars.fill")
-                        .font(.system(size: 20))
-                        .foregroundStyle(Theme.Colors.accentWarm)
+        let times = [viewModel.aidPrayerTime, viewModel.aidPrayerTime2].compactMap { $0 }
+        if !times.isEmpty {
+            HStack(spacing: 12) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Salat al-Eid")
+                        .font(.system(size: 15, weight: .bold, design: .rounded))
+                        .foregroundStyle(.white)
 
-                    Text("Eid Prayer")
-                        .font(.system(size: 18, weight: .bold, design: .rounded))
-                        .foregroundStyle(Theme.Colors.textPrimary)
-
-                    Spacer()
-
-                    Image(systemName: "sparkles")
-                        .font(.system(size: 14))
-                        .foregroundStyle(Theme.Colors.accentWarm.opacity(0.6))
+                    Text(times.count > 1 ? "\(times.count) sessions" : "Prayer time")
+                        .font(.system(size: 11, weight: .medium, design: .rounded))
+                        .foregroundStyle(.white.opacity(0.7))
                 }
 
-                if let time1 = viewModel.aidPrayerTime {
-                    HStack(spacing: Theme.Spacing.sm) {
-                        Text("1st Prayer")
-                            .font(.system(size: 14, weight: .semibold, design: .rounded))
-                            .foregroundStyle(Theme.Colors.textSecondary)
-                        Spacer()
-                        Text(time1)
-                            .font(.system(size: 18, weight: .bold, design: .rounded))
-                            .foregroundStyle(Theme.Colors.accentWarm)
-                    }
-                }
+                Spacer()
 
-                if let time2 = viewModel.aidPrayerTime2 {
-                    HStack(spacing: Theme.Spacing.sm) {
-                        Text("2nd Prayer")
-                            .font(.system(size: 14, weight: .semibold, design: .rounded))
-                            .foregroundStyle(Theme.Colors.textSecondary)
-                        Spacer()
-                        Text(time2)
-                            .font(.system(size: 18, weight: .bold, design: .rounded))
-                            .foregroundStyle(Theme.Colors.accentWarm)
+                HStack(spacing: 14) {
+                    ForEach(Array(times.enumerated()), id: \.offset) { idx, time in
+                        if idx > 0 {
+                            Rectangle()
+                                .fill(.white.opacity(0.2))
+                                .frame(width: 0.5, height: 24)
+                        }
+
+                        VStack(spacing: 2) {
+                            Text(time)
+                                .font(.system(size: 20, weight: .bold, design: .rounded))
+                                .foregroundStyle(.white)
+
+                            if times.count > 1 {
+                                Text(idx == 0 ? "1st" : "2nd")
+                                    .font(.system(size: 9, weight: .bold, design: .rounded))
+                                    .foregroundStyle(.white.opacity(0.6))
+                            }
+                        }
                     }
                 }
             }
-            .padding(Theme.Spacing.md)
+            .padding(.horizontal, Theme.Spacing.md)
+            .padding(.vertical, 14)
             .background(
-                ZStack {
-                    RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                        .fill(
-                            LinearGradient(
-                                colors: [Theme.Colors.accentWarm.opacity(0.12), Theme.Colors.secondary.opacity(0.08)],
-                                startPoint: .topLeading,
-                                endPoint: .bottomTrailing
-                            )
+                RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
+                    .fill(
+                        LinearGradient(
+                            colors: [Theme.Colors.accentWarm, Theme.Colors.secondary],
+                            startPoint: .topLeading,
+                            endPoint: .bottomTrailing
                         )
-
-                    RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                        .strokeBorder(
-                            LinearGradient(
-                                colors: [Theme.Colors.accentWarm.opacity(0.4), Theme.Colors.accentWarm.opacity(0.1)],
-                                startPoint: .topLeading,
-                                endPoint: .bottomTrailing
-                            ),
-                            lineWidth: 1
-                        )
-                }
+                    )
             )
         }
     }

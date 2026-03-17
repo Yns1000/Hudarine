@@ -1,4 +1,5 @@
 import SwiftUI
+import Combine
 import UniformTypeIdentifiers
 
 struct DashboardView: View {
@@ -6,14 +7,27 @@ struct DashboardView: View {
     @State private var viewModel = DashboardViewModel()
     @State private var qadaVM = MissedPrayersViewModel()
     @State private var fastingVM = FastingViewModel()
+    @State private var sunnahVM: SunnahViewModel?
+    @State private var asmaVM = AsmaViewModel()
+    @Environment(\.modelContext) private var modelContext
     @State private var isEditing = false
     @State private var draggedItem: DashboardViewModel.Feature?
     @State private var todayEvent: String?
+    @State private var showAddSunnah = false
+    @State private var navigateToQada = false
+    @State private var navigateToFasting = false
+    @State private var showAboutSheet = false
+    @State private var isBentoEditing = false
+    @State private var showDashboardOnboarding = false
+    @AppStorage("hasSeenDashboardOnboarding") private var hasSeenDashboardOnboarding = false
+    @Environment(\.colorScheme) private var colorScheme
     @Environment(PrayerTimesViewModel.self) private var prayerViewModel
 
+    private let accumulationTimer = Timer.publish(every: 60, on: .main, in: .common).autoconnect()
+
     private let columns = [
-        GridItem(.flexible(), spacing: Theme.Spacing.md),
-        GridItem(.flexible(), spacing: Theme.Spacing.md),
+        GridItem(.flexible(), spacing: 16),
+        GridItem(.flexible(), spacing: 16),
     ]
 
     var body: some View {
@@ -26,6 +40,25 @@ struct DashboardView: View {
                     heroSection
                         .padding(.horizontal, Theme.Spacing.md)
 
+                    quickActionsRow
+
+                    if viewModel.isFriday {
+                        FridaySpecialCard(
+                            onReadKahf: {
+                                selectedTab = .quran
+                            },
+                            onSunnahReminders: {
+                                selectedTab = .home
+                                showAddSunnah = true
+                            }
+                        )
+                        .padding(.horizontal, Theme.Spacing.md)
+                        .transition(.move(edge: .top).combined(with: .opacity))
+                    }
+
+                    bentoSection
+                        .padding(.horizontal, 20)
+
                     if qadaVM.hasData {
                         qadaWidget
                             .padding(.horizontal, Theme.Spacing.md)
@@ -37,7 +70,7 @@ struct DashboardView: View {
                     }
 
                     HStack {
-                        Text("Daily Essentials")
+                        Text("All Features")
                             .font(Theme.Typography.title2)
                             .foregroundStyle(Theme.Colors.textPrimary)
 
@@ -58,7 +91,6 @@ struct DashboardView: View {
                         }
                     }
                     .padding(.horizontal, Theme.Spacing.md)
-                    .padding(.top, Theme.Spacing.sm)
 
                     featuresGrid
                         .padding(.horizontal, Theme.Spacing.md)
@@ -75,27 +107,100 @@ struct DashboardView: View {
             )
             .navigationBarHidden(true)
             .onAppear {
+                if sunnahVM == nil {
+                    sunnahVM = SunnahViewModel(modelContext: modelContext)
+                }
                 qadaVM.processAutoAccumulation(currentPrayers: prayerViewModel.prayers)
             }
             .task {
                 await loadTodayEvent()
             }
+            .sheet(isPresented: $showDashboardOnboarding) {
+                DashboardOnboardingView()
+                    .presentationDetents([.large])
+                    .onDisappear {
+                        hasSeenDashboardOnboarding = true
+                    }
+            }
+            .onAppear {
+                if !hasSeenDashboardOnboarding {
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) {
+                        showDashboardOnboarding = true
+                    }
+                }
+            }
+            .onReceive(accumulationTimer) { _ in
+                qadaVM.processAutoAccumulation(currentPrayers: prayerViewModel.prayers)
+            }
+            .sheet(isPresented: $showAboutSheet) {
+                AboutHudaSheet()
+                    .presentationDetents([.large])
+            }
+            .sheet(isPresented: $showAddSunnah) {
+                NavigationStack {
+                    SunnahTrackerView()
+                }
+                .presentationDetents([.large])
+            }
+            .navigationDestination(isPresented: $navigateToQada) {
+                MissedPrayersView()
+            }
+            .navigationDestination(isPresented: $navigateToFasting) {
+                FastingTrackerView()
+            }
         }
     }
 
     private var headerSection: some View {
-        HStack(alignment: .center) {
-            Text(viewModel.greeting)
-                .font(Theme.Typography.largeTitle)
-                .foregroundStyle(Theme.Colors.textPrimary)
+        HStack(alignment: .top) {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(viewModel.greeting)
+                    .font(Theme.Typography.largeTitle)
+                    .foregroundStyle(Theme.Colors.textPrimary)
+
+                Text(Date.now, format: .dateTime.weekday(.wide).day().month(.wide))
+                    .font(.system(size: 12, weight: .medium, design: .rounded))
+                    .textCase(.uppercase)
+                    .foregroundStyle(Theme.Colors.textTertiary)
+                    .tracking(1.2)
+            }
 
             Spacer()
 
-            Text(Date.now, format: .dateTime.weekday(.wide).day().month(.wide))
-                .font(Theme.Typography.caption)
-                .textCase(.uppercase)
-                .foregroundStyle(Theme.Colors.secondary)
-                .tracking(1.5)
+            HStack(spacing: 8) {
+                Button {
+                    showDashboardOnboarding = true
+                } label: {
+                    Image(systemName: "info.circle")
+                        .font(.system(size: 16, weight: .medium))
+                        .foregroundStyle(Theme.Colors.textTertiary)
+                        .frame(width: 38, height: 38)
+                        .background(
+                            Circle()
+                                .fill(Color(UIColor.secondarySystemGroupedBackground))
+                        )
+                }
+
+                Button {
+                    showAboutSheet = true
+                } label: {
+                    HStack(spacing: 6) {
+                        HudaIconView(style: .tinted, customColor: colorScheme == .dark ? .white : .black)
+                            .frame(width: 22, height: 22)
+
+                        Text("Huda")
+                            .font(.system(size: 16, weight: .semibold, design: .rounded))
+                            .foregroundStyle(Theme.Colors.textSecondary)
+                    }
+                    .padding(.horizontal, 12)
+                    .padding(.vertical, 8)
+                    .background(
+                        Capsule()
+                            .fill(Color(UIColor.secondarySystemGroupedBackground))
+                    )
+                }
+            }
+            .padding(.top, 6)
         }
         .padding(.top, Theme.Spacing.md)
     }
@@ -117,6 +222,211 @@ struct DashboardView: View {
             }
         }
         .buttonStyle(.plain)
+    }
+
+    private var quickActionsRow: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 10) {
+                QuickActionButton(
+                    icon: "checkmark.seal.fill",
+                    title: "Sunnah",
+                    color: Theme.Colors.primary
+                ) {
+                    showAddSunnah = true
+                }
+
+                QuickActionButton(
+                    icon: "book.fill",
+                    title: "Quran",
+                    color: Theme.Colors.secondary
+                ) {
+                    selectedTab = .quran
+                }
+
+                QuickActionButton(
+                    icon: "clock.arrow.circlepath",
+                    title: "Qada",
+                    color: Theme.Colors.accentWarm
+                ) {
+                    navigateToQada = true
+                }
+
+                QuickActionButton(
+                    icon: "moon.stars.fill",
+                    title: "Fasting",
+                    color: Theme.Colors.secondary
+                ) {
+                    navigateToFasting = true
+                }
+            }
+            .padding(.horizontal, Theme.Spacing.md)
+        }
+    }
+
+    private var bentoSection: some View {
+        VStack(spacing: 12) {
+            HStack {
+                Text("Stats")
+                    .font(Theme.Typography.title2)
+                    .foregroundStyle(Theme.Colors.textPrimary)
+
+                Spacer()
+
+                Button {
+                    withAnimation(.spring(response: 0.3, dampingFraction: 0.7)) {
+                        isBentoEditing.toggle()
+                    }
+                } label: {
+                    Text(isBentoEditing ? "Done" : "Edit")
+                        .font(Theme.Typography.callout)
+                        .foregroundStyle(Theme.Colors.primary)
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 6)
+                        .background(Theme.Colors.primary.opacity(0.1))
+                        .clipShape(Capsule())
+                }
+            }
+
+            if isBentoEditing {
+                bentoEditList
+                    .transition(.opacity.combined(with: .move(edge: .top)))
+            }
+
+            LazyVGrid(columns: columns, spacing: 12) {
+                if viewModel.isBentoVisible(.khatam) {
+                    BentoCard(
+                        icon: "book.fill",
+                        iconColor: Theme.Colors.primary,
+                        title: "Khatam",
+                        value: khatamValue,
+                        subtitle: khatamSubtitle,
+                        progress: KhatamViewModel.shared.activePlan?.progress
+                    ) {
+                        QuranView()
+                    }
+                }
+
+                if viewModel.isBentoVisible(.asmaAlHusna) {
+                    BentoCard(
+                        icon: "list.star",
+                        iconColor: Theme.Colors.accentWarm,
+                        title: "99 Names",
+                        value: "\(asmaVM.memorizedCount)/99",
+                        subtitle: "Memorized",
+                        progress: asmaVM.memorizationProgress
+                    ) {
+                        AsmaView()
+                    }
+                }
+
+                if viewModel.isBentoVisible(.fasting) {
+                    BentoCard(
+                        icon: "moon.stars.fill",
+                        iconColor: Theme.Colors.secondary,
+                        title: "Fasting",
+                        value: fastingBentoValue,
+                        subtitle: fastingBentoSubtitle,
+                        progress: fastingVM.progress
+                    ) {
+                        FastingTrackerView()
+                    }
+                }
+
+                if viewModel.isBentoVisible(.sunnah) {
+                    BentoCard(
+                        icon: "checkmark.seal.fill",
+                        iconColor: Theme.Colors.primary,
+                        title: "Sunnah",
+                        value: sunnahBentoValue,
+                        subtitle: "Done today",
+                        progress: sunnahProgress
+                    ) {
+                        SunnahTrackerView()
+                    }
+                }
+            }
+        }
+    }
+
+    private var bentoEditList: some View {
+        VStack(spacing: 8) {
+            ForEach(DashboardViewModel.BentoCard.allCases, id: \.self) { card in
+                HStack(spacing: 12) {
+                    Image(systemName: card.icon)
+                        .font(.system(size: 14, weight: .semibold))
+                        .foregroundStyle(card.color)
+                        .frame(width: 30, height: 30)
+                        .background(
+                            Circle()
+                                .fill(card.color.opacity(0.12))
+                        )
+
+                    Text(card.title)
+                        .font(.system(size: 15, weight: .medium, design: .rounded))
+                        .foregroundStyle(Theme.Colors.textPrimary)
+
+                    Spacer()
+
+                    Toggle("", isOn: Binding(
+                        get: { viewModel.isBentoVisible(card) },
+                        set: { _ in
+                            withAnimation(.spring(response: 0.3, dampingFraction: 0.7)) {
+                                viewModel.toggleBento(card)
+                            }
+                        }
+                    ))
+                    .labelsHidden()
+                    .tint(Theme.Colors.primary)
+                }
+                .padding(.horizontal, 14)
+                .padding(.vertical, 10)
+            }
+        }
+        .glassCard(radius: Theme.Radius.lg, padding: 0)
+    }
+
+    private var khatamValue: String {
+        if let plan = KhatamViewModel.shared.activePlan {
+            return "\(plan.percentComplete)%"
+        }
+        return "—"
+    }
+
+    private var khatamSubtitle: String {
+        if let plan = KhatamViewModel.shared.activePlan {
+            return "\(plan.daysRemaining)d remaining"
+        }
+        return "No active plan"
+    }
+
+    private var fastingBentoValue: String {
+        if fastingVM.isRamadan {
+            return "Day \(fastingVM.ramadanDayNumber ?? 1)"
+        }
+        if fastingVM.daysRemaining > 0 {
+            return "\(fastingVM.daysRemaining)"
+        }
+        return "✓"
+    }
+
+    private var sunnahBentoValue: String {
+        guard let vm = sunnahVM else { return "—" }
+        return "\(vm.completedCount)/\(vm.totalCount)"
+    }
+
+    private var sunnahProgress: Double? {
+        guard let vm = sunnahVM, vm.totalCount > 0 else { return nil }
+        return Double(vm.completedCount) / Double(vm.totalCount)
+    }
+
+    private var fastingBentoSubtitle: String {
+        if fastingVM.isRamadan {
+            return "of Ramadan"
+        }
+        if fastingVM.daysRemaining > 0 {
+            return "days to catch up"
+        }
+        return "All caught up"
     }
 
     private func currentPrayerHero(current: PrayerEntry) -> some View {
@@ -497,7 +807,7 @@ struct DashboardView: View {
                         .font(.system(size: 14, weight: .semibold, design: .rounded))
                         .foregroundStyle(Theme.Colors.textPrimary)
 
-                    Text("\(qadaVM.data.totalRemaining) prayers remaining")
+                    Text("\(qadaVM.data.totalRemaining) \(qadaVM.data.totalRemaining == 1 ? "prayer" : "prayers") remaining")
                         .font(.system(size: 11, weight: .medium, design: .rounded))
                         .foregroundStyle(Theme.Colors.textTertiary)
                 }

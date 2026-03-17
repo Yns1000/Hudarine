@@ -103,7 +103,7 @@ struct SurahCard: View {
         .fixedSize()
         .padding(.horizontal, 6)
         .padding(.vertical, 2)
-        .background(.ultraThinMaterial)
+        .background(Color(UIColor.tertiarySystemGroupedBackground))
         .overlay(
             Capsule()
                 .strokeBorder(color.opacity(0.25), lineWidth: 0.5)

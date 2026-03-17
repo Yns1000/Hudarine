@@ -59,11 +59,11 @@ struct AddMissedPrayersSheet: View {
 
                     if isValid {
                         VStack(spacing: 4) {
-                            Text("\(computedDays) days")
+                            Text("\(computedDays) \(computedDays == 1 ? "day" : "days")")
                                 .font(.system(size: 28, weight: .bold, design: .rounded))
                                 .foregroundStyle(Theme.Colors.accentWarm)
 
-                            Text("\(computedDays * 5) prayers will be added")
+                            Text("\(computedDays * 5) \(computedDays * 5 == 1 ? "prayer" : "prayers") will be added")
                                 .font(.system(size: 14, weight: .medium, design: .rounded))
                                 .foregroundStyle(Theme.Colors.textTertiary)
                         }

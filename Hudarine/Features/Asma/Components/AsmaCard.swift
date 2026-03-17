@@ -74,22 +74,22 @@ struct AsmaCard: View {
         }
         .padding(Theme.Spacing.md)
         .background(
-            ZStack {
-                RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                    .fill(.ultraThinMaterial)
-
+            RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
+                .fill(Color(UIColor.secondarySystemGroupedBackground))
+        )
+        .clipShape(RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous))
+        .overlay {
+            if isMemorized {
                 RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
                     .strokeBorder(
                         LinearGradient(
-                            colors: isMemorized
-                                ? [Theme.Colors.accentWarm.opacity(0.4), Theme.Colors.accentWarm.opacity(0.1)]
-                                : [Theme.Colors.glassBorderBright, Theme.Colors.glassBorderFaint],
+                            colors: [Theme.Colors.accentWarm.opacity(0.4), Theme.Colors.accentWarm.opacity(0.1)],
                             startPoint: .topLeading,
                             endPoint: .bottomTrailing
                         ),
-                        lineWidth: isMemorized ? 1.0 : 0.5
+                        lineWidth: 1.0
                     )
             }
-        )
+        }
     }
 }

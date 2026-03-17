@@ -43,38 +43,112 @@ struct SettingsView: View {
 
     private var mosqueSection: some View {
         Section {
-            NavigationLink(destination: MosqueSearchView(viewModel: prayerViewModel)) {
-                HStack(spacing: 14) {
-                    ZStack {
-                        RoundedRectangle(cornerRadius: 8, style: .continuous)
-                            .fill(Theme.Colors.primary.gradient)
-                            .frame(width: 30, height: 30)
+            if prayerViewModel.hasSelectedMosque {
+                ForEach(Array(prayerViewModel.savedMosques.enumerated()), id: \.element.id) { index, mosque in
+                    Button {
+                        prayerViewModel.switchToMosque(at: index)
+                    } label: {
+                        HStack(spacing: 14) {
+                            ZStack {
+                                RoundedRectangle(cornerRadius: 8, style: .continuous)
+                                    .fill(index == prayerViewModel.currentMosqueIndex
+                                          ? Theme.Colors.primary.gradient
+                                          : Theme.Colors.textTertiary.opacity(0.3).gradient)
+                                    .frame(width: 30, height: 30)
 
-                        Image("mosque-02")
-                            .renderingMode(.template)
-                            .resizable()
-                            .interpolation(.high)
-                            .antialiased(true)
-                            .scaledToFit()
-                            .frame(width: 16, height: 16)
-                            .foregroundStyle(.white)
+                                Image("mosque-02")
+                                    .renderingMode(.template)
+                                    .resizable()
+                                    .interpolation(.high)
+                                    .antialiased(true)
+                                    .scaledToFit()
+                                    .frame(width: 16, height: 16)
+                                    .foregroundStyle(.white)
+                            }
+
+                            VStack(alignment: .leading, spacing: 1) {
+                                Text(prayerViewModel.nameIsArabic(mosque.name)
+                                     ? prayerViewModel.translateArabicName(mosque.name)
+                                     : mosque.name)
+                                    .font(.system(size: 15, weight: .regular))
+                                    .foregroundStyle(Theme.Colors.textPrimary)
+                                    .lineLimit(1)
+
+                                if index == prayerViewModel.currentMosqueIndex {
+                                    Text("Active")
+                                        .font(.system(size: 11, weight: .semibold))
+                                        .foregroundStyle(Theme.Colors.primary)
+                                }
+                            }
+
+                            Spacer()
+
+                            if index == prayerViewModel.currentMosqueIndex {
+                                Image(systemName: "checkmark.circle.fill")
+                                    .font(.system(size: 16))
+                                    .foregroundStyle(Theme.Colors.primary)
+                            }
+                        }
                     }
+                }
 
-                    VStack(alignment: .leading, spacing: 1) {
-                        Text(prayerViewModel.hasSelectedMosque
-                             ? "\(prayerViewModel.savedMosques.count) mosque\(prayerViewModel.savedMosques.count == 1 ? "" : "s") connected"
-                             : "No Mosque Selected")
-                            .font(.system(size: 16, weight: .regular))
-                            .foregroundStyle(Theme.Colors.textPrimary)
+                NavigationLink(destination: MosqueSearchView(viewModel: prayerViewModel)) {
+                    HStack(spacing: 14) {
+                        ZStack {
+                            RoundedRectangle(cornerRadius: 8, style: .continuous)
+                                .fill(Theme.Colors.secondary.gradient)
+                                .frame(width: 30, height: 30)
 
-                        Text(prayerViewModel.hasSelectedMosque ? "Powered by Mawaqit" : "Tap to connect")
-                            .font(.system(size: 12, weight: .regular))
-                            .foregroundStyle(Theme.Colors.textTertiary)
+                            Image(systemName: "plus")
+                                .font(.system(size: 14, weight: .bold))
+                                .foregroundStyle(.white)
+                        }
+
+                        Text("Add Another Mosque")
+                            .font(.system(size: 15, weight: .regular))
+                            .foregroundStyle(Theme.Colors.primary)
+                    }
+                }
+            } else {
+                NavigationLink(destination: MosqueSearchView(viewModel: prayerViewModel)) {
+                    HStack(spacing: 14) {
+                        ZStack {
+                            RoundedRectangle(cornerRadius: 8, style: .continuous)
+                                .fill(Theme.Colors.primary.gradient)
+                                .frame(width: 30, height: 30)
+
+                            Image("mosque-02")
+                                .renderingMode(.template)
+                                .resizable()
+                                .interpolation(.high)
+                                .antialiased(true)
+                                .scaledToFit()
+                                .frame(width: 16, height: 16)
+                                .foregroundStyle(.white)
+                        }
+
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text("No Mosque Selected")
+                                .font(.system(size: 16, weight: .regular))
+                                .foregroundStyle(Theme.Colors.textPrimary)
+
+                            Text("Tap to connect")
+                                .font(.system(size: 12, weight: .regular))
+                                .foregroundStyle(Theme.Colors.textTertiary)
+                        }
                     }
                 }
             }
         } header: {
-            Text("Mosque")
+            HStack {
+                Text("Mosque")
+                if prayerViewModel.hasSelectedMosque {
+                    Spacer()
+                    Text("Powered by Mawaqit")
+                        .font(.system(size: 10, weight: .medium))
+                        .foregroundStyle(Theme.Colors.textTertiary)
+                }
+            }
         }
     }
 

@@ -108,7 +108,7 @@ struct QuranView: View {
                 .padding(Theme.Spacing.md)
                 .background {
                     RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                        .fill(.ultraThinMaterial)
+                        .fill(Color(UIColor.secondarySystemGroupedBackground))
                 }
                 .overlay {
                     RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
@@ -150,7 +150,7 @@ struct QuranView: View {
         }
         .padding(3)
         .background {
-            Capsule().fill(.ultraThinMaterial)
+            Capsule().fill(Color(UIColor.secondarySystemGroupedBackground))
         }
     }
 
@@ -184,15 +184,7 @@ struct QuranView: View {
     @ViewBuilder
     private var surahList: some View {
         if viewModel.isLoading {
-            VStack(spacing: Theme.Spacing.lg) {
-                Spacer().frame(height: 60)
-                ProgressView()
-                    .controlSize(.large)
-                    .tint(Theme.Colors.primary)
-                Text("Loading Surahs…")
-                    .font(Theme.Typography.callout)
-                    .foregroundStyle(Theme.Colors.textSecondary)
-            }
+            HudaLoadingView("Loading Surahs…")
         } else if let error = viewModel.errorMessage {
             VStack(spacing: Theme.Spacing.xl) {
                 Spacer().frame(height: 60)

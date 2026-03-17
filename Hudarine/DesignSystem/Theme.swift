@@ -20,14 +20,10 @@ enum Theme {
             traitCollection.userInterfaceStyle == .dark ? UIColor(hex: "E4B981") : UIColor(hex: "DFAF73")
         })
 
-        static let background = Color(uiColor: UIColor { traitCollection in
-            traitCollection.userInterfaceStyle == .dark ? UIColor(hex: "0A0D0B") : UIColor(hex: "F9FAEB").withAlphaComponent(0.8)
-        })
-        static let surface = Color(uiColor: UIColor { traitCollection in
-            traitCollection.userInterfaceStyle == .dark ? UIColor(hex: "171D19") : .white
-        })
+        static let background = Color(UIColor.systemGroupedBackground)
+        static let surface = Color(UIColor.secondarySystemGroupedBackground)
         static let surfaceSecondary = Color(uiColor: UIColor { traitCollection in
-            traitCollection.userInterfaceStyle == .dark ? UIColor(hex: "232B25") : UIColor(hex: "F3F4F1")
+            traitCollection.userInterfaceStyle == .dark ? UIColor(hex: "232B25") : UIColor(hex: "E8EDE9")
         })
 
         static let textPrimary = Color(uiColor: UIColor { traitCollection in

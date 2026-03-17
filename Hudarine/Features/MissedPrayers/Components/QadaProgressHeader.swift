@@ -71,7 +71,7 @@ struct QadaProgressHeader: View {
 
                     statItem(
                         value: daysRemaining,
-                        label: "Days",
+                        label: daysRemaining == 1 ? "Day" : "Days",
                         color: Theme.Colors.primary
                     )
                     .frame(maxWidth: .infinity)

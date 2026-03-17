@@ -104,7 +104,7 @@ struct QiblaView: View {
         .background(
             ZStack {
                 Capsule()
-                    .fill(.ultraThinMaterial)
+                    .fill(Color(UIColor.secondarySystemGroupedBackground))
                 
                 Capsule()
                     .strokeBorder(
@@ -172,7 +172,7 @@ struct QiblaView: View {
         .padding(.horizontal, Theme.Spacing.lg)
         .background(
             RoundedRectangle(cornerRadius: Theme.Radius.xl)
-                .fill(.ultraThinMaterial)
+                .fill(Color(UIColor.secondarySystemGroupedBackground))
                 .shadow(color: .black.opacity(0.05), radius: 20, y: 10)
         )
         .padding(Theme.Spacing.lg)
@@ -220,7 +220,7 @@ struct QiblaView: View {
         .padding(.horizontal, Theme.Spacing.lg)
         .background(
             RoundedRectangle(cornerRadius: Theme.Radius.xl)
-                .fill(.ultraThinMaterial)
+                .fill(Color(UIColor.secondarySystemGroupedBackground))
                 .shadow(color: .black.opacity(0.05), radius: 20, y: 10)
         )
         .padding(Theme.Spacing.lg)

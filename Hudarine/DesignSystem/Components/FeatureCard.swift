@@ -57,32 +57,7 @@ struct FeatureCard: View {
         .padding(Theme.Spacing.lg)
         .frame(maxWidth: .infinity, alignment: .leading)
         .frame(height: 160)
-        .background(
-            ZStack {
-                RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                    .fill(.ultraThinMaterial)
-
-                RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                    .strokeBorder(
-                        LinearGradient(
-                            colors: [
-                                Theme.Colors.glassBorderBright,
-                                Theme.Colors.glassBorderFaint,
-                                Theme.Colors.glassBorderMid,
-                            ],
-                            startPoint: .topLeading,
-                            endPoint: .bottomTrailing
-                        ),
-                        lineWidth: 0.5
-                    )
-            }
-            .shadow(
-                color: Theme.Shadow.soft.color,
-                radius: Theme.Shadow.soft.radius,
-                x: Theme.Shadow.soft.x,
-                y: Theme.Shadow.soft.y
-            )
-        )
+        .premiumCard()
     }
 }
 

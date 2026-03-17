@@ -137,31 +137,19 @@ struct SunnahProgressHeader: View {
         return .clear
     }
 
-    private var headerBackground: some View {
-        ZStack {
-            RoundedRectangle(cornerRadius: Theme.Radius.xl, style: .continuous)
-                .fill(.ultraThinMaterial)
+    @Environment(\.colorScheme) private var colorScheme
 
-            RoundedRectangle(cornerRadius: Theme.Radius.xl, style: .continuous)
-                .strokeBorder(
-                    LinearGradient(
-                        colors: [
-                            Theme.Colors.glassBorderBright,
-                            Theme.Colors.glassBorderFaint,
-                            Theme.Colors.glassBorderMid,
-                        ],
-                        startPoint: .topLeading,
-                        endPoint: .bottomTrailing
-                    ),
-                    lineWidth: 0.5
-                )
-        }
-        .shadow(
-            color: Theme.Shadow.medium.color,
-            radius: Theme.Shadow.medium.radius,
-            x: Theme.Shadow.medium.x,
-            y: Theme.Shadow.medium.y
-        )
+    private var headerBackground: some View {
+        RoundedRectangle(cornerRadius: Theme.Radius.xl, style: .continuous)
+            .fill(Color(UIColor.secondarySystemGroupedBackground))
+            .shadow(
+                color: colorScheme == .light
+                    ? .black.opacity(0.08)
+                    : .black.opacity(0.25),
+                radius: colorScheme == .light ? 10 : 8,
+                x: 0,
+                y: colorScheme == .light ? 4 : 2
+            )
     }
 }
 

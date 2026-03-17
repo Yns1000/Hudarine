@@ -57,7 +57,7 @@ struct MosqueSearchView: View {
                 }
             }
             .background(Theme.Colors.background.ignoresSafeArea())
-            .navigationTitle("Find a Mosque")
+            .navigationTitle("Find My Mosque")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -199,93 +199,89 @@ struct MosqueSearchView: View {
     }
 
     private func mosqueDetailSheet(_ mosque: MosqueSearchResult) -> some View {
-        VStack(spacing: Theme.Spacing.md) {
-            Capsule()
-                .fill(Theme.Colors.textTertiary.opacity(0.3))
-                .frame(width: 36, height: 5)
-                .padding(.top, 10)
+        VStack(spacing: Theme.Spacing.lg) {
+            ZStack {
+                Circle()
+                    .fill(Theme.Colors.primary.opacity(0.1))
+                    .frame(width: 56, height: 56)
 
-            VStack(spacing: Theme.Spacing.sm) {
-                HStack(spacing: Theme.Spacing.md) {
-                    ZStack {
-                        Circle()
-                            .fill(Theme.Colors.primary.opacity(0.1))
-                            .frame(width: 48, height: 48)
+                Image("mosque-location")
+                    .renderingMode(.template)
+                    .resizable()
+                    .interpolation(.high)
+                    .antialiased(true)
+                    .scaledToFit()
+                    .frame(width: 28, height: 28)
+                    .foregroundStyle(Theme.Colors.primary)
+            }
 
-                        Image("mosque-location")
-                            .renderingMode(.template)
-                            .resizable()
-                            .interpolation(.high)
-                            .antialiased(true)
-                            .scaledToFit()
-                            .frame(width: 24, height: 24)
-                            .foregroundStyle(Theme.Colors.primary)
-                    }
+            VStack(spacing: 6) {
+                Text(mosque.translatedName)
+                    .font(.system(size: 18, weight: .bold, design: .rounded))
+                    .foregroundStyle(Theme.Colors.textPrimary)
+                    .multilineTextAlignment(.center)
+                    .lineLimit(2)
 
-                    VStack(alignment: .leading, spacing: 3) {
-                        Text(mosque.translatedName)
-                            .font(Theme.Typography.headline)
-                            .foregroundStyle(Theme.Colors.textPrimary)
+                if viewModel.nameIsArabic(mosque.name) && mosque.translatedName != mosque.name {
+                    Text(mosque.name)
+                        .font(.system(size: 14, weight: .medium, design: .serif))
+                        .foregroundStyle(Theme.Colors.textTertiary)
+                }
+
+                if let address = mosque.localisation, !address.isEmpty {
+                    HStack(spacing: 4) {
+                        Image(systemName: "mappin.circle.fill")
+                            .font(.system(size: 11))
+                            .foregroundStyle(Theme.Colors.textTertiary)
+                        Text(address)
+                            .font(.system(size: 12, weight: .medium, design: .rounded))
+                            .foregroundStyle(Theme.Colors.textTertiary)
                             .lineLimit(2)
-
-                        if let address = mosque.localisation, !address.isEmpty {
-                            Text(address)
-                                .font(Theme.Typography.caption)
-                                .foregroundStyle(Theme.Colors.textTertiary)
-                                .lineLimit(2)
-                        }
-                    }
-
-                    Spacer()
-
-                    if let distance = mosque.formattedDistance {
-                        Text(distance)
-                            .font(.system(size: 12, weight: .semibold, design: .rounded))
-                            .foregroundStyle(Theme.Colors.primary)
-                            .padding(.horizontal, 10)
-                            .padding(.vertical, 5)
-                            .background(Theme.Colors.primary.opacity(0.1))
-                            .clipShape(Capsule())
                     }
                 }
-                .padding(.horizontal, Theme.Spacing.md)
 
-                Button {
-                    selectMosque(mosque)
-                } label: {
-                    Text("Select This Mosque")
-                        .font(.system(size: 17, weight: .bold, design: .rounded))
-                        .foregroundStyle(.white)
-                        .frame(maxWidth: .infinity)
-                        .padding(.vertical, 16)
-                        .background(
-                            RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                                .fill(Theme.Colors.primary)
-                        )
-                        .shadow(color: Theme.Colors.primary.opacity(0.3), radius: 10, x: 0, y: 5)
+                if let distance = mosque.formattedDistance {
+                    Text(distance)
+                        .font(.system(size: 12, weight: .bold, design: .rounded))
+                        .foregroundStyle(Theme.Colors.primary)
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 5)
+                        .background(Theme.Colors.primary.opacity(0.1))
+                        .clipShape(Capsule())
+                        .padding(.top, 2)
                 }
-                .padding(.horizontal, Theme.Spacing.md)
             }
 
             Spacer()
+
+            Button {
+                selectMosque(mosque)
+            } label: {
+                Text("Select This Mosque")
+                    .font(.system(size: 17, weight: .bold, design: .rounded))
+                    .foregroundStyle(.white)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 16)
+                    .background(
+                        RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
+                            .fill(Theme.Colors.primary)
+                    )
+                    .shadow(color: Theme.Colors.primary.opacity(0.3), radius: 10, x: 0, y: 5)
+            }
+            .padding(.horizontal, Theme.Spacing.md)
         }
-        .background(Theme.Colors.background.ignoresSafeArea())
-        .presentationDetents([.fraction(0.3)])
+        .padding(.top, Theme.Spacing.lg)
+        .padding(.bottom, Theme.Spacing.md)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Theme.Colors.background)
+        .presentationDetents([.fraction(0.45)])
+        .presentationBackground(Theme.Colors.background)
         .presentationDragIndicator(.visible)
         .presentationCornerRadius(Theme.Radius.xl)
     }
 
     private var loadingState: some View {
-        VStack(spacing: Theme.Spacing.lg) {
-            Spacer()
-            ProgressView()
-                .controlSize(.large)
-                .tint(Theme.Colors.primary)
-            Text("Searching mosques…")
-                .font(Theme.Typography.callout)
-                .foregroundStyle(Theme.Colors.textSecondary)
-            Spacer()
-        }
+        HudaLoadingView("Searching mosques…")
     }
 
     private func errorState(message: String) -> some View {
@@ -361,9 +357,38 @@ struct MosqueSearchView: View {
         }
     }
 
+    private var searchRadiusText: String? {
+        let distances = viewModel.searchResults.compactMap { $0.proximity }
+        guard let maxDist = distances.max() else { return nil }
+        let km = maxDist / 1000.0
+        if km < 1 {
+            return "Within \(Int(maxDist))m"
+        }
+        return "Within \(String(format: "%.1f", km))km"
+    }
+
     private var resultsList: some View {
         ScrollView(showsIndicators: false) {
             LazyVStack(spacing: Theme.Spacing.sm) {
+                if let radius = searchRadiusText {
+                    HStack(spacing: 6) {
+                        Image(systemName: "location.circle.fill")
+                            .font(.system(size: 12))
+                            .foregroundStyle(Theme.Colors.primary)
+                        Text("\(viewModel.searchResults.count) mosques found")
+                            .font(.system(size: 13, weight: .semibold, design: .rounded))
+                            .foregroundStyle(Theme.Colors.textPrimary)
+                        Text("·")
+                            .foregroundStyle(Theme.Colors.textTertiary)
+                        Text(radius)
+                            .font(.system(size: 13, weight: .medium, design: .rounded))
+                            .foregroundStyle(Theme.Colors.textTertiary)
+                        Spacer()
+                    }
+                    .padding(.horizontal, 4)
+                    .padding(.bottom, 4)
+                }
+
                 ForEach(viewModel.searchResults) { mosque in
                     mosqueCard(mosque)
                 }

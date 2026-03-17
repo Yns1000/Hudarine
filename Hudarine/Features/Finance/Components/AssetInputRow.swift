@@ -101,22 +101,7 @@ struct AssetInputRow: View {
     }
 
     private var rowBackground: some View {
-        ZStack {
-            RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                .fill(.ultraThinMaterial)
-
-            RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                .strokeBorder(
-                    LinearGradient(
-                        colors: [
-                            Theme.Colors.glassBorderBright,
-                            Theme.Colors.glassBorderFaint,
-                        ],
-                        startPoint: .topLeading,
-                        endPoint: .bottomTrailing
-                    ),
-                    lineWidth: 0.5
-                )
-        }
+        RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
+            .fill(Color(UIColor.secondarySystemGroupedBackground))
     }
 }

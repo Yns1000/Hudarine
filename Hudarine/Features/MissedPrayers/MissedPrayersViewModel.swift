@@ -5,6 +5,7 @@ final class MissedPrayersViewModel {
     private static let storageKey = "missedPrayersData"
     private static let accumulationKey = "isAutoAccumulationActive"
     private static let lastCheckKey = "lastAccumulationCheckDate"
+    private static let accumulatedTodayKey = "accumulatedPrayersToday"
 
     var data: MissedPrayersData {
         didSet { save() }
@@ -18,6 +19,7 @@ final class MissedPrayersViewModel {
             UserDefaults.standard.set(newValue, forKey: Self.accumulationKey)
             if newValue {
                 UserDefaults.standard.set(Date(), forKey: Self.lastCheckKey)
+                clearAccumulatedToday()
             }
         }
     }
@@ -25,6 +27,20 @@ final class MissedPrayersViewModel {
     private var lastAccumulationCheckDate: Date {
         get { UserDefaults.standard.object(forKey: Self.lastCheckKey) as? Date ?? Date() }
         set { UserDefaults.standard.set(newValue, forKey: Self.lastCheckKey) }
+    }
+
+    private var accumulatedToday: Set<String> {
+        get {
+            guard let data = UserDefaults.standard.data(forKey: Self.accumulatedTodayKey),
+                  let decoded = try? JSONDecoder().decode(Set<String>.self, from: data)
+            else { return [] }
+            return decoded
+        }
+        set {
+            if let encoded = try? JSONEncoder().encode(newValue) {
+                UserDefaults.standard.set(encoded, forKey: Self.accumulatedTodayKey)
+            }
+        }
     }
 
     init() {
@@ -94,17 +110,62 @@ final class MissedPrayersViewModel {
         guard isAutoAccumulationActive else { return }
 
         let now = Date()
+        let calendar = Calendar.current
         let lastCheck = lastAccumulationCheckDate
 
-        let salatPrayers = currentPrayers.filter { $0.name.isSalat && $0.name != .jumua }
+        let lastCheckDay = calendar.startOfDay(for: lastCheck)
+        let todayStart = calendar.startOfDay(for: now)
+        let daysBetween = calendar.dateComponents([.day], from: lastCheckDay, to: todayStart).day ?? 0
 
         var added = false
+
+        if daysBetween > 0 {
+            let fullDays = daysBetween - 1
+            if fullDays > 0 {
+                for name in MissedPrayersData.prayerNames {
+                    data.counts[name, default: 0] += fullDays
+                }
+                data.totalInitial += fullDays * MissedPrayersData.prayerNames.count
+                added = true
+            }
+
+            let yesterdayAccumulated = accumulatedToday
+            for name in MissedPrayersData.prayerNames {
+                if !yesterdayAccumulated.contains(name) {
+                    incrementPrayerSilent(name)
+                    added = true
+                }
+            }
+
+            clearAccumulatedToday()
+        }
+
+        let salatPrayers = currentPrayers.filter { entry in
+            let isFivePrayer: Bool
+            switch entry.name {
+            case .fajr, .dhuhr, .asr, .maghrib, .isha:
+                isFivePrayer = true
+            default:
+                isFivePrayer = false
+            }
+            return isFivePrayer
+        }
+
+        var accumulated = accumulatedToday
+
         for prayer in salatPrayers {
-            if prayer.time > lastCheck && prayer.time <= now {
-                incrementPrayerSilent(prayer.name.rawValue)
+            let prayerKey = prayer.name.rawValue == "Jumu'ah" ? "Dhuhr" : prayer.name.rawValue
+            guard MissedPrayersData.prayerNames.contains(prayerKey) else { continue }
+            guard !accumulated.contains(prayerKey) else { continue }
+
+            if prayer.isPassed || prayer.time <= now {
+                incrementPrayerSilent(prayerKey)
+                accumulated.insert(prayerKey)
                 added = true
             }
         }
+
+        accumulatedToday = accumulated
 
         if added {
             hapticLight()
@@ -113,8 +174,13 @@ final class MissedPrayersViewModel {
         lastAccumulationCheckDate = now
     }
 
+    private func clearAccumulatedToday() {
+        accumulatedToday = []
+    }
+
     func reset() {
         data = .empty
+        clearAccumulatedToday()
     }
 
     var canDecrementFullDay: Bool {

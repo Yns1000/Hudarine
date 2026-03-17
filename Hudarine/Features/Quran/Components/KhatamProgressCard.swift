@@ -69,22 +69,22 @@ struct KhatamProgressCard: View {
             encouragementText(for: plan)
         }
         .padding(Theme.Spacing.md)
-        .background {
-            ZStack {
-                RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                    .fill(.ultraThinMaterial)
-
-                RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                    .strokeBorder(
-                        LinearGradient(
-                            colors: [Theme.Colors.primary.opacity(0.3), Theme.Colors.primary.opacity(0.05)],
-                            startPoint: .topLeading,
-                            endPoint: .bottomTrailing
-                        ),
-                        lineWidth: 1
-                    )
-            }
-        }
+        .background(
+            RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
+                .fill(Color(UIColor.secondarySystemGroupedBackground))
+        )
+        .clipShape(RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous))
+        .overlay(
+            RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
+                .strokeBorder(
+                    LinearGradient(
+                        colors: [Theme.Colors.primary.opacity(0.3), Theme.Colors.primary.opacity(0.05)],
+                        startPoint: .topLeading,
+                        endPoint: .bottomTrailing
+                    ),
+                    lineWidth: 1
+                )
+        )
     }
 
     private func completedCard(_ plan: KhatamPlan) -> some View {
@@ -132,22 +132,22 @@ struct KhatamProgressCard: View {
             }
         }
         .padding(Theme.Spacing.md)
-        .background {
-            ZStack {
-                RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                    .fill(.ultraThinMaterial)
-
-                RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                    .strokeBorder(
-                        LinearGradient(
-                            colors: [Theme.Colors.secondary.opacity(0.4), Theme.Colors.secondary.opacity(0.1)],
-                            startPoint: .topLeading,
-                            endPoint: .bottomTrailing
-                        ),
-                        lineWidth: 1
-                    )
-            }
-        }
+        .background(
+            RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
+                .fill(Color(UIColor.secondarySystemGroupedBackground))
+        )
+        .clipShape(RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous))
+        .overlay(
+            RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
+                .strokeBorder(
+                    LinearGradient(
+                        colors: [Theme.Colors.secondary.opacity(0.4), Theme.Colors.secondary.opacity(0.1)],
+                        startPoint: .topLeading,
+                        endPoint: .bottomTrailing
+                    ),
+                    lineWidth: 1
+                )
+        )
     }
 
     private var startCard: some View {
@@ -194,26 +194,7 @@ struct KhatamProgressCard: View {
             }
         }
         .padding(Theme.Spacing.md)
-        .background {
-            ZStack {
-                RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                    .fill(.ultraThinMaterial)
-
-                RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                    .strokeBorder(
-                        LinearGradient(
-                            colors: [
-                                Theme.Colors.glassBorderBright,
-                                Theme.Colors.glassBorderFaint,
-                                Theme.Colors.glassBorderMid,
-                            ],
-                            startPoint: .topLeading,
-                            endPoint: .bottomTrailing
-                        ),
-                        lineWidth: 0.5
-                    )
-            }
-        }
+        .premiumCard()
     }
 
     private func progressRing(progress: Double, percent: Int) -> some View {

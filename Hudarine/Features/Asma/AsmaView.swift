@@ -99,18 +99,7 @@ struct AsmaView: View {
         .padding(.vertical, 10)
         .background(
             RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                .fill(.ultraThinMaterial)
-                .overlay(
-                    RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                        .strokeBorder(
-                            LinearGradient(
-                                colors: [Theme.Colors.glassBorderBright, Theme.Colors.glassBorderFaint],
-                                startPoint: .top,
-                                endPoint: .bottom
-                            ),
-                            lineWidth: 0.5
-                        )
-                )
+                .fill(Color(UIColor.secondarySystemGroupedBackground))
         )
     }
 

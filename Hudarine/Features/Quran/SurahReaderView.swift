@@ -159,16 +159,7 @@ struct SurahReaderView: View {
     }
 
     private var loadingState: some View {
-        VStack(spacing: Theme.Spacing.lg) {
-            Spacer()
-            ProgressView()
-                .controlSize(.large)
-                .tint(Theme.Colors.primary)
-            Text("Loading \(surah.englishName)…")
-                .font(Theme.Typography.callout)
-                .foregroundStyle(Theme.Colors.textSecondary)
-            Spacer()
-        }
+        HudaLoadingView("Loading \(surah.englishName)…")
     }
 
     private func errorState(message: String) -> some View {
@@ -411,7 +402,7 @@ struct SurahReaderView: View {
         .padding(Theme.Spacing.md)
         .background {
             RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                .fill(.ultraThinMaterial)
+                .fill(Color(UIColor.secondarySystemGroupedBackground))
         }
         .overlay {
             if isActive {
@@ -610,20 +601,10 @@ struct SurahReaderView: View {
         .padding(.horizontal, Theme.Spacing.lg)
         .padding(.vertical, 14)
         .background {
-            ZStack {
-                RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                    .fill(.ultraThinMaterial)
-                RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                    .strokeBorder(
-                        LinearGradient(
-                            colors: [.white.opacity(0.3), .white.opacity(0.05)],
-                            startPoint: .topLeading,
-                            endPoint: .bottomTrailing
-                        ),
-                        lineWidth: 0.5
-                    )
-            }
+            RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
+                .fill(Color(UIColor.secondarySystemGroupedBackground))
         }
+        .clipShape(RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous))
         .shadow(color: .black.opacity(0.15), radius: 20, x: 0, y: -5)
         .padding(.horizontal, Theme.Spacing.md)
         .padding(.bottom, Theme.Spacing.sm)

@@ -46,6 +46,8 @@ final class PrayerTimesViewModel {
     private var tomorrowFajrTime: Date?
     private var tomorrowFajrCache: [String: Date] = [:]
     private var tomorrowTimesCache: [String: [String]] = [:]
+    private var aidPrayerTimeCache: [String: String] = [:]
+    private var aidPrayerTime2Cache: [String: String] = [:]
 
 #if canImport(ActivityKit)
     private var prayerActivity: Activity<PrayerAttributes>?
@@ -236,6 +238,8 @@ final class PrayerTimesViewModel {
             mosqueName = mosqueNamesCache[slug] ?? mosque.name
             mosqueAddress = mosqueAddressesCache[slug] ?? ""
             tomorrowFajrTime = tomorrowFajrCache[slug]
+            aidPrayerTime = aidPrayerTimeCache[slug]
+            aidPrayerTime2 = aidPrayerTime2Cache[slug]
             persistPrayersCacheForWidget()
             recalculateNextPrayer()
             startCountdown()
@@ -281,6 +285,8 @@ final class PrayerTimesViewModel {
         prayersCache.removeValue(forKey: slug)
         mosqueNamesCache.removeValue(forKey: slug)
         mosqueAddressesCache.removeValue(forKey: slug)
+        aidPrayerTimeCache.removeValue(forKey: slug)
+        aidPrayerTime2Cache.removeValue(forKey: slug)
 
         savedMosques.remove(at: index)
 
@@ -404,6 +410,8 @@ final class PrayerTimesViewModel {
             prayers = cached
             mosqueName = mosqueNamesCache[mosque.slug] ?? mosque.name
             mosqueAddress = mosqueAddressesCache[mosque.slug] ?? ""
+            aidPrayerTime = aidPrayerTimeCache[mosque.slug]
+            aidPrayerTime2 = aidPrayerTime2Cache[mosque.slug]
             recalculateNextPrayer()
             startCountdown()
             schedulePrayerNotificationsIfNeeded()
@@ -669,6 +677,17 @@ final class PrayerTimesViewModel {
         prayersCache[slug] = entries
         mosqueNamesCache[slug] = mosqueName
         mosqueAddressesCache[slug] = mosqueAddress
+
+        if let aid = confData.aidPrayerTime {
+            aidPrayerTimeCache[slug] = aid
+        } else {
+            aidPrayerTimeCache.removeValue(forKey: slug)
+        }
+        if let aid2 = confData.aidPrayerTime2 {
+            aidPrayerTime2Cache[slug] = aid2
+        } else {
+            aidPrayerTime2Cache.removeValue(forKey: slug)
+        }
 
         if let tmrwTimes = confData.tomorrowTimes {
             tomorrowTimesCache[slug] = tmrwTimes

@@ -7,7 +7,7 @@ struct SplashScreenView: View {
     @State private var opacity = 0.0
     @State private var start = UnitPoint(x: -0.5, y: -0.2)
     @State private var end = UnitPoint(x: 1.5, y: 1.2)
-    
+
     @Binding var isPresented: Bool
 
     var body: some View {
@@ -29,12 +29,12 @@ struct SplashScreenView: View {
                     end = UnitPoint(x: 0, y: 1)
                 }
             }
-            
+
             Rectangle()
                 .fill(.ultraThinMaterial)
                 .opacity(0.4)
                 .ignoresSafeArea()
-            
+
             VStack {
                 ZStack {
                     Ellipse()
@@ -44,13 +44,13 @@ struct SplashScreenView: View {
                         .offset(y: 65)
                         .scaleEffect(logoScale)
                         .opacity(0.9)
-                    
+
                     HudaIconView(style: .dark, isLogoOnly: true, customColor: .white)
                         .frame(width: 140, height: 140)
                         .shadow(color: .white.opacity(0.4), radius: 25, x: 0, y: 0)
                         .scaleEffect(logoScale)
                 }
-                
+
                 Text("Hudarine")
                     .font(Theme.Typography.display)
                     .foregroundStyle(Color.white)
@@ -64,12 +64,12 @@ struct SplashScreenView: View {
             withAnimation(.spring(response: 0.8, dampingFraction: 0.6)) {
                 self.logoScale = 1.0
             }
-            
+
             withAnimation(.easeOut(duration: 0.8).delay(0.3)) {
                 self.opacity = 1.0
                 self.textOffset = 0
             }
-            
+
             DispatchQueue.main.asyncAfter(deadline: .now() + 2.8) {
                 withAnimation(.easeInOut(duration: 0.6)) {
                     self.isPresented = false

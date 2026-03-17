@@ -5,6 +5,9 @@ struct MissedPrayersView: View {
     @State private var showResetAlert = false
     @State private var showOnboarding = false
     @State private var setupDaysText = ""
+    @State private var setupMode: AddMode = .days
+    @State private var setupStartDate = Date()
+    @State private var setupEndDate = Date()
     @AppStorage("hasSeenQadaOnboarding") private var hasSeenQadaOnboarding = false
 
     private let prayerInfo: [(name: String, icon: String, colors: [Color])] = [
@@ -214,6 +217,21 @@ struct MissedPrayersView: View {
         .disabled(!viewModel.canDecrementFullDay)
     }
 
+    private var setupComputedDays: Int {
+        switch setupMode {
+        case .days:
+            return Int(setupDaysText) ?? 0
+        case .dates:
+            let calendar = Calendar.current
+            let comps = calendar.dateComponents([.day], from: calendar.startOfDay(for: setupStartDate), to: calendar.startOfDay(for: setupEndDate))
+            return max(0, (comps.day ?? 0) + 1)
+        }
+    }
+
+    private var setupIsValid: Bool {
+        setupComputedDays > 0
+    }
+
     private var setupContent: some View {
         VStack(spacing: Theme.Spacing.xl) {
             Spacer().frame(height: Theme.Spacing.xxl)
@@ -253,33 +271,79 @@ struct MissedPrayersView: View {
             }
 
             VStack(spacing: Theme.Spacing.md) {
-                HStack {
-                    Image(systemName: "calendar")
-                        .font(.system(size: 16, weight: .medium))
-                        .foregroundStyle(Theme.Colors.textTertiary)
-
-                    TextField("Number of days", text: $setupDaysText)
-                        .font(.system(size: 16, weight: .medium))
-                        .foregroundStyle(Theme.Colors.textPrimary)
-                        .keyboardType(.numberPad)
+                Picker("Mode", selection: $setupMode) {
+                    ForEach(AddMode.allCases, id: \.self) { m in
+                        Text(m.rawValue).tag(m)
+                    }
                 }
-                .padding(.horizontal, Theme.Spacing.md)
-                .padding(.vertical, 14)
-                .glassCard(radius: Theme.Radius.md, padding: 0)
+                .pickerStyle(.segmented)
 
-                if let days = Int(setupDaysText), days > 0 {
-                    Text("\(days) days = \(days * 5) prayers")
-                        .font(.system(size: 14, weight: .semibold, design: .rounded))
-                        .foregroundStyle(Theme.Colors.accentWarm)
-                        .transition(.opacity.combined(with: .scale(scale: 0.95)))
-                        .animation(.easeInOut(duration: 0.2), value: setupDaysText)
+                if setupMode == .days {
+                    HStack {
+                        Image(systemName: "calendar")
+                            .font(.system(size: 16, weight: .medium))
+                            .foregroundStyle(Theme.Colors.textTertiary)
+
+                        TextField("Number of days", text: $setupDaysText)
+                            .font(.system(size: 16, weight: .medium))
+                            .foregroundStyle(Theme.Colors.textPrimary)
+                            .keyboardType(.numberPad)
+                    }
+                    .padding(.horizontal, Theme.Spacing.md)
+                    .padding(.vertical, 14)
+                    .glassCard(radius: Theme.Radius.md, padding: 0)
+                } else {
+                    VStack(spacing: Theme.Spacing.sm) {
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text("Start Date")
+                                .font(.system(size: 12, weight: .semibold, design: .rounded))
+                                .foregroundStyle(Theme.Colors.textTertiary)
+
+                            DatePicker("", selection: $setupStartDate, in: ...Date(), displayedComponents: .date)
+                                .datePickerStyle(.compact)
+                                .labelsHidden()
+                                .tint(Theme.Colors.primary)
+                        }
+                        .padding(.horizontal, Theme.Spacing.md)
+                        .padding(.vertical, 12)
+                        .glassCard(radius: Theme.Radius.md, padding: 0)
+
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text("End Date")
+                                .font(.system(size: 12, weight: .semibold, design: .rounded))
+                                .foregroundStyle(Theme.Colors.textTertiary)
+
+                            DatePicker("", selection: $setupEndDate, in: ...Date(), displayedComponents: .date)
+                                .datePickerStyle(.compact)
+                                .labelsHidden()
+                                .tint(Theme.Colors.primary)
+                        }
+                        .padding(.horizontal, Theme.Spacing.md)
+                        .padding(.vertical, 12)
+                        .glassCard(radius: Theme.Radius.md, padding: 0)
+                    }
+                }
+
+                if setupIsValid {
+                    VStack(spacing: 4) {
+                        Text("\(setupComputedDays) \(setupComputedDays == 1 ? "day" : "days")")
+                            .font(.system(size: 28, weight: .bold, design: .rounded))
+                            .foregroundStyle(Theme.Colors.accentWarm)
+
+                        Text("\(setupComputedDays * 5) \(setupComputedDays * 5 == 1 ? "prayer" : "prayers") will be added")
+                            .font(.system(size: 14, weight: .medium, design: .rounded))
+                            .foregroundStyle(Theme.Colors.textTertiary)
+                    }
+                    .transition(.opacity.combined(with: .scale(scale: 0.95)))
                 }
 
                 Button {
-                    if let days = Int(setupDaysText), days > 0 {
-                        withAnimation(.spring(response: 0.4, dampingFraction: 0.7)) {
-                            viewModel.addDays(days)
+                    withAnimation(.spring(response: 0.4, dampingFraction: 0.7)) {
+                        if setupMode == .days {
+                            viewModel.addDays(setupComputedDays)
                             setupDaysText = ""
+                        } else {
+                            viewModel.addPrayersByDateRange(startDate: setupStartDate, endDate: setupEndDate)
                         }
                     }
                 } label: {
@@ -299,8 +363,8 @@ struct MissedPrayersView: View {
                                 )
                         )
                 }
-                .disabled(Int(setupDaysText) == nil || Int(setupDaysText)! <= 0)
-                .opacity((Int(setupDaysText) ?? 0) > 0 ? 1 : 0.5)
+                .disabled(!setupIsValid)
+                .opacity(setupIsValid ? 1 : 0.5)
 
                 HStack(alignment: .top, spacing: 8) {
                     Image(systemName: "exclamationmark.triangle.fill")
@@ -315,6 +379,8 @@ struct MissedPrayersView: View {
                 .padding(.top, 4)
             }
             .padding(.horizontal, Theme.Spacing.md)
+            .animation(.easeInOut(duration: 0.2), value: setupMode)
+            .animation(.easeInOut(duration: 0.2), value: setupIsValid)
         }
     }
 

@@ -155,7 +155,7 @@ struct KhatamSetupSheet: View {
             .background {
                 ZStack {
                     RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                        .fill(.ultraThinMaterial)
+                        .fill(Color(UIColor.secondarySystemGroupedBackground))
                     if isSelected {
                         RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
                             .fill(Theme.Colors.primary.opacity(0.1))

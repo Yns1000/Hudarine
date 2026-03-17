@@ -18,7 +18,7 @@ struct CompassDial: View {
     var body: some View {
         ZStack {
             Circle()
-                .fill(.ultraThinMaterial)
+                .fill(Color(UIColor.secondarySystemGroupedBackground))
                 .frame(width: 300, height: 300)
                 .shadow(
                     color: isAligned ? Theme.Colors.accentWarm.opacity(0.6) : Theme.Colors.primary.opacity(0.15),

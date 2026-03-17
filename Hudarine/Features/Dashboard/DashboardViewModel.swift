@@ -28,6 +28,70 @@ final class DashboardViewModel {
         case tasbih
     }
 
+    enum BentoCard: String, CaseIterable, Codable {
+        case khatam
+        case asmaAlHusna
+        case fasting
+        case sunnah
+
+        var title: String {
+            switch self {
+            case .khatam: return "Khatam"
+            case .asmaAlHusna: return "99 Names"
+            case .fasting: return "Fasting"
+            case .sunnah: return "Sunnah"
+            }
+        }
+
+        var icon: String {
+            switch self {
+            case .khatam: return "book.fill"
+            case .asmaAlHusna: return "list.star"
+            case .fasting: return "moon.stars.fill"
+            case .sunnah: return "checkmark.seal.fill"
+            }
+        }
+
+        var color: Color {
+            switch self {
+            case .khatam: return Theme.Colors.primary
+            case .asmaAlHusna: return Theme.Colors.accentWarm
+            case .fasting: return Theme.Colors.secondary
+            case .sunnah: return Theme.Colors.primary
+            }
+        }
+    }
+
+    var visibleBentoCards: Set<BentoCard> = Set(BentoCard.allCases) {
+        didSet { saveBentoVisibility() }
+    }
+
+    func isBentoVisible(_ card: BentoCard) -> Bool {
+        visibleBentoCards.contains(card)
+    }
+
+    func toggleBento(_ card: BentoCard) {
+        if visibleBentoCards.contains(card) {
+            visibleBentoCards.remove(card)
+        } else {
+            visibleBentoCards.insert(card)
+        }
+    }
+
+    private func saveBentoVisibility() {
+        let rawValues = visibleBentoCards.map { $0.rawValue }
+        if let data = try? JSONEncoder().encode(rawValues) {
+            UserDefaults.standard.set(data, forKey: "dashboard_bento_visibility")
+        }
+    }
+
+    private func loadBentoVisibility() {
+        guard let data = UserDefaults.standard.data(forKey: "dashboard_bento_visibility"),
+              let rawValues = try? JSONDecoder().decode([String].self, from: data)
+        else { return }
+        visibleBentoCards = Set(rawValues.compactMap { BentoCard(rawValue: $0) })
+    }
+
     var features: [Feature] = [
         Feature(
             title: "Prayer Times",
@@ -121,7 +185,7 @@ final class DashboardViewModel {
     init() {
         if let savedOrderData = UserDefaults.standard.data(forKey: AppConstants.Keys.dashboardFeatureOrder),
            let savedOrder = try? JSONDecoder().decode([Destination].self, from: savedOrderData) {
-            
+
             let sortedFeatures = savedOrder.compactMap { dest in
                 features.first(where: { $0.destination == dest })
             }
@@ -129,6 +193,7 @@ final class DashboardViewModel {
             let remainingFeatures = features.filter { !savedOrder.contains($0.destination) }
             features = sortedFeatures + remainingFeatures
         }
+        loadBentoVisibility()
     }
 
     func moveFeature(fromOffsets source: IndexSet, toOffset destination: Int) {
@@ -141,6 +206,10 @@ final class DashboardViewModel {
         if let data = try? JSONEncoder().encode(order) {
             UserDefaults.standard.set(data, forKey: AppConstants.Keys.dashboardFeatureOrder)
         }
+    }
+
+    var isFriday: Bool {
+        Calendar.current.component(.weekday, from: Date()) == 6
     }
 
     var greeting: String {

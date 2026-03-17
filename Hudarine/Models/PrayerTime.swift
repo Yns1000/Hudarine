@@ -194,6 +194,9 @@ struct MosqueSearchResult: Decodable, Identifiable, Equatable, Hashable {
     }
 
     var translatedName: String {
+        if MosqueTranslationService.nameIsArabic(name) {
+            return MosqueTranslationService.translateArabicName(name)
+        }
         return name
     }
 }

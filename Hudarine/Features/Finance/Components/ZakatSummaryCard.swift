@@ -165,43 +165,18 @@ struct ZakatSummaryCard: View {
         return String(format: "%@%.0f", currency, value)
     }
 
+    @Environment(\.colorScheme) private var colorScheme
+
     private var cardBackground: some View {
-        ZStack {
-            RoundedRectangle(cornerRadius: Theme.Radius.xl, style: .continuous)
-                .fill(.ultraThinMaterial)
-
-            RoundedRectangle(cornerRadius: Theme.Radius.xl, style: .continuous)
-                .fill(
-                    LinearGradient(
-                        colors: [
-                            Theme.Colors.primary.opacity(0.04),
-                            Theme.Colors.accentWarm.opacity(0.02),
-                            .clear,
-                        ],
-                        startPoint: .topLeading,
-                        endPoint: .bottomTrailing
-                    )
-                )
-
-            RoundedRectangle(cornerRadius: Theme.Radius.xl, style: .continuous)
-                .strokeBorder(
-                    LinearGradient(
-                        colors: [
-                            Theme.Colors.glassBorderBright,
-                            Theme.Colors.glassBorderFaint,
-                            Theme.Colors.glassBorderMid,
-                        ],
-                        startPoint: .topLeading,
-                        endPoint: .bottomTrailing
-                    ),
-                    lineWidth: 0.5
-                )
-        }
-        .shadow(
-            color: Theme.Shadow.soft.color,
-            radius: Theme.Shadow.soft.radius,
-            x: Theme.Shadow.soft.x,
-            y: Theme.Shadow.soft.y
-        )
+        RoundedRectangle(cornerRadius: Theme.Radius.xl, style: .continuous)
+            .fill(Color(UIColor.secondarySystemGroupedBackground))
+            .shadow(
+                color: colorScheme == .light
+                    ? .black.opacity(0.08)
+                    : .black.opacity(0.25),
+                radius: colorScheme == .light ? 10 : 8,
+                x: 0,
+                y: colorScheme == .light ? 4 : 2
+            )
     }
 }

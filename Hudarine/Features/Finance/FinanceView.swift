@@ -97,6 +97,8 @@ struct FinanceView: View {
 
     private var zakatView: some View {
         VStack(spacing: Theme.Spacing.lg) {
+            zakatAlFitrSection
+
             ZakatSummaryCard(
                 netWealth: viewModel.netWealth,
                 nisabThreshold: viewModel.nisabThreshold,
@@ -117,7 +119,6 @@ struct FinanceView: View {
                     .padding(.top, -Theme.Spacing.xs)
             }
 
-            zakatAlFitrSection
             infoFooter
         }
     }
@@ -264,21 +265,7 @@ struct FinanceView: View {
             .padding(Theme.Spacing.md)
             .background {
                 RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                    .fill(.ultraThinMaterial)
-                    .overlay(
-                        RoundedRectangle(cornerRadius: Theme.Radius.lg, style: .continuous)
-                            .strokeBorder(
-                                LinearGradient(
-                                    colors: [
-                                        Theme.Colors.glassBorderBright,
-                                        Theme.Colors.glassBorderFaint,
-                                    ],
-                                    startPoint: .topLeading,
-                                    endPoint: .bottomTrailing
-                                ),
-                                lineWidth: 0.5
-                            )
-                    )
+                    .fill(Color(UIColor.secondarySystemGroupedBackground))
             }
         }
     }

@@ -10,27 +10,34 @@ struct QuranSettingsSheet: View {
     var onTranslationChanged: (() -> Void)?
     var onTajweedChanged: (() -> Void)?
 
-    @State private var reciterSearch = ""
-    @State private var translationSearch = ""
-
-    private var filteredReciters: [QuranEdition] {
-        if reciterSearch.isEmpty { return availableReciters }
-        let query = reciterSearch.lowercased()
-        return availableReciters.filter {
-            $0.englishName.lowercased().contains(query) ||
-            $0.name.lowercased().contains(query) ||
-            $0.language.lowercased().contains(query)
-        }
+    private var currentReciterName: String {
+        availableReciters.first { $0.identifier == settings.selectedReciter }?.englishName ?? "Select"
     }
 
-    private var filteredTranslations: [QuranEdition] {
-        if translationSearch.isEmpty { return availableTranslations }
-        let query = translationSearch.lowercased()
-        return availableTranslations.filter {
-            $0.englishName.lowercased().contains(query) ||
-            $0.name.lowercased().contains(query) ||
-            $0.language.lowercased().contains(query)
-        }
+    private var currentTranslationName: String {
+        availableTranslations.first { $0.identifier == settings.selectedTranslation }?.englishName ?? "Select"
+    }
+
+    private var currentTranslationLang: String {
+        guard let edition = availableTranslations.first(where: { $0.identifier == settings.selectedTranslation }) else { return "" }
+        return Self.languageFlags[edition.language] ?? edition.language.uppercased()
+    }
+
+    static let languageFlags: [String: String] = [
+        "ar": "🇸🇦", "en": "🇬🇧", "fr": "🇫🇷", "tr": "🇹🇷", "ur": "🇵🇰",
+        "id": "🇮🇩", "bn": "🇧🇩", "de": "🇩🇪", "es": "🇪🇸", "ru": "🇷🇺",
+        "fa": "🇮🇷", "nl": "🇳🇱", "it": "🇮🇹", "pt": "🇧🇷", "zh": "🇨🇳",
+        "ja": "🇯🇵", "ko": "🇰🇷", "ms": "🇲🇾", "ha": "🇳🇬", "sw": "🇹🇿",
+        "hi": "🇮🇳", "ta": "🇮🇳", "ml": "🇮🇳", "th": "🇹🇭", "pl": "🇵🇱",
+        "ku": "🇮🇶", "az": "🇦🇿", "bs": "🇧🇦", "sq": "🇦🇱", "so": "🇸🇴",
+        "cs": "🇨🇿", "tg": "🇹🇯", "tt": "🇷🇺", "ug": "🇨🇳", "uz": "🇺🇿",
+        "am": "🇪🇹", "ro": "🇷🇴", "bg": "🇧🇬", "no": "🇳🇴", "sv": "🇸🇪",
+        "dv": "🇲🇻", "my": "🇲🇲", "ps": "🇦🇫"
+    ]
+
+    static func languageDisplayName(_ code: String) -> String {
+        let locale = Locale(identifier: "en")
+        return locale.localizedString(forLanguageCode: code)?.capitalized ?? code.uppercased()
     }
 
     var body: some View {
@@ -39,8 +46,8 @@ struct QuranSettingsSheet: View {
                 VStack(spacing: Theme.Spacing.lg) {
                     typographySection
                     displaySection
-                    audioSection
-                    translationSection
+                    reciterRow
+                    translationRow
                 }
                 .padding(.horizontal, Theme.Spacing.md)
                 .padding(.top, Theme.Spacing.md)
@@ -49,6 +56,21 @@ struct QuranSettingsSheet: View {
             .background(Theme.Colors.background)
             .navigationTitle("Settings")
             .navigationBarTitleDisplayMode(.inline)
+            .navigationDestination(for: String.self) { dest in
+                if dest == "reciter" {
+                    ReciterPickerView(
+                        availableReciters: availableReciters,
+                        settings: settings,
+                        onReciterChanged: onReciterChanged
+                    )
+                } else if dest == "translation" {
+                    TranslationPickerView(
+                        availableTranslations: availableTranslations,
+                        settings: settings,
+                        onTranslationChanged: onTranslationChanged
+                    )
+                }
+            }
             .toolbar {
                 ToolbarItemGroup(placement: .keyboard) {
                     Spacer()
@@ -130,168 +152,81 @@ struct QuranSettingsSheet: View {
         }
     }
 
-    private var audioSection: some View {
+    private var reciterRow: some View {
         VStack(alignment: .leading, spacing: Theme.Spacing.sm) {
             sectionHeader(title: "Reciter", icon: "waveform")
 
-            if availableReciters.isEmpty {
+            NavigationLink(value: "reciter") {
                 HStack {
-                    ProgressView().controlSize(.small).tint(Theme.Colors.primary)
-                    Text("Loading reciters…")
-                        .font(Theme.Typography.callout)
-                        .foregroundStyle(Theme.Colors.textSecondary)
-                }
-                .padding(Theme.Spacing.md)
-                .glassCard(radius: Theme.Radius.md, padding: 0)
-            } else {
-                VStack(spacing: 0) {
-                    searchField(text: $reciterSearch, placeholder: "Search reciter…")
+                    Image(systemName: "speaker.wave.2.fill")
+                        .font(.system(size: 16))
+                        .foregroundStyle(Theme.Colors.primary)
+                        .frame(width: 28)
 
-                    Rectangle()
-                        .fill(Theme.Colors.divider)
-                        .frame(height: 0.5)
-                        .padding(.horizontal, Theme.Spacing.md)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(currentReciterName)
+                            .font(.system(size: 15, weight: .medium))
+                            .foregroundStyle(Theme.Colors.textPrimary)
+                            .lineLimit(1)
 
-                    let reciters = filteredReciters
-                    if reciters.isEmpty {
-                        Text("No results")
-                            .font(Theme.Typography.callout)
-                            .foregroundStyle(Theme.Colors.textTertiary)
-                            .frame(maxWidth: .infinity)
-                            .padding(.vertical, Theme.Spacing.lg)
-                    } else {
-                        ForEach(Array(reciters.enumerated()), id: \.element.id) { idx, reciter in
-                            Button {
-                                settings.selectedReciter = reciter.identifier
-                                onReciterChanged?()
-                            } label: {
-                                HStack {
-                                    VStack(alignment: .leading, spacing: 2) {
-                                        Text(reciter.englishName)
-                                            .font(.system(size: 14, weight: .medium))
-                                            .foregroundStyle(Theme.Colors.textPrimary)
-                                        Text(reciter.name)
-                                            .font(.system(size: 12))
-                                            .foregroundStyle(Theme.Colors.textTertiary)
-                                            .lineLimit(1)
-                                    }
-                                    Spacer()
-                                    if settings.selectedReciter == reciter.identifier {
-                                        Image(systemName: "checkmark.circle.fill")
-                                            .foregroundStyle(Theme.Colors.primary)
-                                            .font(.system(size: 18))
-                                    }
-                                }
-                                .padding(.horizontal, Theme.Spacing.md)
-                                .padding(.vertical, 10)
-                            }
-
-                            if idx < reciters.count - 1 {
-                                Rectangle()
-                                    .fill(Theme.Colors.divider)
-                                    .frame(height: 0.5)
-                                    .padding(.horizontal, Theme.Spacing.md)
-                            }
+                        if !availableReciters.isEmpty {
+                            Text("\(availableReciters.count) available")
+                                .font(.system(size: 11, weight: .medium, design: .rounded))
+                                .foregroundStyle(Theme.Colors.textTertiary)
                         }
                     }
+
+                    Spacer()
+
+                    Image(systemName: "chevron.right")
+                        .font(.system(size: 12, weight: .semibold))
+                        .foregroundStyle(Theme.Colors.textTertiary)
                 }
-                .glassCard(radius: Theme.Radius.md, padding: 0)
+                .padding(.horizontal, Theme.Spacing.md)
+                .padding(.vertical, 12)
+                .contentShape(Rectangle())
             }
+            .buttonStyle(.plain)
+            .glassCard(radius: Theme.Radius.md, padding: 0)
         }
     }
 
-    private var translationSection: some View {
+    private var translationRow: some View {
         VStack(alignment: .leading, spacing: Theme.Spacing.sm) {
             sectionHeader(title: "Translation", icon: "globe")
 
-            if availableTranslations.isEmpty {
+            NavigationLink(value: "translation") {
                 HStack {
-                    ProgressView().controlSize(.small).tint(Theme.Colors.primary)
-                    Text("Loading translations…")
-                        .font(Theme.Typography.callout)
-                        .foregroundStyle(Theme.Colors.textSecondary)
-                }
-                .padding(Theme.Spacing.md)
-                .glassCard(radius: Theme.Radius.md, padding: 0)
-            } else {
-                VStack(spacing: 0) {
-                    searchField(text: $translationSearch, placeholder: "Search translation…")
+                    Text(currentTranslationLang)
+                        .font(.system(size: 18))
+                        .frame(width: 28)
 
-                    Rectangle()
-                        .fill(Theme.Colors.divider)
-                        .frame(height: 0.5)
-                        .padding(.horizontal, Theme.Spacing.md)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(currentTranslationName)
+                            .font(.system(size: 15, weight: .medium))
+                            .foregroundStyle(Theme.Colors.textPrimary)
+                            .lineLimit(1)
 
-                    let translations = filteredTranslations
-                    if translations.isEmpty {
-                        Text("No results")
-                            .font(Theme.Typography.callout)
-                            .foregroundStyle(Theme.Colors.textTertiary)
-                            .frame(maxWidth: .infinity)
-                            .padding(.vertical, Theme.Spacing.lg)
-                    } else {
-                        ForEach(Array(translations.enumerated()), id: \.element.id) { idx, translation in
-                            Button {
-                                settings.selectedTranslation = translation.identifier
-                                onTranslationChanged?()
-                            } label: {
-                                HStack {
-                                    VStack(alignment: .leading, spacing: 2) {
-                                        Text(translation.englishName)
-                                            .font(.system(size: 14, weight: .medium))
-                                            .foregroundStyle(Theme.Colors.textPrimary)
-                                        Text(translation.language.uppercased())
-                                            .font(.system(size: 10, weight: .bold, design: .rounded))
-                                            .foregroundStyle(Theme.Colors.textTertiary)
-                                    }
-                                    Spacer()
-                                    if settings.selectedTranslation == translation.identifier {
-                                        Image(systemName: "checkmark.circle.fill")
-                                            .foregroundStyle(Theme.Colors.primary)
-                                            .font(.system(size: 18))
-                                    }
-                                }
-                                .padding(.horizontal, Theme.Spacing.md)
-                                .padding(.vertical, 10)
-                            }
-
-                            if idx < translations.count - 1 {
-                                Rectangle()
-                                    .fill(Theme.Colors.divider)
-                                    .frame(height: 0.5)
-                                    .padding(.horizontal, Theme.Spacing.md)
-                            }
+                        if !availableTranslations.isEmpty {
+                            Text("\(availableTranslations.count) available")
+                                .font(.system(size: 11, weight: .medium, design: .rounded))
+                                .foregroundStyle(Theme.Colors.textTertiary)
                         }
                     }
-                }
-                .glassCard(radius: Theme.Radius.md, padding: 0)
-            }
-        }
-    }
 
-    private func searchField(text: Binding<String>, placeholder: String) -> some View {
-        HStack(spacing: Theme.Spacing.sm) {
-            Image(systemName: "magnifyingglass")
-                .font(.system(size: 14, weight: .medium))
-                .foregroundStyle(Theme.Colors.textTertiary)
+                    Spacer()
 
-            TextField(placeholder, text: text)
-                .font(.system(size: 14))
-                .foregroundStyle(Theme.Colors.textPrimary)
-                .autocorrectionDisabled()
-
-            if !text.wrappedValue.isEmpty {
-                Button {
-                    text.wrappedValue = ""
-                } label: {
-                    Image(systemName: "xmark.circle.fill")
-                        .font(.system(size: 14))
+                    Image(systemName: "chevron.right")
+                        .font(.system(size: 12, weight: .semibold))
                         .foregroundStyle(Theme.Colors.textTertiary)
                 }
+                .padding(.horizontal, Theme.Spacing.md)
+                .padding(.vertical, 12)
+                .contentShape(Rectangle())
             }
+            .buttonStyle(.plain)
+            .glassCard(radius: Theme.Radius.md, padding: 0)
         }
-        .padding(.horizontal, Theme.Spacing.md)
-        .padding(.vertical, 10)
     }
 
     private func sectionHeader(title: String, icon: String) -> some View {
@@ -318,6 +253,297 @@ struct QuranSettingsSheet: View {
             Toggle("", isOn: isOn)
                 .tint(Theme.Colors.primary)
                 .labelsHidden()
+        }
+        .padding(.horizontal, Theme.Spacing.md)
+        .padding(.vertical, 10)
+    }
+}
+
+struct ReciterPickerView: View {
+    let availableReciters: [QuranEdition]
+    @Bindable var settings: QuranSettingsManager
+    var onReciterChanged: (() -> Void)?
+    @Environment(\.dismiss) private var dismiss
+    @State private var search = ""
+
+    private var filtered: [QuranEdition] {
+        if search.isEmpty { return availableReciters }
+        let q = search.lowercased()
+        return availableReciters.filter {
+            $0.englishName.lowercased().contains(q) ||
+            $0.name.lowercased().contains(q) ||
+            $0.language.lowercased().contains(q)
+        }
+    }
+
+    var body: some View {
+        ScrollView(showsIndicators: false) {
+            VStack(spacing: 0) {
+                searchField
+
+                Rectangle()
+                    .fill(Theme.Colors.divider)
+                    .frame(height: 0.5)
+                    .padding(.horizontal, Theme.Spacing.md)
+
+                if filtered.isEmpty {
+                    Text("No results")
+                        .font(Theme.Typography.callout)
+                        .foregroundStyle(Theme.Colors.textTertiary)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, Theme.Spacing.xl)
+                } else {
+                    LazyVStack(spacing: 0) {
+                        ForEach(Array(filtered.enumerated()), id: \.element.id) { idx, reciter in
+                            Button {
+                                settings.selectedReciter = reciter.identifier
+                                onReciterChanged?()
+                                dismiss()
+                            } label: {
+                                HStack {
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        Text(reciter.englishName)
+                                            .font(.system(size: 14, weight: .medium))
+                                            .foregroundStyle(Theme.Colors.textPrimary)
+                                        if reciter.name != reciter.englishName {
+                                            Text(reciter.name)
+                                                .font(.system(size: 12))
+                                                .foregroundStyle(Theme.Colors.textTertiary)
+                                                .lineLimit(1)
+                                        }
+                                    }
+                                    Spacer()
+                                    if settings.selectedReciter == reciter.identifier {
+                                        Image(systemName: "checkmark.circle.fill")
+                                            .foregroundStyle(Theme.Colors.primary)
+                                            .font(.system(size: 18))
+                                    }
+                                }
+                                .padding(.horizontal, Theme.Spacing.md)
+                                .padding(.vertical, 10)
+                            }
+
+                            if idx < filtered.count - 1 {
+                                Rectangle()
+                                    .fill(Theme.Colors.divider)
+                                    .frame(height: 0.5)
+                                    .padding(.horizontal, Theme.Spacing.md)
+                            }
+                        }
+                    }
+                }
+            }
+            .glassCard(radius: Theme.Radius.md, padding: 0)
+            .padding(.horizontal, Theme.Spacing.md)
+            .padding(.top, Theme.Spacing.sm)
+        }
+        .background(Theme.Colors.background)
+        .navigationTitle("Reciter")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var searchField: some View {
+        HStack(spacing: Theme.Spacing.sm) {
+            Image(systemName: "magnifyingglass")
+                .font(.system(size: 14, weight: .medium))
+                .foregroundStyle(Theme.Colors.textTertiary)
+
+            TextField("Search reciter…", text: $search)
+                .font(.system(size: 14))
+                .foregroundStyle(Theme.Colors.textPrimary)
+                .autocorrectionDisabled()
+
+            if !search.isEmpty {
+                Button {
+                    search = ""
+                } label: {
+                    Image(systemName: "xmark.circle.fill")
+                        .font(.system(size: 14))
+                        .foregroundStyle(Theme.Colors.textTertiary)
+                }
+            }
+        }
+        .padding(.horizontal, Theme.Spacing.md)
+        .padding(.vertical, 10)
+    }
+}
+
+struct TranslationPickerView: View {
+    let availableTranslations: [QuranEdition]
+    @Bindable var settings: QuranSettingsManager
+    var onTranslationChanged: (() -> Void)?
+    @Environment(\.dismiss) private var dismiss
+    @State private var search = ""
+    @State private var expandedLanguages: Set<String> = []
+
+    private var filtered: [QuranEdition] {
+        if search.isEmpty { return availableTranslations }
+        let q = search.lowercased()
+        return availableTranslations.filter {
+            $0.englishName.lowercased().contains(q) ||
+            $0.name.lowercased().contains(q) ||
+            $0.language.lowercased().contains(q) ||
+            QuranSettingsSheet.languageDisplayName($0.language).lowercased().contains(q)
+        }
+    }
+
+    private var grouped: [(language: String, displayName: String, editions: [QuranEdition])] {
+        let dict = Dictionary(grouping: filtered) { $0.language }
+        let priority = ["en", "ar", "fr", "tr", "ur", "id", "bn", "de", "es", "ru"]
+        return dict
+            .map { (language: $0.key, displayName: QuranSettingsSheet.languageDisplayName($0.key), editions: $0.value) }
+            .sorted { lhs, rhs in
+                let li = priority.firstIndex(of: lhs.language) ?? Int.max
+                let ri = priority.firstIndex(of: rhs.language) ?? Int.max
+                if li != ri { return li < ri }
+                return lhs.displayName < rhs.displayName
+            }
+    }
+
+    private var selectedLanguage: String? {
+        availableTranslations.first { $0.identifier == settings.selectedTranslation }?.language
+    }
+
+    var body: some View {
+        ScrollView(showsIndicators: false) {
+            VStack(spacing: 0) {
+                searchField
+
+                Rectangle()
+                    .fill(Theme.Colors.divider)
+                    .frame(height: 0.5)
+                    .padding(.horizontal, Theme.Spacing.md)
+
+                let groups = grouped
+                if groups.isEmpty {
+                    Text("No results")
+                        .font(Theme.Typography.callout)
+                        .foregroundStyle(Theme.Colors.textTertiary)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, Theme.Spacing.xl)
+                } else {
+                    LazyVStack(spacing: 0) {
+                        ForEach(Array(groups.enumerated()), id: \.element.language) { groupIdx, group in
+                            let isExpanded = !search.isEmpty || expandedLanguages.contains(group.language) || group.language == selectedLanguage
+
+                            Button {
+                                withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) {
+                                    if expandedLanguages.contains(group.language) {
+                                        expandedLanguages.remove(group.language)
+                                    } else {
+                                        expandedLanguages.insert(group.language)
+                                    }
+                                }
+                            } label: {
+                                HStack(spacing: 8) {
+                                    Text(QuranSettingsSheet.languageFlags[group.language] ?? "🌐")
+                                        .font(.system(size: 18))
+
+                                    Text(group.displayName)
+                                        .font(.system(size: 14, weight: .semibold, design: .rounded))
+                                        .foregroundStyle(Theme.Colors.textPrimary)
+
+                                    Spacer()
+
+                                    Text("\(group.editions.count)")
+                                        .font(.system(size: 11, weight: .bold, design: .rounded))
+                                        .foregroundStyle(Theme.Colors.textTertiary)
+                                        .padding(.horizontal, 8)
+                                        .padding(.vertical, 3)
+                                        .background(
+                                            Capsule()
+                                                .fill(Theme.Colors.surfaceSecondary)
+                                        )
+
+                                    Image(systemName: "chevron.right")
+                                        .font(.system(size: 11, weight: .semibold))
+                                        .foregroundStyle(Theme.Colors.textTertiary)
+                                        .rotationEffect(.degrees(isExpanded ? 90 : 0))
+                                }
+                                .padding(.horizontal, Theme.Spacing.md)
+                                .padding(.vertical, 10)
+                                .background(Theme.Colors.surfaceSecondary.opacity(0.3))
+                            }
+
+                            if isExpanded {
+                                ForEach(Array(group.editions.enumerated()), id: \.element.id) { edIdx, translation in
+                                    Button {
+                                        settings.selectedTranslation = translation.identifier
+                                        onTranslationChanged?()
+                                        dismiss()
+                                    } label: {
+                                        HStack {
+                                            VStack(alignment: .leading, spacing: 2) {
+                                                Text(translation.englishName)
+                                                    .font(.system(size: 14, weight: .medium))
+                                                    .foregroundStyle(Theme.Colors.textPrimary)
+                                                if translation.name != translation.englishName {
+                                                    Text(translation.name)
+                                                        .font(.system(size: 12))
+                                                        .foregroundStyle(Theme.Colors.textTertiary)
+                                                        .lineLimit(1)
+                                                }
+                                            }
+                                            Spacer()
+                                            if settings.selectedTranslation == translation.identifier {
+                                                Image(systemName: "checkmark.circle.fill")
+                                                    .foregroundStyle(Theme.Colors.primary)
+                                                    .font(.system(size: 18))
+                                            }
+                                        }
+                                        .padding(.leading, Theme.Spacing.md + 12)
+                                        .padding(.trailing, Theme.Spacing.md)
+                                        .padding(.vertical, 10)
+                                    }
+
+                                    if edIdx < group.editions.count - 1 {
+                                        Rectangle()
+                                            .fill(Theme.Colors.divider)
+                                            .frame(height: 0.5)
+                                            .padding(.leading, Theme.Spacing.md + 28)
+                                            .padding(.trailing, Theme.Spacing.md)
+                                    }
+                                }
+                            }
+
+                            if groupIdx < groups.count - 1 {
+                                Rectangle()
+                                    .fill(Theme.Colors.divider)
+                                    .frame(height: 0.5)
+                            }
+                        }
+                    }
+                }
+            }
+            .glassCard(radius: Theme.Radius.md, padding: 0)
+            .padding(.horizontal, Theme.Spacing.md)
+            .padding(.top, Theme.Spacing.sm)
+        }
+        .background(Theme.Colors.background)
+        .navigationTitle("Translation")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var searchField: some View {
+        HStack(spacing: Theme.Spacing.sm) {
+            Image(systemName: "magnifyingglass")
+                .font(.system(size: 14, weight: .medium))
+                .foregroundStyle(Theme.Colors.textTertiary)
+
+            TextField("Search language or translator…", text: $search)
+                .font(.system(size: 14))
+                .foregroundStyle(Theme.Colors.textPrimary)
+                .autocorrectionDisabled()
+
+            if !search.isEmpty {
+                Button {
+                    search = ""
+                } label: {
+                    Image(systemName: "xmark.circle.fill")
+                        .font(.system(size: 14))
+                        .foregroundStyle(Theme.Colors.textTertiary)
+                }
+            }
         }
         .padding(.horizontal, Theme.Spacing.md)
         .padding(.vertical, 10)

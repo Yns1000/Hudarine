@@ -69,7 +69,7 @@ struct TajweedGuideSheet: View {
         }
         .background {
             RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
-                .fill(.ultraThinMaterial)
+                .fill(Color(UIColor.secondarySystemGroupedBackground))
         }
         .overlay(
             RoundedRectangle(cornerRadius: Theme.Radius.md, style: .continuous)
