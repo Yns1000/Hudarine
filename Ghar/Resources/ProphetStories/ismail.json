@@ -1,0 +1,93 @@
+{
+  "id": "ismail",
+  "order": 8,
+  "name": "Ismail",
+  "arabicName": "إسماعيل",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'enfant de la vallée",
+        "en": "The child of the valley",
+        "ar": "طفل الوادي"
+      },
+      "trame": {
+        "fr": "Ibrahim laissa une partie de sa famille dans une vallée aride, près de la Maison sacrée, pour qu'ils y prient. Le hadith raconte la suite : sa mère Hajar courut entre Safa et Marwa pour chercher de l'eau. Alors, aux pieds du petit Ismail, l'eau de Zamzam jaillit.",
+        "en": "Ibrahim left part of his family in a barren valley, near the sacred House, so they would pray there. The hadith tells what followed: his mother Hajar ran between Safa and Marwa searching for water. Then, at little Ismail's feet, the water of Zamzam gushed out.",
+        "ar": "ترك إبراهيم بعض أهله في واد قاحل، عند البيت الحرام، ليقيموا الصلاة. ويروي الحديث ما جرى: سعت أمه هاجر بين الصفا والمروة تبحث عن الماء. فتفجّر ماء زمزم عند قدمي إسماعيل الصغير."
+      },
+      "verses": [
+        {
+          "surah": 14,
+          "from": 37,
+          "to": 37
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3364,
+          "label": "Sahih al-Bukhari 3364"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le fils du sacrifice",
+        "en": "The son of the sacrifice",
+        "ar": "الذبيح"
+      },
+      "trame": {
+        "fr": "L'enfant tant attendu grandit. Un jour, Ibrahim vit en songe qu'il devait le sacrifier. Il en parla à son fils, qui répondit : « Ô mon père, fais ce qui t'est commandé. Tu me trouveras patient, si Allah le veut. » Quand tous deux se soumirent, Allah racheta l'enfant par un grand sacrifice.",
+        "en": "The long-awaited child grew up. One day, Ibrahim saw in a dream that he must sacrifice him. He told his son, who replied: “O my father, do as you are commanded. You will find me patient, if Allah wills.” When they both submitted, Allah ransomed the child with a great sacrifice.",
+        "ar": "كبر الغلام الذي طال انتظاره. ورأى إبراهيم يوما في المنام أنه يذبحه. فأخبر ابنه، فقال: يا أبت افعل ما تؤمر. ستجدني إن شاء الله من الصابرين. فلما أسلما، فدى الله الغلام بذبح عظيم."
+      },
+      "verses": [
+        {
+          "surah": 37,
+          "from": 100,
+          "to": 107
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Fidèle à ses promesses",
+        "en": "True to his promises",
+        "ar": "صادق الوعد"
+      },
+      "trame": {
+        "fr": "Le Coran décrit Ismail en peu de mots, mais forts. Il était fidèle à ses promesses. Il était messager et prophète. Et il ordonnait à sa famille la prière et la zakât.",
+        "en": "The Quran describes Ismail in few words, but strong ones. He was true to his promises. He was a messenger and a prophet. And he ordered his family to pray and to give zakat.",
+        "ar": "يصف القرآن إسماعيل بكلمات قليلة قوية. كان صادق الوعد. وكان رسولا نبيا. وكان يأمر أهله بالصلاة والزكاة."
+      },
+      "verses": [
+        {
+          "surah": 19,
+          "from": 54,
+          "to": 55
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Bâtisseur de la Maison",
+        "en": "Builder of the House",
+        "ar": "باني البيت"
+      },
+      "trame": {
+        "fr": "Ismail aida son père à bâtir la Kaaba. Ensemble, ils élevaient les murs en priant : « Notre Seigneur, accepte cela de nous. Et envoie parmi nos descendants un messager. »",
+        "en": "Ismail helped his father build the Kaaba. Together, they raised the walls, praying: “Our Lord, accept this from us. And send among our descendants a messenger.”",
+        "ar": "أعان إسماعيل أباه على بناء الكعبة. وكانا يرفعان القواعد ويدعوان: ربنا تقبّل منا. وابعث في ذريتنا رسولا منهم."
+      },
+      "verses": [
+        {
+          "surah": 2,
+          "from": 127,
+          "to": 129
+        }
+      ]
+    }
+  ]
+}

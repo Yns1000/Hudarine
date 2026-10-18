@@ -1,0 +1,169 @@
+{
+  "id": "wudu",
+  "order": 1,
+  "name": {
+    "fr": "Les petites ablutions",
+    "en": "The ablution (wudu)",
+    "ar": "الوضوء"
+  },
+  "arabicName": "الوضوء",
+  "icon": "drop.fill",
+  "systemIcon": true,
+  "reviewed": false,
+  "steps": [
+    {
+      "title": {
+        "fr": "Les mains",
+        "en": "Your hands",
+        "ar": "اليدان"
+      },
+      "text": {
+        "fr": "Verse de l'eau sur tes mains et lave-les trois fois, en commençant par la droite : le Prophète ﷺ aimait commencer par la droite dans sa purification. C'est le premier geste d'Uthman quand il a montré les ablutions du Prophète ﷺ.",
+        "en": "Pour water over your hands and wash them three times, starting with the right: the Prophet ﷺ loved to begin with the right side in his purification. That is how Uthman began when he showed the Prophet's ﷺ ablution.",
+        "ar": "اصبب الماء على يديك واغسلهما ثلاث مرات، مبتدئا باليمنى: فقد كان النبي ﷺ يحب التيمن في طهوره. هكذا بدأ عثمان حين أرى الناس وضوء النبي ﷺ."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 4,
+          "number": 159,
+          "label": "Sahih al-Bukhari 159"
+        },
+        {
+          "collection": "bukhari",
+          "section": 4,
+          "number": 168,
+          "label": "Sahih al-Bukhari 168"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La bouche et le nez",
+        "en": "Mouth and nose",
+        "ar": "المضمضة والاستنشاق"
+      },
+      "text": {
+        "fr": "Prends une gorgée d'eau, rince ta bouche et recrache. Puis aspire un peu d'eau par le nez et souffle-la. Trois fois chacun.",
+        "en": "Take some water, rinse your mouth and spit it out. Then sniff a little water into your nose and blow it out. Three times each.",
+        "ar": "خذ ماء وتمضمض ثم اطرحه، ثم استنشق قليلًا من الماء واستنثره. ثلاث مرات."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 4,
+          "number": 159,
+          "label": "Sahih al-Bukhari 159"
+        },
+        {
+          "collection": "muslim",
+          "section": 2,
+          "number": 538,
+          "label": "Sahih Muslim 226a"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le visage",
+        "en": "Your face",
+        "ar": "الوجه"
+      },
+      "text": {
+        "fr": "Lave tout ton visage trois fois : du haut du front au menton, et d'une oreille à l'autre. C'est l'ordre du verset : lavez vos visages.",
+        "en": "Wash your whole face three times: from the top of the forehead to the chin, ear to ear. It is the order of the verse: wash your faces.",
+        "ar": "اغسل وجهك كله ثلاث مرات: من منبت الشعر إلى الذقن ومن الأذن إلى الأذن. وهو أمر الآية: فاغسلوا وجوهكم."
+      },
+      "verses": [
+        {
+          "surah": 5,
+          "from": 6,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les bras",
+        "en": "Your arms",
+        "ar": "الذراعان"
+      },
+      "text": {
+        "fr": "Lave ton avant-bras droit jusqu'au coude inclus, trois fois. Puis fais pareil avec le gauche.",
+        "en": "Wash your right forearm up to and including the elbow, three times. Then do the same with the left.",
+        "ar": "اغسل ذراعك اليمنى إلى المرفق ثلاث مرات، ثم اليسرى كذلك."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 4,
+          "number": 159,
+          "label": "Sahih al-Bukhari 159"
+        },
+        {
+          "collection": "muslim",
+          "section": 2,
+          "number": 538,
+          "label": "Sahih Muslim 226a"
+        },
+        {
+          "collection": "bukhari",
+          "section": 4,
+          "number": 168,
+          "label": "Sahih al-Bukhari 168"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La tête",
+        "en": "Your head",
+        "ar": "الرأس"
+      },
+      "text": {
+        "fr": "Mouille tes mains et passe-les sur ta tête, de l'avant vers l'arrière, une seule fois.",
+        "en": "Wet your hands and wipe them over your head, front to back, once.",
+        "ar": "بلّل يديك وامسح بهما رأسك من الأمام إلى الخلف مرة واحدة."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 4,
+          "number": 159,
+          "label": "Sahih al-Bukhari 159"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les pieds",
+        "en": "Your feet",
+        "ar": "القدمان"
+      },
+      "text": {
+        "fr": "Lave ton pied droit jusqu'à la cheville, trois fois, puis le gauche. Et retiens la promesse du Prophète ﷺ : celui qui fait ses ablutions ainsi puis prie deux unités avec le cœur présent, ses péchés passés lui sont pardonnés.",
+        "en": "Wash your right foot up to the ankle three times, then the left. And remember the Prophet's ﷺ promise: whoever makes ablution like this then prays two units with a present heart, his past sins are forgiven.",
+        "ar": "اغسل قدمك اليمنى إلى الكعبين ثلاثًا ثم اليسرى. واذكر وعد النبي ﷺ: من توضأ هكذا ثم صلى ركعتين لا يحدّث فيهما نفسه غُفر له ما تقدم من ذنبه."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 4,
+          "number": 159,
+          "label": "Sahih al-Bukhari 159"
+        },
+        {
+          "collection": "bukhari",
+          "section": 4,
+          "number": 168,
+          "label": "Sahih al-Bukhari 168"
+        }
+      ]
+    }
+  ]
+}

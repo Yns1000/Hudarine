@@ -1,0 +1,66 @@
+{
+  "id": "zakariyya",
+  "order": 22,
+  "name": "Zakariyya",
+  "arabicName": "زكريا",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'invocation secrète",
+        "en": "The secret supplication",
+        "ar": "النداء الخفي"
+      },
+      "trame": {
+        "fr": "Devenu vieux, Zakariyya appela son Seigneur en secret. Il dit : « Mes os se sont affaiblis, mes cheveux ont blanchi. Mais jamais je n'ai été déçu en Te priant. Ô mon Seigneur, donne-moi un héritier. »",
+        "en": "Grown old, Zakariyya called his Lord in secret. He said: “My bones have grown weak, my hair has turned white. But I have never been let down when I prayed to You. O my Lord, grant me an heir.”",
+        "ar": "لما كبر زكريا، نادى ربه في الخفاء. قال: وهن عظمي، واشتعل رأسي شيبا. ولم أكن بدعائك ربّ شقيا. ربّ هب لي وليا."
+      },
+      "verses": [
+        {
+          "surah": 19,
+          "from": 2,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La bonne nouvelle",
+        "en": "The good news",
+        "ar": "البشرى"
+      },
+      "trame": {
+        "fr": "Allah lui répondit : « Ô Zakariyya, Nous t'annonçons un fils. Son nom sera Yahya, un nom que personne n'a porté avant lui. » Zakariyya demanda un signe. Allah lui dit : tu ne pourras pas parler aux gens pendant trois nuits, alors invite-les à prier matin et soir.",
+        "en": "Allah answered him: “O Zakariyya, We give you the good news of a son. His name will be Yahya, a name no one has borne before him.” Zakariyya asked for a sign. Allah told him: you will not be able to speak to people for three nights, so call them to pray morning and evening.",
+        "ar": "فأجابه الله: يا زكريا، إنا نبشّرك بغلام. اسمه يحيى، لم نجعل له من قبل سميا. فطلب زكريا آية. فقال له الله: لن تستطيع أن تكلّم الناس ثلاث ليال، فادعُهم إلى الصلاة بكرة وعشيا."
+      },
+      "verses": [
+        {
+          "surah": 19,
+          "from": 7,
+          "to": 11
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Au sanctuaire",
+        "en": "At the sanctuary",
+        "ar": "في المحراب"
+      },
+      "trame": {
+        "fr": "Zakariyya prenait soin de Maryam. Chaque fois qu'il entrait la voir, il trouvait auprès d'elle des fruits hors saison. Émerveillé, il pria : « Seigneur, donne-moi une belle descendance. Tu es Celui qui entend la prière. »",
+        "en": "Zakariyya took care of Maryam. Each time he came to see her, he found with her fruits out of season. In wonder, he prayed: “My Lord, grant me good offspring. You are the One who hears prayer.”",
+        "ar": "كان زكريا يرعى مريم. وكلما دخل عليها المحراب، وجد عندها رزقا في غير حينه. فتعجّب ودعا: ربّ هب لي ذرية طيبة. إنك سميع الدعاء."
+      },
+      "verses": [
+        {
+          "surah": 3,
+          "from": 37,
+          "to": 41
+        }
+      ]
+    }
+  ]
+}

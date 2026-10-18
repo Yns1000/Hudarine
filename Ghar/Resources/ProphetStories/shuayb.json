@@ -1,0 +1,85 @@
+{
+  "id": "shuayb",
+  "order": 13,
+  "name": "Shu'ayb",
+  "arabicName": "شعيب",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'appel à Madyan",
+        "en": "The call to Madyan",
+        "ar": "دعوة مدين"
+      },
+      "trame": {
+        "fr": "Allah envoya Shu'ayb au peuple de Madyan. Il leur dit : « Adorez Allah. Et ne trichez pas sur la mesure ni sur le poids. Je vous vois dans l'aisance, mais je crains pour vous le châtiment d'un jour qui enveloppera tout. »",
+        "en": "Allah sent Shu'ayb to the people of Madyan. He told them: “Worship Allah. And do not cheat in measure or weight. I see you in comfort, but I fear for you the punishment of an all-encompassing day.”",
+        "ar": "أرسل الله شعيبا إلى قوم مدين. قال لهم: اعبدوا الله. ولا تنقصوا المكيال والميزان. إني أراكم بخير، وأخاف عليكم عذاب يوم محيط."
+      },
+      "verses": [
+        {
+          "surah": 11,
+          "from": 84,
+          "to": 90
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Une preuve évidente",
+        "en": "A clear proof",
+        "ar": "بينة"
+      },
+      "trame": {
+        "fr": "Shu'ayb leur répéta : « Donnez la pleine mesure et le juste poids. Ne semez pas le désordre sur la terre. » Les chefs le menacèrent de l'expulser. Alors un tremblement de terre saisit ceux qui l'avaient traité de menteur : au matin, ils gisaient sans vie. On entend aussi sa prière : « Notre Seigneur, tranche entre nous et notre peuple, en toute vérité. »",
+        "en": "Shu'ayb repeated to them: “Give full measure and just weight. Do not spread corruption on the earth.” The chiefs threatened to expel him. Then an earthquake seized those who had called him a liar: in the morning, they lay lifeless. His prayer is also heard: “Our Lord, decide between us and our people, in truth.”",
+        "ar": "أعاد شعيب: أوفوا الكيل والميزان. ولا تفسدوا في الأرض. فهدّده الملأ بالطرد. فأخذت الذين كذّبوه الرجفة: فأصبحوا في دارهم جاثمين. ويُسمع دعاؤه: ربنا افتح بيننا وبين قومنا بالحق."
+      },
+      "verses": [
+        {
+          "surah": 7,
+          "from": 85,
+          "to": 93
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les gens d'Al-Ayka",
+        "en": "The people of Al-Ayka",
+        "ar": "أصحاب الأيكة"
+      },
+      "trame": {
+        "fr": "Shu'ayb fut aussi envoyé aux gens d'Al-Ayka. Il leur dit : « Donnez la pleine mesure. Pesez avec une balance juste. Ne volez pas les gens sur leurs biens. Et craignez Celui qui vous a créés, vous et les peuples d'avant. »",
+        "en": "Shu'ayb was also sent to the people of Al-Ayka. He told them: “Give full measure. Weigh with a just balance. Do not cheat people of their goods. And fear the One who created you, and the peoples before you.”",
+        "ar": "أُرسل شعيب أيضا إلى أصحاب الأيكة. قال لهم: أوفوا الكيل. وزنوا بالقسطاس المستقيم. ولا تبخسوا الناس أشياءهم. واتقوا الذي خلقكم والأولين."
+      },
+      "verses": [
+        {
+          "surah": 26,
+          "from": 176,
+          "to": 184
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le cri",
+        "en": "The cry",
+        "ar": "الصيحة"
+      },
+      "trame": {
+        "fr": "Ils répondirent à Shu'ayb : « Sans ta famille, nous t'aurions lapidé. » Mais le châtiment vint : un grand cri les saisit, et au matin ils gisaient sans vie dans leurs maisons. Ainsi les Madyan disparurent, comme avaient disparu les Thamud.",
+        "en": "They answered Shu'ayb: “Were it not for your family, we would have stoned you.” But the punishment came: a great cry seized them, and in the morning they lay lifeless in their homes. So Madyan vanished, as the Thamud had vanished.",
+        "ar": "قالوا لشعيب: لولا رهطك لرجمناك. لكن العذاب جاء: أخذتهم الصيحة، فأصبحوا في ديارهم جاثمين. فبعُدت مدين كما بعُدت ثمود."
+      },
+      "verses": [
+        {
+          "surah": 11,
+          "from": 91,
+          "to": 95
+        }
+      ]
+    }
+  ]
+}

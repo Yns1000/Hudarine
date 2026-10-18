@@ -1,0 +1,66 @@
+{
+  "id": "ishaq",
+  "order": 9,
+  "name": "Ishaq",
+  "arabicName": "إسحاق",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "La bonne nouvelle",
+        "en": "The good news",
+        "ar": "البشرى"
+      },
+      "trame": {
+        "fr": "Des envoyés vinrent chez Ibrahim et le saluèrent. Son épouse se tenait là, debout, et elle se mit à rire. Alors ils lui annoncèrent la naissance d'Ishaq, et après lui, de Ya'qub. Elle s'étonna : « Un enfant, à mon âge ? »",
+        "en": "Messengers came to Ibrahim and greeted him. His wife stood there, and she began to laugh. Then they gave her the good news of Ishaq, and after him, of Ya'qub. She marvelled: “A child, at my age?”",
+        "ar": "جاء الرسل إلى إبراهيم فسلّموا عليه. وكانت امرأته قائمة، فضحكت. فبشّروها بإسحاق، ومن بعده يعقوب. فتعجّبت: أألد وأنا عجوز؟"
+      },
+      "verses": [
+        {
+          "surah": 11,
+          "from": 69,
+          "to": 73
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Béni",
+        "en": "Blessed",
+        "ar": "مبارك"
+      },
+      "trame": {
+        "fr": "Allah annonça à Ibrahim la naissance d'Ishaq, un prophète parmi les gens de bien. Et Il les bénit tous les deux, le père et le fils.",
+        "en": "Allah gave Ibrahim the good news of Ishaq, a prophet among the righteous. And He blessed them both, the father and the son.",
+        "ar": "بشّر الله إبراهيم بإسحاق، نبيا من الصالحين. وبارك عليهما، الأب والابن."
+      },
+      "verses": [
+        {
+          "surah": 37,
+          "from": 112,
+          "to": 113
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le don après la séparation",
+        "en": "The gift after the parting",
+        "ar": "الهبة بعد الاعتزال"
+      },
+      "trame": {
+        "fr": "Ishaq naquit après un grand sacrifice. Ibrahim avait quitté sa famille et leurs idoles pour Allah. Alors Allah lui offrit Ishaq et Yaqub, et fit de chacun un prophète. Il les entoura de Sa miséricorde et leur donna une belle renommée de vérité. Ishaq fut l'enfant de la consolation, donné à un père qui avait tout laissé pour son Seigneur.",
+        "en": "Ishaq was born after a great sacrifice. Ibrahim had left his family and their idols for Allah. So Allah gave him Ishaq and Yaqub, and made each of them a prophet. He wrapped them in His mercy and gave them a noble name of truth. Ishaq was the child of comfort, given to a father who had left everything for his Lord.",
+        "ar": "وُلد إسحاق بعد تضحية كبيرة. كان إبراهيم قد اعتزل أهله وأصنامهم لأجل الله. فوهب الله له إسحاق ويعقوب، وجعل كلا منهما نبيا. وشملهم برحمته، وجعل لهم لسان صدق عليا. كان إسحاق ولد السلوى، هبة لأب ترك كل شيء لربه."
+      },
+      "verses": [
+        {
+          "surah": 19,
+          "from": 49,
+          "to": 50
+        }
+      ]
+    }
+  ]
+}

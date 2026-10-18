@@ -1,0 +1,207 @@
+{
+  "id": "nuh",
+  "order": 3,
+  "name": "Nuh",
+  "arabicName": "نوح",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'appel, nuit et jour",
+        "en": "The call, night and day",
+        "ar": "الدعوة ليلا ونهارا"
+      },
+      "trame": {
+        "fr": "Nuh appela son peuple nuit et jour, en secret et devant tous. Il leur disait : « Demandez pardon à votre Seigneur, et Il vous enverra une pluie abondante. » Mais ils mettaient leurs doigts dans leurs oreilles et se cachaient sous leurs vêtements. Alors Nuh remit son affaire à Allah.",
+        "en": "Nuh called his people night and day, in secret and in the open. He told them: “Ask forgiveness of your Lord, and He will send you abundant rain.” But they put their fingers in their ears and hid under their clothes. So Nuh left his affair to Allah.",
+        "ar": "دعا نوح قومه ليلا ونهارا، سرا وجهارا. كان يقول لهم: استغفروا ربكم، يرسل السماء عليكم مدرارا. لكنهم جعلوا أصابعهم في آذانهم واستغشوا ثيابهم. ففوّض نوح أمره إلى الله."
+      },
+      "verses": [
+        {
+          "surah": 71,
+          "from": 1,
+          "to": 28
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3339,
+          "label": "Sahih al-Bukhari 3339"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Face aux notables",
+        "en": "Facing the notables",
+        "ar": "أمام الملأ"
+      },
+      "trame": {
+        "fr": "Les chefs du peuple méprisaient Nuh. Ils disaient : « Ce n'est qu'un homme comme nous, et seuls les plus faibles le suivent. » Nuh répondit qu'il ne demandait aucune richesse. Et il refusa de chasser les croyants, même les plus humbles.",
+        "en": "The chiefs of the people looked down on Nuh. They said: “He is only a man like us, and only the weakest follow him.” Nuh answered that he asked for no wealth. And he refused to drive away the believers, even the humblest.",
+        "ar": "احتقر أشراف القوم نوحا. قالوا: ما هو إلا بشر مثلنا، وما اتبعه إلا أراذلنا. فأجاب نوح أنه لا يسألهم مالا. وأبى أن يطرد المؤمنين، ولو كانوا ضعفاء."
+      },
+      "verses": [
+        {
+          "surah": 11,
+          "from": 25,
+          "to": 35
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La construction de l'arche",
+        "en": "The building of the ark",
+        "ar": "صنع السفينة"
+      },
+      "trame": {
+        "fr": "Allah révéla à Nuh que plus personne ne croirait désormais. Alors Il lui ordonna de construire une arche. Nuh la bâtit sous le regard d'Allah, pendant que son peuple se moquait de lui. Puis il y fit monter un couple de chaque espèce, et sa famille, sauf ceux qui avaient mécru.",
+        "en": "Allah revealed to Nuh that no one else would believe. So He ordered him to build an ark. Nuh built it under Allah's watch, while his people mocked him. Then he brought aboard a pair of every kind, and his family, except those who had disbelieved.",
+        "ar": "أوحى الله إلى نوح أنه لن يؤمن أحد بعد اليوم. فأمره أن يصنع الفلك. فبناه نوح بأعين الله، وقومه يسخرون منه. ثم حمل فيه من كل زوجين اثنين، وأهله، إلا من كفر."
+      },
+      "verses": [
+        {
+          "surah": 11,
+          "from": 36,
+          "to": 41
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Un débarquement béni",
+        "en": "A blessed landing",
+        "ar": "منزل مبارك"
+      },
+      "trame": {
+        "fr": "Le même récit, en plus court. Nuh appela son peuple à n'adorer qu'Allah. Les chefs le traitèrent de fou. Puis Allah lui ordonna de construire le bateau. Et Nuh pria : « Seigneur, fais-moi descendre en un lieu béni. »",
+        "en": "The same story, more briefly. Nuh called his people to worship Allah alone. The chiefs called him mad. Then Allah ordered him to build the ship. And Nuh prayed: “My Lord, let me land in a blessed place.”",
+        "ar": "القصة نفسها، بإيجاز. دعا نوح قومه أن يعبدوا الله وحده. فرماه الملأ بالجنون. ثم أمره الله أن يصنع الفلك. فدعا نوح: ربّ أنزلني منزلا مباركا."
+      },
+      "verses": [
+        {
+          "surah": 23,
+          "from": 23,
+          "to": 30
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le déluge et le fils",
+        "en": "The flood and the son",
+        "ar": "الطوفان والابن"
+      },
+      "trame": {
+        "fr": "L'arche voguait sur des vagues hautes comme des montagnes. Le fils de Nuh refusa de monter : « Je me réfugierai sur une montagne », dit-il. Mais rien ne le sauva. Puis, sur l'ordre d'Allah, l'eau se retira, et l'arche se posa sur le mont Judi. Nuh descendit avec la paix et les bénédictions d'Allah.",
+        "en": "The ark sailed on waves as high as mountains. Nuh's son refused to board: “I will take shelter on a mountain,” he said. But nothing saved him. Then, by Allah's command, the water withdrew, and the ark came to rest on Mount Judi. Nuh came down with Allah's peace and blessings.",
+        "ar": "جرت الفلك في موج كالجبال. فأبى ابن نوح أن يركب: سآوي إلى جبل، قال. لكن لم ينجه شيء. ثم بأمر الله غاض الماء، واستوت الفلك على الجودي. فهبط نوح بسلام وبركات من الله."
+      },
+      "verses": [
+        {
+          "surah": 11,
+          "from": 42,
+          "to": 48
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les portes du ciel",
+        "en": "The gates of heaven",
+        "ar": "أبواب السماء"
+      },
+      "trame": {
+        "fr": "On traita Nuh de menteur et de fou. Alors il appela son Seigneur : « Je suis vaincu, secours-moi. » Aussitôt, les portes du ciel s'ouvrirent sur une eau torrentielle, et la terre jaillit en sources. Nuh fut porté sur son arche, faite de planches et de clous.",
+        "en": "Nuh was called a liar and a madman. So he called his Lord: “I am overcome, help me.” At once, the gates of heaven opened with pouring water, and the earth burst forth in springs. Nuh was carried on his ark, made of planks and nails.",
+        "ar": "رُمي نوح بالكذب والجنون. فنادى ربه: إني مغلوب فانتصر. ففُتحت أبواب السماء بماء منهمر، وتفجّرت الأرض عيونا. فحُمل نوح على الفلك، ذات ألواح ودُسُر."
+      },
+      "verses": [
+        {
+          "surah": 54,
+          "from": 9,
+          "to": 17
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Aucun salaire demandé",
+        "en": "No wage asked",
+        "ar": "بلا أجر"
+      },
+      "trame": {
+        "fr": "Nuh ne demandait aucun salaire : sa récompense était auprès du Seigneur des mondes. On lui demanda de chasser les gens les plus humbles, mais il refusa. Alors Allah le sauva, lui et les siens, dans l'arche remplie.",
+        "en": "Nuh asked for no reward: his reward was with the Lord of the worlds. He was asked to drive away the humblest people, but he refused. So Allah saved him and his family in the laden ark.",
+        "ar": "لم يسأل نوح أجرا: أجره على رب العالمين. طُلب منه أن يطرد الضعفاء، فأبى. فنجّاه الله وأهله في الفلك المشحون."
+      },
+      "verses": [
+        {
+          "surah": 26,
+          "from": 105,
+          "to": 122
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Mille ans moins cinquante",
+        "en": "A thousand years less fifty",
+        "ar": "ألف سنة إلا خمسين"
+      },
+      "trame": {
+        "fr": "Le Coran donne un chiffre qui montre la patience de Nuh : il resta parmi son peuple mille ans moins cinquante années. Neuf cent cinquante ans d'appel, de moqueries et de constance. Puis le déluge emporta les injustes. Allah sauva Nuh et les gens de l'arche, et fit de ce sauvetage un signe pour le monde entier.",
+        "en": "The Quran gives a number that shows Nuh's patience: he stayed among his people a thousand years less fifty. Nine hundred and fifty years of calling, mockery and steadfastness. Then the flood swept away the wrongdoers. Allah saved Nuh and the people of the ark, and made that rescue a sign for the whole world.",
+        "ar": "يعطي القرآن رقما يُظهر صبر نوح: لبث في قومه ألف سنة إلا خمسين عاما. تسعمائة وخمسون سنة من الدعوة والسخرية والثبات. ثم أخذ الطوفان الظالمين. فأنجى الله نوحا وأصحاب السفينة، وجعل ذلك آية للعالمين."
+      },
+      "verses": [
+        {
+          "surah": 29,
+          "from": 14,
+          "to": 15
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le Meilleur Répondeur",
+        "en": "The Best of responders",
+        "ar": "خير المجيبين"
+      },
+      "trame": {
+        "fr": "La sourate As-Saffat résume l'histoire vue du ciel. Allah dit : « Nuh Nous a appelés, et Nous sommes le Meilleur à répondre. » Il le sauva, lui et sa famille, du grand malheur. Ce fut sa descendance qui continua sur terre. Et son nom resta en héritage : « Paix sur Nuh dans tout l'univers. » C'est ainsi qu'Allah récompense ceux qui font le bien.",
+        "en": "The Surah of As-Saffat sums up the story as seen from heaven. Allah says: “Nuh called upon Us, and We are the Best to respond.” He saved him and his family from the great distress. It was his offspring who continued on earth. And his name remained as a legacy: “Peace upon Nuh among all the worlds.” This is how Allah rewards those who do good.",
+        "ar": "تلخّص سورة الصافات القصة كما تُرى من السماء. يقول الله: ولقد نادانا نوح، فنعم المجيبون. فنجّاه وأهله من الكرب العظيم. وكانت ذريته هي الباقية. وبقي اسمه إرثا: سلام على نوح في العالمين. هكذا يجزي الله المحسنين."
+      },
+      "verses": [
+        {
+          "surah": 37,
+          "from": 75,
+          "to": 82
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La femme de Nuh",
+        "en": "The wife of Nuh",
+        "ar": "امرأة نوح"
+      },
+      "trame": {
+        "fr": "Le Coran donne en exemple la femme de Nuh et la femme de Lut. Elles vivaient auprès de deux serviteurs vertueux d'Allah, mais elles les trahirent en refusant de croire. Leurs maris prophètes ne purent rien pour elles devant Allah. Et il leur fut dit : « Entrez au Feu avec ceux qui y entrent. » Même sous le toit d'un prophète, la foi reste le choix de chacun.",
+        "en": "The Quran gives as an example the wife of Nuh and the wife of Lut. They lived with two righteous servants of Allah, but they betrayed them by refusing to believe. Their prophet husbands could do nothing for them before Allah. And it was said to them: “Enter the Fire with those who enter.” Even under a prophet's roof, faith remains each person's own choice.",
+        "ar": "يضرب القرآن مثلا امرأة نوح وامرأة لوط. كانتا عند عبدين صالحين من عباد الله، فخانتاهما بالكفر. فلم يُغنِ عنهما زوجاهما النبيان من الله شيئا. وقيل لهما: ادخلا النار مع الداخلين. حتى تحت سقف نبي، يبقى الإيمان اختيار كل نفس."
+      },
+      "verses": [
+        {
+          "surah": 66,
+          "from": 10,
+          "to": 10
+        }
+      ]
+    }
+  ]
+}

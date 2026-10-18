@@ -1,0 +1,150 @@
+{
+  "id": "salih",
+  "order": 5,
+  "name": "Salih",
+  "arabicName": "صالح",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'appel aux Thamud",
+        "en": "The call to Thamud",
+        "ar": "دعوة ثمود"
+      },
+      "trame": {
+        "fr": "Allah envoya Salih aux Thamud. Il leur dit : « C'est Allah qui vous a créés de la terre et vous y a installés. Demandez-Lui pardon et revenez à Lui. »",
+        "en": "Allah sent Salih to the Thamud. He told them: “It is Allah who created you from the earth and settled you upon it. Ask Him for forgiveness and turn back to Him.”",
+        "ar": "أرسل الله صالحا إلى ثمود. قال لهم: هو الله الذي أنشأكم من الأرض وأسكنكم فيها. فاستغفروه وتوبوا إليه."
+      },
+      "verses": [
+        {
+          "surah": 11,
+          "from": 61,
+          "to": 63
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les bâtisseurs insouciants",
+        "en": "The heedless builders",
+        "ar": "البناؤون الغافلون"
+      },
+      "trame": {
+        "fr": "Les Thamud étaient habiles : ils taillaient des maisons dans les montagnes, sûrs de leur force. Salih leur dit : « Craignez Allah, et n'obéissez pas à ceux qui sèment le désordre. »",
+        "en": "The Thamud were skilled: they carved houses into the mountains, sure of their strength. Salih told them: “Fear Allah, and do not obey those who spread corruption.”",
+        "ar": "كانت ثمود ماهرة: تنحت البيوت في الجبال، واثقة بقوتها. قال لهم صالح: اتقوا الله، ولا تطيعوا المفسدين."
+      },
+      "verses": [
+        {
+          "surah": 26,
+          "from": 141,
+          "to": 152
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La chamelle",
+        "en": "The she-camel",
+        "ar": "الناقة"
+      },
+      "trame": {
+        "fr": "Allah envoya une chamelle comme signe. Salih dit : « Laissez-la manger librement, et ne lui faites aucun mal. » Mais le plus méchant d'entre eux la tua.",
+        "en": "Allah sent a she-camel as a sign. Salih said: “Let her graze freely, and do her no harm.” But the most wicked among them killed her.",
+        "ar": "أرسل الله ناقة آية. قال صالح: ذروها تأكل بحرية، ولا تمسّوها بسوء. لكن أشقاهم عقرها."
+      },
+      "verses": [
+        {
+          "surah": 91,
+          "from": 11,
+          "to": 15
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les neuf comploteurs",
+        "en": "The nine plotters",
+        "ar": "الرهط التسعة"
+      },
+      "trame": {
+        "fr": "Dans la ville, neuf hommes semaient le désordre. Ils jurèrent d'attaquer Salih et sa famille pendant la nuit. Ils firent leur plan, mais Allah avait le Sien, sans qu'ils le sachent. Leurs maisons furent vidées, et les croyants furent sauvés.",
+        "en": "In the city, nine men spread corruption. They swore to attack Salih and his family by night. They made their plan, but Allah had His, without their knowing. Their houses were emptied, and the believers were saved.",
+        "ar": "في المدينة، كان تسعة رهط يفسدون. أقسموا أن يهجموا على صالح وأهله ليلا. دبّروا مكرهم، ولله مكره وهم لا يشعرون. فخوت بيوتهم، ونجا المؤمنون."
+      },
+      "verses": [
+        {
+          "surah": 27,
+          "from": 45,
+          "to": 53
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Trois jours",
+        "en": "Three days",
+        "ar": "ثلاثة أيام"
+      },
+      "trame": {
+        "fr": "Après qu'ils eurent tué la chamelle, Salih leur dit : « Profitez encore de vos maisons pendant trois jours. » Puis un grand cri saisit les injustes. Au matin, ils gisaient sans vie, comme s'ils n'avaient jamais habité là.",
+        "en": "After they killed the she-camel, Salih told them: “Enjoy your homes for three more days.” Then a great cry seized the wrongdoers. In the morning, they lay lifeless, as if they had never lived there.",
+        "ar": "بعد أن عقروا الناقة، قال لهم صالح: تمتعوا في دياركم ثلاثة أيام. ثم أخذت الظالمين الصيحة. فأصبحوا في ديارهم جاثمين، كأن لم يسكنوا فيها."
+      },
+      "verses": [
+        {
+          "surah": 11,
+          "from": 64,
+          "to": 68
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La chamelle d'Allah",
+        "en": "The she-camel of Allah",
+        "ar": "ناقة الله"
+      },
+      "trame": {
+        "fr": "Salih leur montra le signe : « Voici la chamelle d'Allah. Laissez-la manger sur la terre d'Allah, et ne lui faites aucun mal. » Mais les chefs orgueilleux la tuèrent, puis défièrent Salih : « Apporte-nous le châtiment ! » Un tremblement de terre les saisit, et au matin ils gisaient sans vie. Des siècles plus tard, en passant près de leurs ruines à Al-Hijr, le Prophète Muhammad ﷺ dira : « N'entrez chez ces gens châtiés qu'en pleurant. »",
+        "en": "Salih showed them the sign: “This is the she-camel of Allah. Let her graze on Allah's earth, and do her no harm.” But the proud chiefs killed her, then challenged Salih: “Bring us the punishment!” An earthquake seized them, and in the morning they lay lifeless. Centuries later, passing by their ruins at Al-Hijr, the Prophet Muhammad ﷺ would say: “Do not enter upon these punished people except in tears.”",
+        "ar": "أراهم صالح الآية: هذه ناقة الله. ذروها تأكل في أرض الله، ولا تمسّوها بسوء. لكن الملأ المستكبرين عقروها، ثم تحدّوا صالحا: ائتنا بالعذاب! فأخذتهم الرجفة، فأصبحوا جاثمين. وبعد قرون، مرّ النبي محمد ﷺ بديارهم في الحِجر فقال: لا تدخلوا على هؤلاء المعذبين إلا أن تكونوا باكين."
+      },
+      "verses": [
+        {
+          "surah": 7,
+          "from": 73,
+          "to": 79
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3380,
+          "label": "Sahih al-Bukhari 3380"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'eau partagée",
+        "en": "The shared water",
+        "ar": "قسمة الماء"
+      },
+      "trame": {
+        "fr": "L'épreuve était simple : l'eau devait être partagée entre la chamelle et le peuple, chacun buvant à son tour. Mais ils appelèrent l'un des leurs, qui prit une lame et tua la chamelle. Alors un seul Cri suffit : ils furent réduits comme de la paille sèche.",
+        "en": "The test was simple: the water was to be shared between the she-camel and the people, each drinking in turn. But they called one of their own, who took a blade and killed the she-camel. Then a single Cry was enough: they were left like dry straw.",
+        "ar": "كانت الفتنة بسيطة: الماء قسمة بين الناقة والقوم، كل يشرب في نوبته. لكنهم نادوا صاحبهم، فتناول حديدة وعقرها. فكانت صيحة واحدة: فصاروا كهشيم المحتظر."
+      },
+      "verses": [
+        {
+          "surah": 54,
+          "from": 23,
+          "to": 31
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "alyasa",
+  "order": 20,
+  "name": "Al-Yasa'",
+  "arabicName": "اليسع",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "Parmi les meilleurs",
+        "en": "Among the best",
+        "ar": "من الأخيار"
+      },
+      "trame": {
+        "fr": "Le Coran cite Al-Yasa parmi les prophètes qu'Allah a préférés au reste du monde. Il les a choisis et guidés vers un chemin droit. Il était parmi les meilleurs.",
+        "en": "The Quran names Al-Yasa among the prophets Allah favoured above all the worlds. He chose them and guided them to a straight path. He was among the best.",
+        "ar": "يذكر القرآن اليسع من الأنبياء الذين فضّلهم الله على العالمين. اختارهم وهداهم إلى صراط مستقيم. وكان من الأخيار."
+      },
+      "verses": [
+        {
+          "surah": 6,
+          "from": 86,
+          "to": 87
+        },
+        {
+          "surah": 38,
+          "from": 48,
+          "to": 48
+        }
+      ]
+    }
+  ]
+}

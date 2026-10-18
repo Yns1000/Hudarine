@@ -1,0 +1,47 @@
+{
+  "id": "ilyas",
+  "order": 19,
+  "name": "Ilyas",
+  "arabicName": "إلياس",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "Face à Baal",
+        "en": "Facing Baal",
+        "ar": "في مواجهة بعل"
+      },
+      "trame": {
+        "fr": "Ilyas dit à son peuple : « Allez-vous prier Baal et abandonner le meilleur des créateurs ? » Mais ils le traitèrent de menteur. Pourtant Allah garda son souvenir vivant, avec ce salut : « Paix sur Ilyas. »",
+        "en": "Ilyas said to his people: “Will you call upon Baal and forsake the best of creators?” But they called him a liar. Yet Allah kept his memory alive, with this greeting: “Peace upon Ilyas.”",
+        "ar": "قال إلياس لقومه: أتدعون بعلا وتذرون أحسن الخالقين؟ لكنهم كذّبوه. ومع ذلك أبقى الله ذكره حيا، بهذا السلام: سلام على إل ياسين."
+      },
+      "verses": [
+        {
+          "surah": 37,
+          "from": 123,
+          "to": 132
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Parmi les gens de bien",
+        "en": "Among the righteous",
+        "ar": "من الصالحين"
+      },
+      "trame": {
+        "fr": "Le Coran cite Ilyas parmi les prophètes guidés, aux côtés de Zakariyya, Yahya et Isa. Tous étaient parmi les gens de bien. Le Coran ne raconte qu'un seul moment de sa vie, mais il le place dans cette longue lignée de lumière qui traverse les générations.",
+        "en": "The Quran names Ilyas among the guided prophets, alongside Zakariyya, Yahya and Isa. They were all among the righteous. The Quran tells only one moment of his life, but it places him in this long line of light that runs through the generations.",
+        "ar": "يذكر القرآن إلياس مع الأنبياء المهتدين، مع زكريا ويحيى وعيسى. كلهم من الصالحين. لا يروي القرآن من حياته إلا موقفا واحدا، لكنه يضعه في هذه السلسلة النورانية الممتدة عبر الأجيال."
+      },
+      "verses": [
+        {
+          "surah": 6,
+          "from": 85,
+          "to": 85
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "harun",
+  "order": 15,
+  "name": "Harun",
+  "arabicName": "هارون",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'assistant demandé",
+        "en": "The helper asked for",
+        "ar": "الوزير المطلوب"
+      },
+      "trame": {
+        "fr": "Musa demanda à Allah un aide dans sa famille. Il dit : « Donne-moi mon frère Harun. Rends-moi plus fort grâce à lui, et fais-le participer à ma mission. » Allah répondit : « Ta demande est exaucée, ô Musa. »",
+        "en": "Musa asked Allah for a helper from his family. He said: “Give me my brother Harun. Make me stronger through him, and let him share my mission.” Allah replied: “Your request is granted, O Musa.”",
+        "ar": "سأل موسى ربه معينا من أهله. قال: هب لي أخي هارون. اشدد به قوّتي، وأشركه في أمري. فقال الله: قد أوتيت سؤلك يا موسى."
+      },
+      "verses": [
+        {
+          "surah": 20,
+          "from": 29,
+          "to": 36
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Face au veau d'or",
+        "en": "Facing the golden calf",
+        "ar": "أمام العجل"
+      },
+      "trame": {
+        "fr": "Pendant l'absence de Musa, le peuple se mit à adorer un veau d'or. Harun les avait prévenus : « Vous êtes tombés dans une épreuve. Suivez-moi. » Mais ils refusèrent. À son retour, Musa se fâcha contre lui. Harun répondit : « Ô fils de ma mère, j'avais peur de diviser les fils d'Israël. »",
+        "en": "While Musa was away, the people began to worship a golden calf. Harun had warned them: “You have fallen into a test. Follow me.” But they refused. When Musa returned, he grew angry with him. Harun replied: “O son of my mother, I feared to divide the children of Israel.”",
+        "ar": "في غياب موسى، عبد القوم عجلا من ذهب. وكان هارون قد حذّرهم: إنما فُتنتم به، فاتّبعوني. لكنهم أبوا. فلما رجع موسى غضب عليه. فقال هارون: يا ابن أمّ، خشيت أن تُفرّق بين بني إسرائيل."
+      },
+      "verses": [
+        {
+          "surah": 20,
+          "from": 90,
+          "to": 94
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Paix sur Musa et Harun",
+        "en": "Peace upon Musa and Harun",
+        "ar": "سلام على موسى وهارون"
+      },
+      "trame": {
+        "fr": "Allah réunit les deux frères dans un même bienfait. Il les sauva, eux et leur peuple, d'un grand malheur. Il les secourut et leur donna le Livre clair. Et Il laissa sur eux ce salut, répété à travers les âges : « Paix sur Musa et Harun. » C'est ainsi qu'Allah récompense ceux qui font le bien.",
+        "en": "Allah joined the two brothers in one favour. He saved them, and their people, from a great distress. He helped them and gave them the clear Book. And He left upon them this greeting, echoed through the ages: “Peace upon Musa and Harun.” This is how Allah rewards those who do good.",
+        "ar": "جمع الله الأخوين في نعمة واحدة. نجّاهما وقومهما من الكرب العظيم. ونصرهما وآتاهما الكتاب المبين. وترك عليهما هذا السلام، يتردّد عبر الأزمان: سلام على موسى وهارون. هكذا يجزي الله المحسنين."
+      },
+      "verses": [
+        {
+          "surah": 37,
+          "from": 114,
+          "to": 122
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Salué lors de l'ascension",
+        "en": "Greeted during the ascension",
+        "ar": "التحية في المعراج"
+      },
+      "trame": {
+        "fr": "Pendant le voyage nocturne, le Prophète Muhammad ﷺ monta à travers les cieux. Il y rencontra Harun. Comme les autres prophètes, Harun l'accueillit avec ces mots : « Bienvenue, ô frère vertueux et prophète vertueux. »",
+        "en": "During the night journey, the Prophet Muhammad ﷺ rose through the heavens. There he met Harun. Like the other prophets, Harun welcomed him with these words: “Welcome, O righteous brother and righteous prophet.”",
+        "ar": "في رحلة الإسراء، صعد النبي محمد ﷺ عبر السماوات. فلقي هناك هارون. وكسائر الأنبياء، استقبله هارون بقوله: مرحبا بالأخ الصالح والنبي الصالح."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 59,
+          "number": 3207,
+          "label": "Sahih al-Bukhari 3207"
+        }
+      ]
+    }
+  ]
+}

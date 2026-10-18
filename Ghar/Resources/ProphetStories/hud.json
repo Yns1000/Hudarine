@@ -1,0 +1,131 @@
+{
+  "id": "hud",
+  "order": 4,
+  "name": "Hud",
+  "arabicName": "هود",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'appel aux 'Ad",
+        "en": "The call to 'Ad",
+        "ar": "دعوة عاد"
+      },
+      "trame": {
+        "fr": "Allah envoya Hud à son peuple, les 'Ad. Il leur dit : « Adorez Allah, vous n'avez pas d'autre dieu que Lui. » Il ne leur demandait aucun salaire, et les appelait à demander pardon. Mais ils refusèrent. Quand le châtiment vint, Hud et les croyants furent sauvés. Les 'Ad, eux, furent maudits ici-bas et au Jour dernier.",
+        "en": "Allah sent Hud to his people, the 'Ad. He told them: “Worship Allah, you have no god but Him.” He asked them for no reward, and called them to seek forgiveness. But they refused. When the punishment came, Hud and the believers were saved. The 'Ad were cursed in this world and on the Last Day.",
+        "ar": "أرسل الله هودا إلى قومه عاد. قال لهم: اعبدوا الله، ما لكم من إله غيره. لم يسألهم أجرا، ودعاهم إلى الاستغفار. لكنهم أبوا. فلما جاء العذاب، نجا هود والمؤمنون. أما عاد فأُتبعوا لعنة في الدنيا ويوم القيامة."
+      },
+      "verses": [
+        {
+          "surah": 11,
+          "from": 50,
+          "to": 60
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le défi et la délivrance",
+        "en": "The challenge and the deliverance",
+        "ar": "التحدي والنجاة"
+      },
+      "trame": {
+        "fr": "Les chefs du peuple traitèrent Hud de fou. Il prit Allah à témoin et les défia, eux et leurs idoles : « Rusez contre moi, tous ensemble, vous ne pourrez rien. » Allah le sauva, lui et les croyants, et détruisit ceux qui l'avaient traité de menteur.",
+        "en": "The chiefs of the people called Hud a fool. He took Allah as witness and challenged them, along with their idols: “Plot against me, all of you, you can do nothing.” Allah saved him and the believers, and destroyed those who had called him a liar.",
+        "ar": "رمى أشراف القوم هودا بالسفاهة. فأشهد الله وتحدّاهم هم وأصنامهم: كيدوني جميعا فلا تُنظرون. فنجّاه الله والمؤمنين، وأهلك الذين كذّبوه."
+      },
+      "verses": [
+        {
+          "surah": 7,
+          "from": 65,
+          "to": 72
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'avertisseur d'Al-Ahqaf",
+        "en": "The warner of Al-Ahqaf",
+        "ar": "نذير الأحقاف"
+      },
+      "trame": {
+        "fr": "Le peuple de Hud vivait à Al-Ahqaf. Ils étaient très puissants, plus forts que tous les autres. Hud les avertit, mais ils se crurent invincibles. Pourtant leur force ne les protégea de rien.",
+        "en": "Hud's people lived at Al-Ahqaf. They were very powerful, stronger than all others. Hud warned them, but they thought themselves invincible. Yet their strength protected them from nothing.",
+        "ar": "كان قوم هود يسكنون الأحقاف. كانوا أشدّاء، أقوى من غيرهم. أنذرهم هود، لكنهم ظنوا أنهم لا يُغلبون. ومع ذلك ما أغنت عنهم قوّتهم شيئا."
+      },
+      "verses": [
+        {
+          "surah": 46,
+          "from": 21,
+          "to": 26
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le vent",
+        "en": "The wind",
+        "ar": "الريح"
+      },
+      "trame": {
+        "fr": "Le châtiment des 'Ad fut un vent violent et glacé. Il souffla sept nuits et huit jours sans arrêt. Au matin, les corps gisaient comme des troncs de palmiers vides. Il n'en resta presque plus aucune trace.",
+        "en": "The punishment of the 'Ad was a violent, icy wind. It blew for seven nights and eight days without stopping. In the morning, the bodies lay like hollow palm trunks. Almost no trace of them remained.",
+        "ar": "كان عذاب عاد ريحا شديدة باردة. هبّت سبع ليال وثمانية أيام دون توقف. فأصبحت الأجساد كأنها أعجاز نخل خاوية. فلم يبق منهم أثر يُذكر."
+      },
+      "verses": [
+        {
+          "surah": 69,
+          "from": 6,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Qui est plus fort que nous ?",
+        "en": "Who is stronger than us?",
+        "ar": "من أشد منا قوة؟"
+      },
+      "trame": {
+        "fr": "Les 'Ad devinrent orgueilleux et demandèrent : « Qui est plus fort que nous ? » Le Coran répond clairement : Allah, qui les a créés, est plus fort qu'eux. Alors un vent glacé fut lâché sur eux en des jours de malheur. Bien plus tard, le Prophète Muhammad ﷺ dira : « J'ai été secouru par le vent d'est, et les 'Ad ont été détruits par le vent d'ouest. »",
+        "en": "The 'Ad grew proud and asked: “Who is stronger than us?” The Quran answers plainly: Allah, who created them, is stronger than them. So an icy wind was unleashed upon them on days of misfortune. Much later, the Prophet Muhammad ﷺ would say: “I was helped by the east wind, and the 'Ad were destroyed by the west wind.”",
+        "ar": "استكبرت عاد وقالوا: من أشدّ منا قوة؟ يجيب القرآن بوضوح: الله الذي خلقهم أشدّ منهم قوة. فأُرسلت عليهم ريح باردة في أيام نحسات. وبعد قرون، قال النبي محمد ﷺ: نُصرت بالصَّبا، وأُهلكت عاد بالدَّبور."
+      },
+      "verses": [
+        {
+          "surah": 41,
+          "from": 15,
+          "to": 16
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 15,
+          "number": 1035,
+          "label": "Sahih al-Bukhari 1035"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Comment furent Mon châtiment ?",
+        "en": "How were My punishment and My warnings?",
+        "ar": "فكيف كان عذابي ونذر؟"
+      },
+      "trame": {
+        "fr": "La sourate de la Lune revient sur les 'Ad avec une question répétée : « Comment furent Mon châtiment et Mes avertissements ? » Un vent furieux, en un jour sans fin, arrachait les hommes comme des palmiers déracinés. Et le passage se termine par ce rappel : Allah a rendu le Coran facile pour qu'on y réfléchisse.",
+        "en": "The Surah of the Moon returns to the 'Ad with a repeated question: “How were My punishment and My warnings?” A furious wind, on an endless day, tore people away like uprooted palm trees. And the passage ends with this reminder: Allah made the Quran easy so that people would reflect.",
+        "ar": "تعود سورة القمر إلى عاد بسؤال يتكرر: فكيف كان عذابي ونذر؟ ريح عاتية، في يوم لا ينتهي، تنزع الناس كأنهم نخل مقتلع. ويختم المقطع بهذا التذكير: يسّر الله القرآن للتدبر."
+      },
+      "verses": [
+        {
+          "surah": 54,
+          "from": 18,
+          "to": 21
+        }
+      ]
+    }
+  ]
+}

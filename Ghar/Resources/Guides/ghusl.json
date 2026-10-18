@@ -1,0 +1,172 @@
+{
+  "id": "ghusl",
+  "order": 2,
+  "name": {
+    "fr": "Les grandes ablutions",
+    "en": "The full bath (ghusl)",
+    "ar": "الغسل"
+  },
+  "arabicName": "الغسل",
+  "icon": "shower.fill",
+  "systemIcon": true,
+  "reviewed": false,
+  "steps": [
+    {
+      "title": {
+        "fr": "Quand ?",
+        "en": "When?",
+        "ar": "متى؟"
+      },
+      "text": {
+        "fr": "Après la janaba, une douche ordinaire ne suffit pas : le Coran demande une purification complète. Si vous êtes pollués, alors purifiez-vous.",
+        "en": "After janaba, an ordinary shower is not enough: the Quran asks for a full purification. If you are in a state of janaba, then purify yourselves.",
+        "ar": "بعد الجنابة لا يكفي الاغتسال العادي: القرآن يأمر بالطهارة الكاملة. وإن كنتم جنبًا فاطّهروا."
+      },
+      "verses": [
+        {
+          "surah": 5,
+          "from": 6,
+          "to": 6
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les mains",
+        "en": "Your hands",
+        "ar": "اليدان"
+      },
+      "text": {
+        "fr": "Commence par laver tes mains. C'est le premier geste du Prophète ﷺ, tel qu'Aisha le décrit.",
+        "en": "Start by washing your hands. That is the Prophet's ﷺ first step, as Aisha describes it.",
+        "ar": "ابدأ بغسل يديك، فهو أول ما كان يفعله النبي ﷺ كما وصفت عائشة."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 5,
+          "number": 248,
+          "label": "Sahih al-Bukhari 248"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Laver l'intimité",
+        "en": "Wash yourself",
+        "ar": "غسل الفرج"
+      },
+      "text": {
+        "fr": "Lave les parties intimes avec la main gauche, puis fais tes ablutions comme pour la prière. Maimuna précise qu'il gardait les pieds pour la toute fin.",
+        "en": "Wash your private parts with the left hand, then make ablution as you would for prayer. Maimuna adds that he kept his feet for the very end.",
+        "ar": "اغسل الفرج باليد اليسرى، ثم توضأ وضوءك للصلاة. وذكرت ميمونة أنه كان يؤخر غسل قدميه إلى النهاية."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 5,
+          "number": 249,
+          "label": "Sahih al-Bukhari 249"
+        },
+        {
+          "collection": "bukhari",
+          "section": 5,
+          "number": 257,
+          "label": "Sahih al-Bukhari 257"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La droite d'abord",
+        "en": "Right side first",
+        "ar": "اليمين أولًا"
+      },
+      "text": {
+        "fr": "Quand tu verses l'eau sur ton corps, commence par le côté droit. Le Prophète ﷺ aimait commencer par la droite dans sa purification.",
+        "en": "When you pour water over your body, start with the right side. The Prophet ﷺ loved to start with the right in his purification.",
+        "ar": "إذا صببت الماء على جسدك فابدأ بالشقّ الأيمن، فقد كان النبي ﷺ يحب التيمّن في طهوره."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 4,
+          "number": 168,
+          "label": "Sahih al-Bukhari 168"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La racine des cheveux",
+        "en": "The roots of your hair",
+        "ar": "أصول الشعر"
+      },
+      "text": {
+        "fr": "Mouille tes doigts et passe-les dans tes cheveux jusqu'à sentir l'eau à la racine.",
+        "en": "Wet your fingers and run them through your hair until you feel the water reach the roots.",
+        "ar": "بلّل أصابعك وخلّل بها شعرك حتى تروي أصوله."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 5,
+          "number": 248,
+          "label": "Sahih al-Bukhari 248"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Trois poignées",
+        "en": "Three handfuls",
+        "ar": "ثلاث حفنات"
+      },
+      "text": {
+        "fr": "Verse trois poignées d'eau sur ta tête.",
+        "en": "Pour three handfuls of water over your head.",
+        "ar": "اصبب على رأسك ثلاث حفنات من الماء."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 5,
+          "number": 248,
+          "label": "Sahih al-Bukhari 248"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Tout le corps",
+        "en": "Your whole body",
+        "ar": "سائر الجسد"
+      },
+      "text": {
+        "fr": "Fais couler l'eau sur tout ton corps, sans laisser un endroit sec. Termine en lavant tes pieds.",
+        "en": "Let the water run over your whole body, leaving no spot dry. Finish by washing your feet.",
+        "ar": "أفض الماء على جسدك كله حتى لا يبقى موضع جاف، ثم اغسل قدميك في النهاية."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 5,
+          "number": 248,
+          "label": "Sahih al-Bukhari 248"
+        },
+        {
+          "collection": "bukhari",
+          "section": 5,
+          "number": 249,
+          "label": "Sahih al-Bukhari 249"
+        }
+      ]
+    }
+  ]
+}

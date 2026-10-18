@@ -1,0 +1,100 @@
+{
+  "id": "tayammum",
+  "order": 3,
+  "name": {
+    "fr": "L'ablution sèche",
+    "en": "Dry ablution (tayammum)",
+    "ar": "التيمم"
+  },
+  "arabicName": "التيمم",
+  "icon": "hand.raised.fill",
+  "systemIcon": true,
+  "reviewed": false,
+  "steps": [
+    {
+      "title": {
+        "fr": "Quand ?",
+        "en": "When?",
+        "ar": "متى؟"
+      },
+      "text": {
+        "fr": "Pas d'eau, malade, ou en voyage : Allah ouvre une facilité. Le verset dit : recourez à une terre pure.",
+        "en": "No water, sick, or travelling: Allah opens an ease. The verse says: turn to clean earth.",
+        "ar": "لا ماء، أو مرض، أو سفر: فتح الله بابًا من التيسير. قال تعالى: فتيمموا صعيدًا طيبًا."
+      },
+      "verses": [
+        {
+          "surah": 5,
+          "from": 6,
+          "to": 6
+        },
+        {
+          "surah": 4,
+          "from": 43,
+          "to": 43
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La terre pure",
+        "en": "Clean earth",
+        "ar": "الصعيد الطيب"
+      },
+      "text": {
+        "fr": "Pose tes deux mains à plat sur une terre propre, du sable ou de la pierre, une seule fois. C'est le geste que le Prophète ﷺ a montré à Ammar.",
+        "en": "Place both hands flat on clean earth, sand or stone, once. This is the gesture the Prophet ﷺ showed Ammar.",
+        "ar": "اضرب بكفّيك على تراب طاهر أو رمل أو حجر ضربة واحدة، كما علّم النبي ﷺ عمارًا."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 7,
+          "number": 338,
+          "label": "Sahih al-Bukhari 338"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Souffler",
+        "en": "Blow",
+        "ar": "النفخ"
+      },
+      "text": {
+        "fr": "Souffle dans tes mains pour enlever l'excès de poussière.",
+        "en": "Blow into your hands to remove the excess dust.",
+        "ar": "انفخ في كفّيك لإزالة ما زاد من الغبار."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 7,
+          "number": 338,
+          "label": "Sahih al-Bukhari 338"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le visage et les mains",
+        "en": "Face and hands",
+        "ar": "الوجه والكفان"
+      },
+      "text": {
+        "fr": "Passe tes mains sur ton visage, puis essuie tes mains l'une avec l'autre. C'est tout : une facilité, pas une charge.",
+        "en": "Wipe your face with your hands, then wipe your hands over each other. That is all: an ease, not a burden.",
+        "ar": "امسح وجهك بكفّيك ثم امسح كفّيك إحداهما بالأخرى. هذا كل شيء: يُسر لا حرج."
+      },
+      "verses": [
+        {
+          "surah": 5,
+          "from": 6,
+          "to": 6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "yusuf",
+  "order": 11,
+  "name": "Yusuf",
+  "arabicName": "يوسف",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "Le songe des onze étoiles",
+        "en": "The dream of eleven stars",
+        "ar": "رؤيا الكواكب"
+      },
+      "trame": {
+        "fr": "Le jeune Yusuf confia un rêve à son père : « J'ai vu onze étoiles, le soleil et la lune se prosterner devant moi. » Ya'qub le mit en garde : « Ne raconte pas ce rêve à tes frères, ils pourraient comploter contre toi. » Puis il lui annonça qu'Allah le choisirait et lui apprendrait à interpréter les rêves.",
+        "en": "Young Yusuf shared a dream with his father: “I saw eleven stars, the sun and the moon bow down before me.” Ya'qub warned him: “Do not tell this dream to your brothers, they might plot against you.” Then he told him that Allah would choose him and teach him to interpret dreams.",
+        "ar": "أسرّ يوسف الصغير رؤيا لأبيه: رأيت أحد عشر كوكبا والشمس والقمر ساجدين لي. فحذّره يعقوب: لا تقصص رؤياك على إخوتك، فيكيدوا لك كيدا. ثم بشّره بأن الله سيجتبيه ويعلّمه تأويل الأحاديث."
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 4,
+          "to": 6
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3390,
+          "label": "Sahih al-Bukhari 3390"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La tunique au faux sang",
+        "en": "The tunic with false blood",
+        "ar": "القميص بدم كذب"
+      },
+      "trame": {
+        "fr": "Les frères de Yusuf étaient jaloux de l'amour que leur père lui portait. Ils complotèrent, obtinrent de l'emmener jouer, puis le jetèrent au fond d'un puits. Le soir, ils revinrent en pleurant, avec sa tunique tachée d'un faux sang : « Un loup l'a mangé. » Ya'qub ne les crut pas et répondit : « Je m'armerai d'une belle patience, et c'est Allah que j'implore. »",
+        "en": "Yusuf's brothers were jealous of the love their father gave him. They plotted, got permission to take him to play, then threw him to the bottom of a well. In the evening, they came back weeping, with his shirt stained with false blood: “A wolf ate him.” Ya'qub did not believe them and answered: “I will keep a beautiful patience, and it is Allah whose help I seek.”",
+        "ar": "كان إخوة يوسف يغارون من حب أبيهم له. فتآمروا، واستأذنوا في أخذه ليلعب، ثم ألقوه في غيابة الجب. وفي المساء رجعوا يبكون، وعلى قميصه دم كذب: أكله الذئب. فلم يصدّقهم يعقوب وقال: فصبر جميل، والله المستعان."
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 7,
+          "to": 18
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Vendu à vil prix",
+        "en": "Sold for a low price",
+        "ar": "شري بثمن بخس"
+      },
+      "trame": {
+        "fr": "Une caravane passa près du puits. Un homme y descendit son seau et s'écria : « Bonne nouvelle, un garçon ! » Ils vendirent Yusuf à bas prix, pour quelques pièces. En Égypte, un notable l'acheta et dit à son épouse : « Traite-le bien. » Et Allah donna à Yusuf sagesse et savoir.",
+        "en": "A caravan passed by the well. A man lowered his bucket and cried out: “Good news, a boy!” They sold Yusuf cheaply, for a few coins. In Egypt, a nobleman bought him and told his wife: “Treat him well.” And Allah gave Yusuf wisdom and knowledge.",
+        "ar": "مرّت قافلة بالبئر. فأدلى رجل دلوه وصاح: يا بشرى هذا غلام! فباعوا يوسف بثمن بخس، دراهم معدودة. وفي مصر اشتراه رجل شريف وقال لامرأته: أكرمي مثواه. وآتى الله يوسف حكما وعلما."
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 19,
+          "to": 22
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'épreuve chez Al-'Aziz",
+        "en": "The trial at Al-'Aziz's house",
+        "ar": "الفتنة في بيت العزيز"
+      },
+      "trame": {
+        "fr": "L'épouse de son maître ferma les portes et voulut le séduire. Yusuf refusa et courut vers la porte. Elle déchira sa tunique par derrière, ce qui prouva son innocence. Les femmes de la ville, en le voyant, se coupèrent les mains tant il était beau. Mais Yusuf préféra la prison plutôt que de désobéir à Allah.",
+        "en": "His master's wife shut the doors and tried to seduce him. Yusuf refused and ran to the door. She tore his shirt from behind, which proved his innocence. The women of the city, seeing him, cut their hands, so beautiful was he. But Yusuf chose prison rather than disobey Allah.",
+        "ar": "غلّقت امرأة سيده الأبواب وراودته عن نفسه. فأبى يوسف وأسرع نحو الباب. فشقّت قميصه من دبر، فدلّ ذلك على براءته. ونسوة المدينة لما رأينه قطّعن أيديهن من حسنه. لكن يوسف فضّل السجن على أن يعصي الله."
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 23,
+          "to": 35
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les deux compagnons de prison",
+        "en": "The two prison companions",
+        "ar": "صاحبا السجن"
+      },
+      "trame": {
+        "fr": "En prison, deux jeunes hommes racontèrent leurs rêves à Yusuf. Avant de les interpréter, il leur parla d'Allah, le Dieu unique. Puis il leur dit : l'un servira de nouveau du vin à son roi, l'autre sera crucifié. À celui qui serait sauvé, il demanda de parler de lui au roi. Mais l'homme oublia, et Yusuf resta en prison plusieurs années.",
+        "en": "In prison, two young men told Yusuf their dreams. Before interpreting them, he spoke to them of Allah, the One God. Then he told them: one will again serve wine to his king, the other will be crucified. He asked the one who would be saved to speak of him to the king. But the man forgot, and Yusuf stayed in prison for several years.",
+        "ar": "في السجن، قصّ شابان على يوسف رؤياهما. وقبل أن يؤوّلهما، حدّثهما عن الله الواحد. ثم قال: أحدكما سيسقي الخمر لملكه، والآخر يُصلب. وطلب من الذي سينجو أن يذكره عند الملك. لكن الرجل نسي، فبقي يوسف في السجن سنين."
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 36,
+          "to": 42
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les sept vaches du roi",
+        "en": "The king's seven cows",
+        "ar": "بقرات الملك السبع"
+      },
+      "trame": {
+        "fr": "Un jour, le roi fit un rêve étrange : sept vaches grasses mangées par sept maigres, et sept épis verts à côté de sept secs. Personne ne sut l'expliquer. On se souvint alors de Yusuf. Il interpréta : « Sept années d'abondance, puis sept années de sécheresse qui mangeront les réserves. Ensuite viendra une année où les gens seront secourus par la pluie. »",
+        "en": "One day, the king had a strange dream: seven fat cows eaten by seven thin ones, and seven green ears of grain beside seven dry ones. No one could explain it. Then Yusuf was remembered. He interpreted: “Seven years of plenty, then seven years of drought that will eat the reserves. After that, a year will come when the people will be relieved by rain.”",
+        "ar": "ذات يوم رأى الملك رؤيا غريبة: سبع بقرات سمان يأكلهن سبع عجاف، وسبع سنبلات خضر وأخر يابسات. فلم يعرف أحد تأويلها. فتذكّروا يوسف. فأوّلها: سبع سنين رخاء، ثم سبع سنين جفاف تأكل ما ادّخرتم. ثم يأتي عام يُغاث فيه الناس بالمطر."
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 43,
+          "to": 49
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'innocence proclamée",
+        "en": "Innocence proclaimed",
+        "ar": "إعلان البراءة"
+      },
+      "trame": {
+        "fr": "Le roi voulut faire venir Yusuf. Mais celui-ci refusa de sortir avant que la vérité soit dite sur les femmes qui l'avaient accusé. Son innocence éclata au grand jour. Alors il demanda au roi la charge des réserves du pays, et le roi la lui confia. Ainsi Allah récompensa Yusuf : Il ne laisse jamais perdre la récompense de ceux qui font le bien.",
+        "en": "The king wanted to send for Yusuf. But he refused to leave until the truth was told about the women who had accused him. His innocence became plain to all. Then he asked the king for charge of the country's stores, and the king entrusted them to him. So Allah rewarded Yusuf: He never lets the reward of those who do good be lost.",
+        "ar": "أراد الملك أن يستدعي يوسف. لكنه أبى أن يخرج حتى تُقال الحقيقة عن النسوة اللاتي اتهمنه. فظهرت براءته للجميع. فطلب من الملك أن يوليه خزائن البلاد، ففوّضها إليه. هكذا جزى الله يوسف: فهو لا يضيع أجر المحسنين."
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 50,
+          "to": 57
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les frères en Égypte",
+        "en": "The brothers in Egypt",
+        "ar": "الإخوة في مصر"
+      },
+      "trame": {
+        "fr": "La famine poussa les frères de Yusuf jusqu'en Égypte, pour acheter des vivres. Yusuf les reconnut, mais eux ne le reconnurent pas. Il leur demanda d'amener leur plus jeune frère, et fit remettre discrètement leurs marchandises dans leurs sacs. De retour, Ya'qub n'accepta de laisser partir Benyamin qu'après leur avoir fait promettre, au nom d'Allah, de le ramener.",
+        "en": "Famine drove Yusuf's brothers all the way to Egypt, to buy food. Yusuf recognised them, but they did not recognise him. He asked them to bring their youngest brother, and quietly had their goods placed back in their bags. Back home, Ya'qub only let Benyamin go after they promised, in Allah's name, to bring him back.",
+        "ar": "دفعت المجاعة إخوة يوسف إلى مصر، ليشتروا الطعام. فعرفهم يوسف، وهم له منكرون. فطلب منهم أن يأتوا بأخيهم الأصغر، وجعل بضاعتهم خفية في رحالهم. ولما رجعوا، لم يأذن يعقوب ببنيامين إلا بعد أن أعطوه موثقا من الله أن يردّوه."
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 58,
+          "to": 68
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La coupe du roi",
+        "en": "The king's cup",
+        "ar": "صواع الملك"
+      },
+      "trame": {
+        "fr": "Quand Benyamin arriva, Yusuf le prit à part et lui confia en secret : « Je suis ton frère, ne sois pas triste. » Puis il fit glisser la coupe du roi dans son sac. À la fouille, on la trouva chez Benyamin. Les frères plaidèrent pour le libérer, mais Yusuf répondit qu'il ne pouvait retenir que celui chez qui l'objet avait été trouvé. Ainsi il garda son frère auprès de lui.",
+        "en": "When Benyamin arrived, Yusuf took him aside and told him secretly: “I am your brother, do not be sad.” Then he slipped the king's cup into his bag. In the search, it was found with Benyamin. The brothers pleaded to free him, but Yusuf answered that he could only keep the one with whom the cup was found. So he kept his brother with him.",
+        "ar": "لما جاء بنيامين، انفرد به يوسف وأسرّ إليه: إني أنا أخوك، فلا تحزن. ثم جعل صواع الملك في رحله. فلما فُتّشوا، وُجد عند بنيامين. فترافع الإخوة ليطلقوه، فأجاب يوسف أنه لا يأخذ إلا من وُجد المتاع عنده. فأبقى أخاه معه."
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 69,
+          "to": 79
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La tunique envoyée",
+        "en": "The tunic sent",
+        "ar": "القميص المرسل"
+      },
+      "trame": {
+        "fr": "L'aîné des frères resta en Égypte, fidèle à sa promesse envers son père. Ya'qub, les yeux blanchis de tristesse, garda sa belle patience : « Je ne me plains qu'à Allah. » Quand les frères revinrent une dernière fois, Yusuf se fit enfin reconnaître. Il leur pardonna, sans reproche. Puis il leur donna sa tunique : « Posez-la sur le visage de mon père. »",
+        "en": "The eldest brother stayed in Egypt, faithful to his promise to his father. Ya'qub, his eyes whitened with grief, kept his beautiful patience: “I complain only to Allah.” When the brothers came one last time, Yusuf finally made himself known. He forgave them, without reproach. Then he gave them his shirt: “Lay it on my father's face.”",
+        "ar": "بقي كبير الإخوة في مصر، وفاء بوعده لأبيه. ويعقوب، وقد ابيضّت عيناه من الحزن، لزم صبره الجميل: إنما أشكو بثي وحزني إلى الله. فلما رجع الإخوة آخر مرة، عرّف يوسف نفسه أخيرا. فعفا عنهم بلا تثريب. ثم أعطاهم قميصه: ألقوه على وجه أبي."
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 80,
+          "to": 93
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le songe accompli",
+        "en": "The dream fulfilled",
+        "ar": "تحقق الرؤيا"
+      },
+      "trame": {
+        "fr": "Dès que la caravane partit, Ya'qub sentit l'odeur de Yusuf. Quand on posa la tunique sur son visage, il retrouva la vue. Toute la famille vint en Égypte. Et devant Yusuf, ils se prosternèrent en signe de respect. Alors Yusuf dit : « Voilà l'interprétation de mon ancien rêve. » Puis il pria : « Seigneur, fais-moi mourir soumis, et réunis-moi avec les gens de bien. »",
+        "en": "As soon as the caravan set out, Ya'qub sensed the scent of Yusuf. When the shirt was laid on his face, his sight returned. The whole family came to Egypt. And before Yusuf, they bowed down in respect. Then Yusuf said: “This is the meaning of my old dream.” Then he prayed: “My Lord, let me die in submission, and join me with the righteous.”",
+        "ar": "ما إن انطلقت القافلة حتى وجد يعقوب ريح يوسف. فلما أُلقي القميص على وجهه، ارتدّ بصيرا. وجاءت الأسرة كلها إلى مصر. وأمام يوسف خرّوا سجدا تعظيما. فقال يوسف: هذا تأويل رؤياي القديمة. ثم دعا: ربّ توفّني مسلما، وألحقني بالصالحين."
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 94,
+          "to": 101
+        }
+      ]
+    }
+  ]
+}

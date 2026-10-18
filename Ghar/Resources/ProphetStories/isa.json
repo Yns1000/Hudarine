@@ -1,0 +1,187 @@
+{
+  "id": "isa",
+  "order": 24,
+  "name": "Isa",
+  "arabicName": "عيسى",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'annonce à Maryam",
+        "en": "The announcement to Maryam",
+        "ar": "البشارة لمريم"
+      },
+      "trame": {
+        "fr": "Les anges annoncèrent à Maryam une parole venant d'Allah : « Son nom sera le Messie, Isa fils de Maryam. » Elle demanda, surprise : « Comment aurais-je un enfant, alors qu'aucun homme ne m'a touchée ? » On lui répondit : « C'est ainsi. Allah crée ce qu'Il veut. » Le Prophète ﷺ dira d'elle : « Parmi les femmes, nulle n'a atteint la perfection, sauf Maryam fille d'Imran et Asiya, la femme de Pharaon. »",
+        "en": "The angels announced to Maryam a word from Allah: “His name will be the Messiah, Isa son of Maryam.” In surprise, she asked: “How can I have a child, when no man has touched me?” She was told: “So it is. Allah creates what He wills.” The Prophet ﷺ would say of her: “Among women, none reached perfection except Maryam daughter of Imran and Asiya, the wife of Pharaoh.”",
+        "ar": "بشّرت الملائكة مريم بكلمة من الله: اسمه المسيح عيسى ابن مريم. فسألت متعجبة: أنى يكون لي ولد ولم يمسسني بشر؟ فقيل لها: كذلك الله يخلق ما يشاء. وسيقول النبي ﷺ عنها: لم يكمل من النساء إلا مريم بنت عمران وآسية امرأة فرعون."
+      },
+      "verses": [
+        {
+          "surah": 3,
+          "from": 45,
+          "to": 47
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3411,
+          "label": "Sahih al-Bukhari 3411"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La naissance",
+        "en": "The birth",
+        "ar": "الميلاد"
+      },
+      "trame": {
+        "fr": "Maryam se retira loin des gens, vers l'Orient. Les douleurs de l'accouchement la conduisirent près d'un palmier. Une voix la rassura : « Ne sois pas triste. Secoue le tronc du palmier, il fera tomber sur toi des dattes fraîches. Mange, bois, et réjouis-toi. »",
+        "en": "Maryam withdrew far from people, toward the East. The pains of childbirth led her to a palm tree. A voice reassured her: “Do not grieve. Shake the trunk of the palm tree, and it will drop fresh dates upon you. Eat, drink, and be glad.”",
+        "ar": "انتبذت مريم من الناس مكانا شرقيا. فألجأها المخاض إلى جذع نخلة. فطمأنها نداء: لا تحزني. وهزّي إليك بجذع النخلة تُساقط عليك رطبا جنيا. فكلي واشربي وقرّي عينا."
+      },
+      "verses": [
+        {
+          "surah": 19,
+          "from": 16,
+          "to": 26
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La parole au berceau",
+        "en": "The word from the cradle",
+        "ar": "الكلام في المهد"
+      },
+      "trame": {
+        "fr": "Maryam revint vers les siens en portant son bébé. Ils l'accusèrent. Pour toute réponse, elle montra l'enfant. Alors le nouveau-né parla depuis le berceau : « Je suis le serviteur d'Allah. Il m'a donné le Livre et fait de moi un prophète. Et que la paix soit sur moi le jour de ma naissance. »",
+        "en": "Maryam came back to her people carrying her baby. They accused her. For an answer, she pointed to the child. Then the newborn spoke from the cradle: “I am the servant of Allah. He has given me the Book and made me a prophet. And peace be upon me the day I was born.”",
+        "ar": "رجعت مريم إلى قومها تحمل رضيعها. فاتهموها. فما كان جوابها إلا أن أشارت إلى الطفل. فتكلم المولود من المهد: إني عبد الله. آتاني الكتاب وجعلني نبيا. والسلام علي يوم ولدت."
+      },
+      "verses": [
+        {
+          "surah": 19,
+          "from": 27,
+          "to": 33
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les miracles",
+        "en": "The miracles",
+        "ar": "المعجزات"
+      },
+      "trame": {
+        "fr": "Isa fut envoyé aux fils d'Israël avec des signes. Il façonnait un oiseau d'argile, soufflait dessus, et il devenait un vrai oiseau, par la permission d'Allah. Il guérissait l'aveugle-né et le lépreux, et rendait la vie aux morts, toujours par la permission d'Allah. Puis il disait : « Allah est mon Seigneur et le vôtre. Adorez-Le. »",
+        "en": "Isa was sent to the children of Israel with signs. He would shape a bird from clay, breathe on it, and it became a real bird, by Allah's permission. He healed the born-blind and the leper, and gave life to the dead, always by Allah's permission. Then he said: “Allah is my Lord and your Lord. Worship Him.”",
+        "ar": "أُرسل عيسى إلى بني إسرائيل بالآيات. كان يصنع من الطين طيرا، فينفخ فيه، فيصير طيرا حقيقيا بإذن الله. ويشفي الأكمه والأبرص، ويحيي الموتى بإذن الله. ثم يقول: إن الله ربي وربكم فاعبدوه."
+      },
+      "verses": [
+        {
+          "surah": 3,
+          "from": 49,
+          "to": 51
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La table servie",
+        "en": "The table spread",
+        "ar": "المائدة"
+      },
+      "trame": {
+        "fr": "Les apôtres demandèrent à Isa : « Ton Seigneur peut-il faire descendre du ciel une table servie ? » Ils voulaient apaiser leurs cœurs. Isa pria son Seigneur, et Allah répondit : « Je la ferai descendre sur vous. »",
+        "en": "The apostles asked Isa: “Can your Lord send down a table spread with food from heaven?” They wished to reassure their hearts. Isa prayed to his Lord, and Allah answered: “I will send it down to you.”",
+        "ar": "سأل الحواريون عيسى: هل يستطيع ربك أن يُنزّل علينا مائدة من السماء؟ أرادوا أن تطمئن قلوبهم. فدعا عيسى ربه، فأجاب الله: إني منزّلها عليكم."
+      },
+      "verses": [
+        {
+          "surah": 5,
+          "from": 112,
+          "to": 115
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Élevé vers Lui",
+        "en": "Raised to Him",
+        "ar": "الرفع إليه"
+      },
+      "trame": {
+        "fr": "Ses ennemis crurent l'avoir tué et crucifié. Mais il n'en fut rien : cela leur parut seulement ainsi. En vérité, Allah éleva Isa vers Lui. Et Allah est Puissant et Sage.",
+        "en": "His enemies thought they had killed and crucified him. But it was not so: it only appeared that way to them. In truth, Allah raised Isa up to Himself. And Allah is Mighty and Wise.",
+        "ar": "ظن أعداؤه أنهم قتلوه وصلبوه. لكن لم يكن الأمر كذلك: إنما شُبّه لهم. بل رفع الله عيسى إليه. والله عزيز حكيم."
+      },
+      "verses": [
+        {
+          "surah": 4,
+          "from": 157,
+          "to": 158
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Qui sont mes alliés ?",
+        "en": "Who are my allies?",
+        "ar": "من أنصاري إلى الله؟"
+      },
+      "trame": {
+        "fr": "Quand Isa sentit l'incrédulité de son peuple, il demanda : « Qui sont mes alliés dans la voie d'Allah ? » Les apôtres répondirent : « Nous sommes les alliés d'Allah. Nous croyons en Lui. Sois témoin que nous Lui sommes soumis. » Alors Allah lui fit une promesse : « Ô Isa, Je vais mettre fin à ta vie ici-bas, t'élever vers Moi, et placer ceux qui te suivent au-dessus des mécréants, jusqu'au Jour de la résurrection. »",
+        "en": "When Isa sensed his people's disbelief, he asked: “Who are my allies in the way of Allah?” The apostles answered: “We are the allies of Allah. We believe in Him. Bear witness that we submit to Him.” Then Allah made him a promise: “O Isa, I will end your earthly life, raise you up to Myself, and place those who follow you above the disbelievers, until the Day of Resurrection.”",
+        "ar": "لما أحسّ عيسى بكفر قومه، سأل: من أنصاري إلى الله؟ فأجاب الحواريون: نحن أنصار الله. آمنا بالله. واشهد بأنا مسلمون. فوعده الله: يا عيسى، إني متوفّيك ورافعك إلي، وجاعل الذين اتبعوك فوق الذين كفروا إلى يوم القيامة."
+      },
+      "verses": [
+        {
+          "surah": 3,
+          "from": 52,
+          "to": 55
+        },
+        {
+          "surah": 61,
+          "from": 14,
+          "to": 14
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'annonce d'Ahmad",
+        "en": "The announcement of Ahmad",
+        "ar": "البشارة بأحمد"
+      },
+      "trame": {
+        "fr": "Isa se présenta aux fils d'Israël : « Je suis le Messager d'Allah. Je confirme la Torah venue avant moi, et je vous annonce un Messager qui viendra après moi : son nom sera Ahmad. » Le Coran le résume : il n'était qu'un serviteur qu'Allah a comblé de bienfaits, et un exemple pour les gens. Le Prophète Muhammad ﷺ fermera la boucle : « Je suis, de tous les hommes, le plus proche du fils de Maryam. Les prophètes sont des frères, et il n'y a pas eu de prophète entre lui et moi. »",
+        "en": "Isa presented himself to the children of Israel: “I am the Messenger of Allah. I confirm the Torah that came before me, and I bring you the good news of a Messenger to come after me: his name will be Ahmad.” The Quran sums him up: he was only a servant whom Allah favoured, and an example for people. The Prophet Muhammad ﷺ would close the circle: “Of all people, I am the closest to the son of Maryam. The prophets are brothers, and there was no prophet between him and me.”",
+        "ar": "قدّم عيسى نفسه لبني إسرائيل: أنا رسول الله. أصدّق التوراة التي قبلي، وأبشّركم برسول يأتي بعدي: اسمه أحمد. ويلخّصه القرآن: ما هو إلا عبد أنعم الله عليه، وجعله مثلا للناس. وسيغلق النبي محمد ﷺ الدائرة: أنا أولى الناس بابن مريم. الأنبياء إخوة، وليس بيني وبينه نبي."
+      },
+      "verses": [
+        {
+          "surah": 61,
+          "from": 6,
+          "to": 6
+        },
+        {
+          "surah": 43,
+          "from": 57,
+          "to": 64
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3442,
+          "label": "Sahih al-Bukhari 3442"
+        }
+      ]
+    }
+  ]
+}

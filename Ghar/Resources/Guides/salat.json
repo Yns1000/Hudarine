@@ -1,0 +1,290 @@
+{
+  "id": "salat",
+  "order": 4,
+  "name": {
+    "fr": "Faire la prière",
+    "en": "How to pray",
+    "ar": "كيفية الصلاة"
+  },
+  "arabicName": "الصلاة",
+  "icon": "ruku",
+  "systemIcon": false,
+  "reviewed": false,
+  "steps": [
+    {
+      "title": {
+        "fr": "Avant de commencer",
+        "en": "Before you start",
+        "ar": "قبل أن تبدأ"
+      },
+      "text": {
+        "fr": "Fais tes ablutions, trouve un endroit propre et tourne-toi vers la qibla. Ce guide suit les mots du Prophète ﷺ lui-même : priez comme vous m'avez vu prier.",
+        "en": "Make your ablution, find a clean spot and face the qibla. This guide follows the Prophet's ﷺ own words: pray as you have seen me praying.",
+        "ar": "توضأ، واختر مكانًا نظيفًا، واستقبل القبلة. هذا الدليل يتبع قول النبي ﷺ نفسه: صلوا كما رأيتموني أصلي."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 10,
+          "number": 631,
+          "label": "Sahih al-Bukhari 631"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le takbir d'ouverture",
+        "en": "The opening takbir",
+        "ar": "تكبيرة الإحرام"
+      },
+      "text": {
+        "fr": "Debout, lève les mains à hauteur des épaules et dis : Allahu akbar (Allah est plus grand). Ta prière vient de commencer.",
+        "en": "Standing, raise your hands to shoulder height and say: Allahu akbar (Allah is greater). Your prayer has begun.",
+        "ar": "قائمًا، ارفع يديك حذو منكبيك وقل: الله أكبر. لقد بدأت صلاتك."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 10,
+          "number": 789,
+          "label": "Sahih al-Bukhari 789"
+        },
+        {
+          "collection": "bukhari",
+          "section": 10,
+          "number": 735,
+          "label": "Sahih al-Bukhari 735"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La récitation",
+        "en": "The recitation",
+        "ar": "القراءة"
+      },
+      "text": {
+        "fr": "Récite Al-Faatiha : sans elle, la prière n'est pas valable, dit le Prophète ﷺ. Dans les deux premières unités, ajoute ensuite une sourate courte, par exemple Al-Ikhlas.",
+        "en": "Recite Al-Faatiha: without it, the prayer is not valid, said the Prophet ﷺ. In the first two units, then add a short surah, for example Al-Ikhlas.",
+        "ar": "اقرأ الفاتحة، فلا صلاة لمن لم يقرأ بها كما قال النبي ﷺ. وفي الركعتين الأوليين أضف سورة قصيرة، مثل سورة الإخلاص."
+      },
+      "verses": [
+        {
+          "surah": 1,
+          "from": 1,
+          "to": 7
+        },
+        {
+          "surah": 112,
+          "from": 1,
+          "to": 4
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 10,
+          "number": 756,
+          "label": "Sahih al-Bukhari 756"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'inclinaison (ruku')",
+        "en": "Bowing (ruku')",
+        "ar": "الركوع"
+      },
+      "text": {
+        "fr": "Dis Allahu akbar et penche-toi : le dos droit, les mains posées sur les genoux. Sans te presser, dis trois fois : Subhana Rabbiya al-'Adhim, Gloire à mon Seigneur l'Immense. C'est ce que Hudhayfa entendit du Prophète ﷺ.",
+        "en": "Say Allahu akbar and bend forward: back straight, hands resting on your knees. Without rushing, say three times: Subhana Rabbiya al-'Adhim, Glory to my Lord the Great. This is what Hudhayfa heard from the Prophet ﷺ.",
+        "ar": "قل الله أكبر واركع: ظهرك مستوٍ ويداك على ركبتيك. وبطمأنينة قل ثلاث مرات: سبحان ربي العظيم، كما سمع حذيفة من النبي ﷺ."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "muslim",
+          "section": 6,
+          "number": 1814,
+          "label": "Sahih Muslim 772"
+        },
+        {
+          "collection": "ibnmajah",
+          "section": 5,
+          "number": 888,
+          "label": "Sunan Ibn Majah 888"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le redressement",
+        "en": "Standing back up",
+        "ar": "الرفع من الركوع"
+      },
+      "text": {
+        "fr": "Relève-toi en disant : Sami'Allahu liman hamidah, Allah entend celui qui Le loue. Une fois bien droit, ajoute : Rabbana wa laka al-hamd, notre Seigneur, à Toi la louange.",
+        "en": "Rise while saying: Sami'Allahu liman hamidah, Allah hears the one who praises Him. Once fully upright, add: Rabbana wa laka al-hamd, our Lord, to You belongs all praise.",
+        "ar": "ارفع وأنت تقول: سمع الله لمن حمده. فإذا اعتدلت قائمًا فقل: ربنا ولك الحمد."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 10,
+          "number": 789,
+          "label": "Sahih al-Bukhari 789"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La prosternation (sujud)",
+        "en": "Prostration (sujud)",
+        "ar": "السجود"
+      },
+      "text": {
+        "fr": "Dis Allahu akbar et pose au sol le front et le nez, les deux mains, les genoux et la pointe des pieds. Dis trois fois : Subhana Rabbiya al-A'la, Gloire à mon Seigneur le Très-Haut. Le Prophète ﷺ y demandait aussi le pardon de tous ses péchés.",
+        "en": "Say Allahu akbar and place on the ground your forehead and nose, both hands, your knees and your toes. Say three times: Subhana Rabbiya al-A'la, Glory to my Lord the Most High. The Prophet ﷺ would also ask there for all his sins to be forgiven.",
+        "ar": "قل الله أكبر واسجد على الجبهة والأنف واليدين والركبتين وأطراف القدمين. وقل ثلاث مرات: سبحان ربي الأعلى. وكان النبي ﷺ يسأل فيه المغفرة لذنبه كله."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "muslim",
+          "section": 6,
+          "number": 1814,
+          "label": "Sahih Muslim 772"
+        },
+        {
+          "collection": "ibnmajah",
+          "section": 5,
+          "number": 888,
+          "label": "Sunan Ibn Majah 888"
+        },
+        {
+          "collection": "muslim",
+          "section": 4,
+          "number": 1084,
+          "label": "Sahih Muslim 483"
+        },
+        {
+          "collection": "bukhari",
+          "section": 10,
+          "number": 812,
+          "label": "Sahih al-Bukhari 812"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Assis entre les deux",
+        "en": "Sitting in between",
+        "ar": "الجلسة بين السجدتين"
+      },
+      "text": {
+        "fr": "Redresse-toi en position assise, tranquillement, puis prosterne-toi une seconde fois de la même façon. Voilà une unité complète, une rak'a : debout, incliné, deux prosternations.",
+        "en": "Sit up calmly, then prostrate a second time in the same way. That is one full unit, one rak'a: standing, bowing, two prostrations.",
+        "ar": "اجلس بطمأنينة ثم اسجد سجدة ثانية مثل الأولى. هذه ركعة كاملة: قيام وركوع وسجدتان."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 10,
+          "number": 757,
+          "label": "Sahih al-Bukhari 757"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le premier tashahhud",
+        "en": "The first tashahhud",
+        "ar": "التشهد الأول"
+      },
+      "text": {
+        "fr": "Après la deuxième unité, reste assis et récite le tashahhud, mot à mot comme le Prophète ﷺ l'a enseigné :\n\nالتَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ\n\nAt-tahiyyatu lillahi wa-s-salawatu wa-t-tayyibat. As-salamu 'alayka ayyuha-n-nabiyyu wa rahmatullahi wa barakatuh. As-salamu 'alayna wa 'ala 'ibadi-llahi-s-salihin. Ash-hadu an la ilaha illa-llah, wa ash-hadu anna Muhammadan 'abduhu wa rasuluh.\n\nLes salutations sont à Allah, ainsi que les prières et les bonnes paroles. Paix sur toi, ô Prophète, ainsi que la miséricorde d'Allah et Ses bénédictions. Paix sur nous et sur les serviteurs vertueux d'Allah. J'atteste que nulle divinité ne mérite l'adoration sauf Allah, et j'atteste que Muhammad est Son serviteur et Son messager.\n\nPuis lève-toi pour continuer, si la prière compte plus de deux unités.",
+        "en": "After the second unit, remain seated and recite the tashahhud, word for word as the Prophet ﷺ taught it:\n\nالتَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ\n\nAt-tahiyyatu lillahi wa-s-salawatu wa-t-tayyibat. As-salamu 'alayka ayyuha-n-nabiyyu wa rahmatullahi wa barakatuh. As-salamu 'alayna wa 'ala 'ibadi-llahi-s-salihin. Ash-hadu an la ilaha illa-llah, wa ash-hadu anna Muhammadan 'abduhu wa rasuluh.\n\nAll salutations are for Allah, and prayers and good words. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that none is worthy of worship except Allah, and I bear witness that Muhammad is His servant and His messenger.\n\nThen rise to continue, if the prayer has more than two units.",
+        "ar": "بعد الركعة الثانية، اجلس واقرأ التشهد كما علمه النبي ﷺ حرفا حرفا:\n\nالتَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ\n\nثم قم لتكمل، إن كانت الصلاة أكثر من ركعتين."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 10,
+          "number": 835,
+          "label": "Sahih al-Bukhari 835"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le dernier tashahhud et le salam",
+        "en": "The final tashahhud and the salam",
+        "ar": "التشهد الأخير والتسليم"
+      },
+      "text": {
+        "fr": "À la fin de la dernière unité, récite de nouveau le tashahhud, puis ajoute la prière sur le Prophète ﷺ, telle qu'il l'a lui-même enseignée :\n\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ\n\nAllahumma salli 'ala Muhammad wa 'ala ali Muhammad, kama sallayta 'ala Ibrahim wa 'ala ali Ibrahim, innaka Hamidun Majid. Allahumma barik 'ala Muhammad wa 'ala ali Muhammad, kama barakta 'ala Ibrahim wa 'ala ali Ibrahim, innaka Hamidun Majid.\n\nÔ Allah, prie sur Muhammad et sur la famille de Muhammad, comme Tu as prié sur Ibrahim et sur la famille d'Ibrahim ; Tu es Digne de louange, Glorieux. Ô Allah, bénis Muhammad et la famille de Muhammad, comme Tu as béni Ibrahim et la famille d'Ibrahim ; Tu es Digne de louange, Glorieux.\n\nTermine par le salam, la tête à droite puis à gauche : as-salamu 'alaykum wa rahmatullah.",
+        "en": "At the end of the last unit, recite the tashahhud again, then add the prayer upon the Prophet ﷺ, as he himself taught it:\n\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ\n\nAllahumma salli 'ala Muhammad wa 'ala ali Muhammad, kama sallayta 'ala Ibrahim wa 'ala ali Ibrahim, innaka Hamidun Majid. Allahumma barik 'ala Muhammad wa 'ala ali Muhammad, kama barakta 'ala Ibrahim wa 'ala ali Ibrahim, innaka Hamidun Majid.\n\nO Allah, send Your prayers upon Muhammad and upon the family of Muhammad, as You sent Your prayers upon Ibrahim and upon the family of Ibrahim; You are Praiseworthy, Glorious. O Allah, bless Muhammad and the family of Muhammad, as You blessed Ibrahim and the family of Ibrahim; You are Praiseworthy, Glorious.\n\nFinish with the salam, turning your head right then left: as-salamu 'alaykum wa rahmatullah.",
+        "ar": "في آخر ركعة، اقرأ التشهد مرة أخرى، ثم أضف الصلاة الإبراهيمية كما علمها النبي ﷺ بنفسه:\n\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ\n\nثم اختم بالتسليم عن يمينك ثم عن شمالك: السلام عليكم ورحمة الله."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 10,
+          "number": 835,
+          "label": "Sahih al-Bukhari 835"
+        },
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3370,
+          "label": "Sahih al-Bukhari 3370"
+        },
+        {
+          "collection": "bukhari",
+          "section": 10,
+          "number": 837,
+          "label": "Sahih al-Bukhari 837"
+        },
+        {
+          "collection": "muslim",
+          "section": 5,
+          "number": 1315,
+          "label": "Sahih Muslim 582"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le nombre d'unités",
+        "en": "How many units",
+        "ar": "عدد الركعات"
+      },
+      "text": {
+        "fr": "Fajr : 2 rak'at. Dhuhr : 4. Asr : 4. Maghrib : 3. Isha : 4. Tu connais maintenant tout le chemin. Car la prière demeure, pour les croyants, une prescription à des temps déterminés.",
+        "en": "Fajr: 2 rak'at. Dhuhr: 4. Asr: 4. Maghrib: 3. Isha: 4. You now know the whole path. For prayer remains, for the believers, a prescription at appointed times.",
+        "ar": "الفجر ركعتان، الظهر أربع، العصر أربع، المغرب ثلاث، العشاء أربع. الآن تعرف الطريق كله. إن الصلاة كانت على المؤمنين كتابًا موقوتًا."
+      },
+      "verses": [
+        {
+          "surah": 4,
+          "from": 103,
+          "to": 103
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 10,
+          "number": 757,
+          "label": "Sahih al-Bukhari 757"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+[
+  {
+    "titleFr": "Adhkar du matin",
+    "titleEn": "Morning Adhkar",
+    "titleAr": "أذكار الصباح",
+    "iconName": "sunrise.fill",
+    "category": "Morning",
+    "frequency": "daily",
+    "targetPerDay": 1
+  },
+  {
+    "titleFr": "Prière de Duha",
+    "titleEn": "Duha Prayer",
+    "titleAr": "صلاة الضحى",
+    "iconName": "sun.max.fill",
+    "category": "Morning",
+    "frequency": "daily",
+    "targetPerDay": 1
+  },
+  {
+    "titleFr": "Siwak",
+    "titleEn": "Siwak",
+    "titleAr": "السواك",
+    "iconName": "leaf.fill",
+    "category": "Morning",
+    "frequency": "multipleTimes",
+    "targetPerDay": 5
+  },
+  {
+    "titleFr": "Rawatib",
+    "titleEn": "Rawatib Prayers",
+    "titleAr": "السنن الرواتب",
+    "iconName": "figure.mind.and.body",
+    "category": "Prayer",
+    "frequency": "daily",
+    "targetPerDay": 1
+  },
+  {
+    "titleFr": "Prière de Witr",
+    "titleEn": "Witr Prayer",
+    "titleAr": "صلاة الوتر",
+    "iconName": "moon.fill",
+    "category": "Prayer",
+    "frequency": "daily",
+    "targetPerDay": 1
+  },
+  {
+    "titleFr": "Tahiyyat al-Masjid",
+    "titleEn": "Mosque Greeting Prayer",
+    "titleAr": "تحية المسجد",
+    "iconName": "building.columns.fill",
+    "category": "Prayer",
+    "frequency": "multipleTimes",
+    "targetPerDay": 5
+  },
+  {
+    "titleFr": "SubhanAllah (33x)",
+    "titleEn": "SubhanAllah (33x)",
+    "titleAr": "سبحان الله (33 مرة)",
+    "iconName": "hands.sparkles.fill",
+    "category": "Dhikr",
+    "frequency": "multipleTimes",
+    "targetPerDay": 3
+  },
+  {
+    "titleFr": "Astaghfirullah",
+    "titleEn": "Astaghfirullah",
+    "titleAr": "الاستغفار",
+    "iconName": "arrow.counterclockwise",
+    "category": "Dhikr",
+    "frequency": "multipleTimes",
+    "targetPerDay": 3
+  },
+  {
+    "titleFr": "Salat ala Nabi ﷺ",
+    "titleEn": "Salawat on Prophet ﷺ",
+    "titleAr": "الصلاة على النبي ﷺ",
+    "iconName": "star.fill",
+    "category": "Dhikr",
+    "frequency": "daily",
+    "targetPerDay": 1
+  },
+  {
+    "titleFr": "La ilaha illAllah",
+    "titleEn": "La ilaha illAllah",
+    "titleAr": "لا إله إلا الله",
+    "iconName": "text.bubble.fill",
+    "category": "Dhikr",
+    "frequency": "multipleTimes",
+    "targetPerDay": 3
+  },
+  {
+    "titleFr": "Sourire",
+    "titleEn": "Smile",
+    "titleAr": "الابتسامة",
+    "iconName": "face.smiling.fill",
+    "category": "Behaviour",
+    "frequency": "multipleTimes",
+    "targetPerDay": 10
+  },
+  {
+    "titleFr": "Dire Bismillah",
+    "titleEn": "Say Bismillah",
+    "titleAr": "قول بسم الله",
+    "iconName": "mouth.fill",
+    "category": "Behaviour",
+    "frequency": "multipleTimes",
+    "targetPerDay": 10
+  },
+  {
+    "titleFr": "Manger avec la main droite",
+    "titleEn": "Eat with right hand",
+    "titleAr": "الأكل باليد اليمنى",
+    "iconName": "hand.raised.fill",
+    "category": "Behaviour",
+    "frequency": "multipleTimes",
+    "targetPerDay": 3
+  },
+  {
+    "titleFr": "Saluer les gens",
+    "titleEn": "Greet with Salam",
+    "titleAr": "إفشاء السلام",
+    "iconName": "hand.wave.fill",
+    "category": "Behaviour",
+    "frequency": "multipleTimes",
+    "targetPerDay": 5
+  },
+  {
+    "titleFr": "Être bon envers ses parents",
+    "titleEn": "Be kind to parents",
+    "titleAr": "بر الوالدين",
+    "iconName": "heart.fill",
+    "category": "Behaviour",
+    "frequency": "daily",
+    "targetPerDay": 1
+  },
+  {
+    "titleFr": "Adhkar du soir",
+    "titleEn": "Evening Adhkar",
+    "titleAr": "أذكار المساء",
+    "iconName": "sunset.fill",
+    "category": "Night",
+    "frequency": "daily",
+    "targetPerDay": 1
+  },
+  {
+    "titleFr": "Lire Al-Mulk",
+    "titleEn": "Read Al-Mulk",
+    "titleAr": "قراءة سورة الملك",
+    "iconName": "book.fill",
+    "category": "Night",
+    "frequency": "daily",
+    "targetPerDay": 1
+  },
+  {
+    "titleFr": "Dormir sur le côté droit",
+    "titleEn": "Sleep on right side",
+    "titleAr": "النوم على الشق الأيمن",
+    "iconName": "bed.double.fill",
+    "category": "Night",
+    "frequency": "daily",
+    "targetPerDay": 1
+  },
+  {
+    "titleFr": "Lire les 3 dernières sourates",
+    "titleEn": "Read last 3 Surahs",
+    "titleAr": "قراءة المعوذات",
+    "iconName": "text.book.closed.fill",
+    "category": "Night",
+    "frequency": "daily",
+    "targetPerDay": 1
+  },
+  {
+    "titleFr": "Jeûner le lundi",
+    "titleEn": "Fast on Monday",
+    "titleAr": "صيام الاثنين",
+    "iconName": "drop.fill",
+    "category": "Weekly",
+    "frequency": "weekly",
+    "targetPerDay": 1,
+    "weekDay": 2
+  },
+  {
+    "titleFr": "Jeûner le jeudi",
+    "titleEn": "Fast on Thursday",
+    "titleAr": "صيام الخميس",
+    "iconName": "drop.fill",
+    "category": "Weekly",
+    "frequency": "weekly",
+    "targetPerDay": 1,
+    "weekDay": 5
+  },
+  {
+    "titleFr": "Lire Sourate Al-Kahf",
+    "titleEn": "Read Surah Al-Kahf",
+    "titleAr": "قراءة سورة الكهف",
+    "iconName": "book.fill",
+    "category": "Weekly",
+    "frequency": "weekly",
+    "targetPerDay": 1,
+    "weekDay": 6
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "id": "ayyub",
+  "order": 12,
+  "name": "Ayyub",
+  "arabicName": "أيوب",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'invocation",
+        "en": "The supplication",
+        "ar": "الدعاء"
+      },
+      "trame": {
+        "fr": "Ayyub était très malade, mais il ne se plaignit jamais. Il dit seulement à son Seigneur : « Le mal m'a touché, et Toi, Tu es le plus miséricordieux des miséricordieux. » Ce n'était pas un reproche, mais un appel. Alors Allah l'exauça : Il enleva son mal et lui rendit sa famille.",
+        "en": "Ayyub was gravely ill, but he never complained. He only said to his Lord: “Harm has touched me, and You are the Most Merciful of the merciful.” It was not a complaint, but a call. So Allah answered him: He removed his illness and gave him back his family.",
+        "ar": "كان أيوب شديد المرض، لكنه لم يشتكِ قط. إنما قال لربه: مسّني الضر وأنت أرحم الراحمين. لم يكن عتابا، بل نداء. فاستجاب الله له: كشف ضره وردّ عليه أهله."
+      },
+      "verses": [
+        {
+          "surah": 21,
+          "from": 83,
+          "to": 84
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La source sous le pied",
+        "en": "The spring beneath the foot",
+        "ar": "النبع تحت القدم"
+      },
+      "trame": {
+        "fr": "Allah dit à Ayyub : « Frappe la terre de ton pied. » Aussitôt jaillit une eau fraîche, pour se laver et pour boire. Allah lui rendit sa famille, et la rendit même plus nombreuse. Puis Il dit de lui : « Quel bon serviteur ! Il revenait toujours vers Moi. »",
+        "en": "Allah said to Ayyub: “Strike the ground with your foot.” At once, cool water gushed out, to wash with and to drink. Allah gave him back his family, and made it even larger. Then He said of him: “What an excellent servant! He always turned back to Me.”",
+        "ar": "قال الله لأيوب: اركض برجلك. فتفجّر ماء بارد، للاغتسال وللشرب. وردّ الله عليه أهله، بل زادهم. ثم قال عنه: نعم العبد، إنه أواب."
+      },
+      "verses": [
+        {
+          "surah": 38,
+          "from": 41,
+          "to": 44
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les sauterelles d'or",
+        "en": "The locusts of gold",
+        "ar": "جراد من ذهب"
+      },
+      "trame": {
+        "fr": "Le Prophète Muhammad ﷺ a raconté une belle scène. Un jour qu'Ayyub se lavait, des sauterelles d'or tombèrent sur lui. Il se mit à les ramasser dans son vêtement. Son Seigneur l'appela : « Ô Ayyub, ne t'ai-Je pas assez enrichi ? » Il répondit : « Si, ô Seigneur, mais je ne peux pas me passer de Ta bénédiction. »",
+        "en": "The Prophet Muhammad ﷺ told a beautiful scene. One day, as Ayyub was bathing, golden locusts fell upon him. He began gathering them into his garment. His Lord called him: “O Ayyub, have I not made you rich enough?” He replied: “Yes, O Lord, but I cannot do without Your blessing.”",
+        "ar": "روى النبي محمد ﷺ مشهدا جميلا. بينما أيوب يغتسل يوما، خرّ عليه جراد من ذهب. فجعل يجمعه في ثوبه. فناداه ربه: يا أيوب، ألم أُغنِك؟ فقال: بلى يا رب، لكن لا غنى بي عن بركتك."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3391,
+          "label": "Sahih al-Bukhari 3391"
+        }
+      ]
+    }
+  ]
+}

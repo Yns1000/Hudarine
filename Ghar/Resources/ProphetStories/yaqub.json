@@ -1,0 +1,66 @@
+{
+  "id": "yaqub",
+  "order": 10,
+  "name": "Ya'qub",
+  "arabicName": "يعقوب",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "Le testament",
+        "en": "The testament",
+        "ar": "الوصية"
+      },
+      "trame": {
+        "fr": "À l'approche de la mort, Ya'qub réunit ses fils. Il leur demanda : « Qu'adorerez-vous après moi ? » Ils répondirent : « Nous adorerons ton Dieu, le Dieu de tes pères Ibrahim, Ismail et Ishaq, un Dieu unique. »",
+        "en": "As death drew near, Ya'qub gathered his sons. He asked them: “What will you worship after me?” They answered: “We will worship your God, the God of your fathers Ibrahim, Ismail and Ishaq, One God.”",
+        "ar": "لما حضر يعقوب الموت، جمع بنيه. سألهم: ما تعبدون من بعدي؟ قالوا: نعبد إلهك وإله آبائك إبراهيم وإسماعيل وإسحاق، إلها واحدا."
+      },
+      "verses": [
+        {
+          "surah": 2,
+          "from": 132,
+          "to": 133
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La belle patience",
+        "en": "The beautiful patience",
+        "ar": "الصبر الجميل"
+      },
+      "trame": {
+        "fr": "Ya'qub pleura tant son fils Yusuf que ses yeux blanchirent de chagrin. Mais il ne se plaignit qu'à Allah. Et il dit à ses fils : « Ne perdez jamais espoir en la miséricorde d'Allah. Seuls les mécréants en désespèrent. »",
+        "en": "Ya'qub wept so much for his son Yusuf that his eyes turned white with grief. But he complained only to Allah. And he told his sons: “Never lose hope in Allah's mercy. Only the disbelievers despair of it.”",
+        "ar": "بكى يعقوب على ابنه يوسف حتى ابيضّت عيناه من الحزن. لكنه لم يشتكِ إلا إلى الله. وقال لبنيه: لا تيأسوا من رحمة الله. إنه لا ييأس من رحمة الله إلا الكافرون."
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 84,
+          "to": 87
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'odeur de Yusuf",
+        "en": "The scent of Yusuf",
+        "ar": "ريح يوسف"
+      },
+      "trame": {
+        "fr": "Les années de tristesse avaient blanchi ses yeux, mais sa foi restait entière. Quand la caravane quitta l'Égypte, Ya'qub dit à ses proches : « Je sens l'odeur de Yusuf, même si vous croyez que je divague. » Puis un messager arriva et posa la tunique de Yusuf sur son visage : aussitôt, il retrouva la vue. Ya'qub dit alors : « Ne vous avais-je pas dit que je sais d'Allah ce que vous ne savez pas ? »",
+        "en": "Years of sorrow had whitened his eyes, but his faith stayed whole. When the caravan left Egypt, Ya'qub told those around him: “I sense the scent of Yusuf, even if you think I am rambling.” Then a messenger arrived and laid Yusuf's shirt on his face: at once, his sight returned. Ya'qub then said: “Did I not tell you that I know from Allah what you do not know?”",
+        "ar": "أذهبت سنوات الحزن بصره، لكن يقينه بقي كاملا. لما فصلت القافلة من مصر، قال يعقوب لأهله: إني لأجد ريح يوسف، ولو ظننتم أني أهذي. ثم جاء البشير فألقى قميص يوسف على وجهه: فارتدّ بصيرا في الحال. فقال يعقوب: ألم أقل لكم إني أعلم من الله ما لا تعلمون؟"
+      },
+      "verses": [
+        {
+          "surah": 12,
+          "from": 93,
+          "to": 96
+        }
+      ]
+    }
+  ]
+}

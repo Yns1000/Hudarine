@@ -1,0 +1,68 @@
+{
+  "id": "idris",
+  "order": 2,
+  "name": "Idris",
+  "arabicName": "إدريس",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "Un véridique élevé",
+        "en": "A truthful man raised high",
+        "ar": "صديق رفيع"
+      },
+      "trame": {
+        "fr": "Le Coran ne dit que peu de choses d'Idris, mais elles disent tout. Il était un homme de vérité et un prophète. Puis vient cette parole immense : « Nous l'avons élevé à un rang très haut. » Allah témoigne ainsi de sa sincérité et de son élévation.",
+        "en": "The Quran says only a little about Idris, but it says everything. He was a man of truth and a prophet. Then comes this immense word: “We raised him to a high station.” Allah thus bears witness to his sincerity and his elevation.",
+        "ar": "لا يذكر القرآن عن إدريس إلا القليل، لكنه يقول كل شيء. كان صدّيقا نبيا. ثم تأتي هذه الكلمة العظيمة: ورفعناه مكانا عليا. يشهد الله بذلك على صدقه ورفعته."
+      },
+      "verses": [
+        {
+          "surah": 19,
+          "from": 56,
+          "to": 57
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Parmi les endurants",
+        "en": "Among the steadfast",
+        "ar": "من الصابرين"
+      },
+      "trame": {
+        "fr": "Le Coran cite Idris parmi les patients, avec Ismail et Dhul-Kifl. Ils étaient endurants, et Allah les a enveloppés de Sa miséricorde.",
+        "en": "The Quran names Idris among the patient, with Ismail and Dhul-Kifl. They were steadfast, and Allah wrapped them in His mercy.",
+        "ar": "يذكر القرآن إدريس مع الصابرين، مع إسماعيل وذي الكفل. كانوا صابرين، فشملهم الله برحمته."
+      },
+      "verses": [
+        {
+          "surah": 21,
+          "from": 85,
+          "to": 86
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Rencontré lors de l'ascension",
+        "en": "Met during the ascension",
+        "ar": "اللقاء في المعراج"
+      },
+      "trame": {
+        "fr": "La sunna montre cette élévation d'Idris de façon très concrète. Pendant le voyage nocturne, le Prophète Muhammad ﷺ le rencontra en montant à travers les cieux. Idris le salua : « Bienvenue, ô frère vertueux et prophète vertueux. » Celui qu'Allah a élevé haut accueillit ainsi, dans les hauteurs, le dernier des prophètes.",
+        "en": "The sunnah shows Idris's elevation in a very concrete way. During the night journey, the Prophet Muhammad ﷺ met him as he rose through the heavens. Idris greeted him: “Welcome, O righteous brother and righteous prophet.” The one Allah raised high thus welcomed, in the heights, the last of the prophets.",
+        "ar": "تُظهر السنة رفعة إدريس بصورة ملموسة. في رحلة الإسراء، لقيه النبي محمد ﷺ وهو يصعد عبر السماوات. فحيّاه إدريس: مرحبا بالأخ الصالح والنبي الصالح. فالذي رفعه الله عاليا استقبل، في العلا، خاتم الأنبياء."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 59,
+          "number": 3207,
+          "label": "Sahih al-Bukhari 3207"
+        }
+      ]
+    }
+  ]
+}

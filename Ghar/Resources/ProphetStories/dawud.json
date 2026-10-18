@@ -1,0 +1,106 @@
+{
+  "id": "dawud",
+  "order": 17,
+  "name": "Dawud",
+  "arabicName": "داود",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "Goliath",
+        "en": "Goliath",
+        "ar": "جالوت"
+      },
+      "trame": {
+        "fr": "L'armée de Talut était petite et fatiguée face à celle de Goliath. Mais les croyants dirent : « Combien de fois une petite troupe a vaincu une grande, avec la permission d'Allah ! » Alors le jeune Dawud tua Goliath. Et Allah lui donna la royauté et la sagesse.",
+        "en": "Talut's army was small and weary before Goliath's. But the believers said: “How often a small band has beaten a large one, by Allah's permission!” Then young Dawud killed Goliath. And Allah gave him kingship and wisdom.",
+        "ar": "كان جيش طالوت قليلا متعبا أمام جيش جالوت. لكن المؤمنين قالوا: كم من فئة قليلة غلبت فئة كثيرة بإذن الله! فقتل داود الفتى جالوت. فآتاه الله الملك والحكمة."
+      },
+      "verses": [
+        {
+          "surah": 2,
+          "from": 249,
+          "to": 251
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le jugement du champ",
+        "en": "The judgement of the field",
+        "ar": "قضية الحرث"
+      },
+      "trame": {
+        "fr": "Des moutons avaient abîmé un champ pendant la nuit. Dawud et son fils Sulayman durent juger l'affaire. Allah fit comprendre la meilleure solution à Sulayman. Et Il donna à chacun des deux la sagesse et le savoir.",
+        "en": "Some sheep had ruined a field during the night. Dawud and his son Sulayman had to judge the case. Allah made Sulayman understand the best solution. And He gave both of them wisdom and knowledge.",
+        "ar": "أفسدت غنم حرثا في الليل. فحكم داود وابنه سليمان في الأمر. ففهّم الله سليمان الحل الأفضل. وآتى كليهما حكما وعلما."
+      },
+      "verses": [
+        {
+          "surah": 21,
+          "from": 78,
+          "to": 80
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les montagnes et le fer",
+        "en": "The mountains and the iron",
+        "ar": "الجبال والحديد"
+      },
+      "trame": {
+        "fr": "Allah donna à Dawud une belle voix. Il dit aux montagnes et aux oiseaux : « Répétez les louanges avec lui. » Il ramollit aussi le fer entre ses mains, et lui apprit à fabriquer des armures solides, aux mailles bien mesurées.",
+        "en": "Allah gave Dawud a beautiful voice. He told the mountains and the birds: “Echo the praises with him.” He also made iron soft in his hands, and taught him to make strong coats of mail, with well-measured links.",
+        "ar": "أعطى الله داود صوتا جميلا. وقال للجبال والطير: أوّبي معه. وألان له الحديد بين يديه، وعلّمه صنع الدروع المتينة، محكمة النسج."
+      },
+      "verses": [
+        {
+          "surah": 34,
+          "from": 10,
+          "to": 11
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les deux plaideurs",
+        "en": "The two litigants",
+        "ar": "الخصمان"
+      },
+      "trame": {
+        "fr": "Deux hommes entrèrent chez Dawud pour un litige. L'un dit : « Mon frère a quatre-vingt-dix-neuf brebis, et moi une seule, et il veut la prendre. » Dawud comprit que c'était une épreuve pour lui. Il se prosterna et demanda pardon. Allah lui dit : « Ô Dawud, Nous t'avons fait gouverneur sur la terre : juge entre les gens avec justice. »",
+        "en": "Two men came to Dawud with a dispute. One said: “My brother has ninety-nine ewes, and I have only one, and he wants to take it.” Dawud understood this was a test for him. He prostrated and asked forgiveness. Allah told him: “O Dawud, We have made you a ruler on earth: judge between people with justice.”",
+        "ar": "دخل رجلان على داود في خصومة. قال أحدهما: لأخي تسع وتسعون نعجة ولي واحدة، وهو يريد أخذها. ففهم داود أنها فتنة له. فخرّ ساجدا واستغفر. فقال له الله: يا داود، جعلناك خليفة في الأرض، فاحكم بين الناس بالحق."
+      },
+      "verses": [
+        {
+          "surah": 38,
+          "from": 17,
+          "to": 26
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le jeûne et la prière de Dawud",
+        "en": "The fasting and prayer of Dawud",
+        "ar": "صيام داود وصلاته"
+      },
+      "trame": {
+        "fr": "Le Prophète Muhammad ﷺ a donné Dawud en exemple. Il a dit : « Le jeûne préféré d'Allah est celui de Dawud : il jeûnait un jour, et mangeait le lendemain. » Et il a dit aussi : « La prière préférée d'Allah est celle de Dawud : il dormait la première moitié de la nuit, priait le tiers suivant, puis se rendormait le reste. »",
+        "en": "The Prophet Muhammad ﷺ gave Dawud as an example. He said: “The fasting most loved by Allah is that of Dawud: he fasted one day and ate the next.” And he also said: “The prayer most loved by Allah is that of Dawud: he slept the first half of the night, prayed the next third, then slept the rest.”",
+        "ar": "جعل النبي محمد ﷺ داود قدوة. قال: أحبّ الصيام إلى الله صيام داود، كان يصوم يوما ويفطر يوما. وقال أيضا: أحبّ الصلاة إلى الله صلاة داود، كان ينام نصف الليل، ويقوم ثلثه، ثم ينام سُدسه."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3420,
+          "label": "Sahih al-Bukhari 3420"
+        }
+      ]
+    }
+  ]
+}

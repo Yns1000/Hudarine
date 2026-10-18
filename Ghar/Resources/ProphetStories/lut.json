@@ -1,0 +1,112 @@
+{
+  "id": "lut",
+  "order": 7,
+  "name": "Lut",
+  "arabicName": "لوط",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'appel",
+        "en": "The call",
+        "ar": "الدعوة"
+      },
+      "trame": {
+        "fr": "Lut reprocha à son peuple un mal qu'aucun peuple n'avait commis avant eux. Il leur reprocha aussi de couper les routes. Il leur dit : « Je déteste vraiment ce que vous faites. »",
+        "en": "Lut reproached his people for a wrong no people had done before them. He also blamed them for robbing on the roads. He told them: “I truly hate what you do.”",
+        "ar": "أنكر لوط على قومه فاحشة ما سبقهم بها أحد. وأنكر عليهم قطع الطريق. قال لهم: إني لعملكم من القالين."
+      },
+      "verses": [
+        {
+          "surah": 26,
+          "from": 160,
+          "to": 168
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les hôtes de Lut",
+        "en": "The guests of Lut",
+        "ar": "ضيف لوط"
+      },
+      "trame": {
+        "fr": "Des anges arrivèrent chez Lut sous la forme d'invités. Il fut inquiet, car il se sentait incapable de les protéger de son peuple. Ils le rassurèrent : « Pars avec ta famille en pleine nuit. Et que personne ne se retourne. »",
+        "en": "Angels came to Lut in the form of guests. He grew anxious, for he felt unable to protect them from his people. They reassured him: “Leave with your family in the middle of the night. And let no one look back.”",
+        "ar": "جاء الملائكة إلى لوط في صورة ضيوف. فاغتمّ، إذ شعر أنه لا يقدر على حمايتهم من قومه. فطمأنوه: أسرِ بأهلك في جوف الليل. ولا يلتفت منكم أحد."
+      },
+      "verses": [
+        {
+          "surah": 15,
+          "from": 61,
+          "to": 74
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La cité renversée",
+        "en": "The overturned city",
+        "ar": "المدينة المقلوبة"
+      },
+      "trame": {
+        "fr": "À l'aube, la cité fut renversée de haut en bas. Une pluie de pierres d'argile s'abattit sur elle, des pierres marquées auprès de ton Seigneur. Et de telles pierres ne sont jamais loin des injustes.",
+        "en": "At dawn, the city was turned upside down. A rain of clay stones fell upon it, stones marked by your Lord. And such stones are never far from the wrongdoers.",
+        "ar": "عند الفجر، جُعل عالي المدينة سافلها. وأُمطرت عليها حجارة من طين، حجارة مسوّمة عند ربك. وما هي من الظالمين ببعيد."
+      },
+      "verses": [
+        {
+          "surah": 11,
+          "from": 77,
+          "to": 83
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Secours-moi contre ce peuple",
+        "en": "Help me against this people",
+        "ar": "رب انصرني"
+      },
+      "trame": {
+        "fr": "Lut dit à son peuple : « Vous commettez un mal que personne au monde n'a fait avant vous. » Pour toute réponse, ils le défièrent d'apporter le châtiment. Il ne lui restait qu'une arme : la prière. Il dit : « Seigneur, donne-moi la victoire sur ce peuple corrompu. » Les anges vinrent, la cité fut détruite, et il en resta un signe clair pour ceux qui réfléchissent. Le Prophète Muhammad ﷺ dira avec tendresse : « Qu'Allah fasse miséricorde à Lut, il cherchait un appui solide. »",
+        "en": "Lut said to his people: “You commit a wrong no one in the world has done before you.” In answer, they dared him to bring the punishment. He had only one weapon left: prayer. He said: “My Lord, give me victory over this corrupt people.” The angels came, the city was destroyed, and a clear sign remained for those who reflect. The Prophet Muhammad ﷺ would say with tenderness: “May Allah have mercy on Lut, he sought a strong support.”",
+        "ar": "قال لوط لقومه: إنكم تأتون فاحشة ما سبقكم بها أحد من العالمين. فما كان جوابهم إلا أن تحدّوه بالعذاب. فلم يبق له إلا سلاح واحد: الدعاء. قال: ربّ انصرني على القوم المفسدين. فجاء الملائكة، ودُمّرت المدينة، وبقيت آية بيّنة لقوم يعقلون. وسيقول النبي محمد ﷺ برفق: رحم الله لوطا، كان يأوي إلى ركن شديد."
+      },
+      "verses": [
+        {
+          "surah": 29,
+          "from": 28,
+          "to": 35
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3375,
+          "label": "Sahih al-Bukhari 3375"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Leurs yeux aveuglés",
+        "en": "Their eyes blinded",
+        "ar": "طمس العيون"
+      },
+      "trame": {
+        "fr": "La sourate de la Lune ajoute un détail terrible. Le peuple de Lut vint même réclamer ses invités. Alors Allah aveugla leurs yeux et leur dit : « Goûtez Mon châtiment et Mes avertissements. » Et au matin, un châtiment durable les saisit.",
+        "en": "The Surah of the Moon adds a terrible detail. Lut's people even came to demand his guests. So Allah blinded their eyes and told them: “Taste My punishment and My warnings.” And in the morning, a lasting punishment seized them.",
+        "ar": "تضيف سورة القمر تفصيلا رهيبا. جاء قوم لوط يطلبون ضيوفه. فطمس الله أعينهم وقال لهم: فذوقوا عذابي ونذر. وعند الصباح، أخذهم عذاب مستقر."
+      },
+      "verses": [
+        {
+          "surah": 54,
+          "from": 33,
+          "to": 39
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "id": "muhammad",
+  "order": 25,
+  "name": "Muhammad ﷺ",
+  "arabicName": "محمد",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'année de l'Éléphant",
+        "en": "The year of the Elephant",
+        "ar": "عام الفيل"
+      },
+      "trame": {
+        "fr": "La sourate de l'Éléphant rappelle un événement que tout La Mecque connaissait. Une armée était venue avec un éléphant pour détruire la Kaaba. Mais Allah envoya sur eux des oiseaux, par vagues, qui les réduisirent comme de la paille mâchée. Les historiens musulmans situent la naissance du Prophète ﷺ cette année-là. Il naquit orphelin de père, dans une ville dont Allah venait de protéger Lui-même le sanctuaire.",
+        "en": "The Surah of the Elephant recalls an event all of Mecca knew. An army had come with an elephant to destroy the Kaaba. But Allah sent birds upon them, in waves, that left them like chewed straw. Muslim historians place the birth of the Prophet ﷺ in that very year. He was born fatherless, in a city whose sanctuary Allah had just protected Himself.",
+        "ar": "تذكّر سورة الفيل حادثة عرفتها مكة كلها. جاء جيش بفيل ليهدم الكعبة. فأرسل الله عليهم طيرا أبابيل، فجعلهم كعصف مأكول. ويضع مؤرخو المسلمين مولد النبي ﷺ في تلك السنة. وُلد يتيم الأب، في بلد حمى الله حرمه بنفسه."
+      },
+      "verses": [
+        {
+          "surah": 105,
+          "from": 1,
+          "to": 5
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Lis !",
+        "en": "Read!",
+        "ar": "اقرأ"
+      },
+      "trame": {
+        "fr": "Dans la grotte de Hira, l'ange Jibril apporta au Prophète ﷺ la première parole : « Lis, au nom de ton Seigneur qui a créé. » C'était le début de la révélation. Aisha raconte la suite : le cœur du Prophète ﷺ tremblait. Son épouse Khadija l'enveloppa et le rassura : « Jamais Allah ne t'humiliera. » Puis elle l'emmena voir le savant Waraqa.",
+        "en": "In the cave of Hira, the angel Jibril brought the Prophet ﷺ the first word: “Read, in the name of your Lord who created.” It was the beginning of the revelation. Aisha tells what followed: the Prophet's ﷺ heart was trembling. His wife Khadija wrapped him and reassured him: “Allah will never disgrace you.” Then she took him to the scholar Waraqa.",
+        "ar": "في غار حراء، جاء الملك جبريل النبي ﷺ بأول كلمة: اقرأ باسم ربك الذي خلق. كان ذلك بدء الوحي. وتروي عائشة ما جرى: كان قلب النبي ﷺ يرجف. فدثّرته زوجه خديجة وطمأنته: والله لا يخزيك الله أبدا. ثم انطلقت به إلى العالم ورقة."
+      },
+      "verses": [
+        {
+          "surah": 96,
+          "from": 1,
+          "to": 5
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 1,
+          "number": 3,
+          "label": "Sahih al-Bukhari 3"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'orphelin recueilli",
+        "en": "The orphan taken in",
+        "ar": "اليتيم المأوي"
+      },
+      "trame": {
+        "fr": "Dans les moments difficiles, Allah consola Son Prophète ﷺ avec douceur : « Ton Seigneur ne t'a ni abandonné ni détesté. Ne t'a-t-Il pas trouvé orphelin, et t'a recueilli ? Égaré, et t'a guidé ? Pauvre, et t'a enrichi ? »",
+        "en": "In hard moments, Allah gently comforted His Prophet ﷺ: “Your Lord has not abandoned you, nor does He hate you. Did He not find you an orphan, and shelter you? Lost, and guide you? Poor, and enrich you?”",
+        "ar": "في الأوقات الصعبة، واسى الله نبيه ﷺ برفق: ما ودّعك ربك وما قلى. ألم يجدك يتيما فآوى؟ ووجدك ضالا فهدى؟ ووجدك عائلا فأغنى؟"
+      },
+      "verses": [
+        {
+          "surah": 93,
+          "from": 1,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "N'avons-Nous pas ouvert ta poitrine ?",
+        "en": "Did We not open your breast?",
+        "ar": "ألم نشرح لك صدرك؟"
+      },
+      "trame": {
+        "fr": "Dans les années dures de La Mecque, Allah réconforta Son Prophète ﷺ : « N'avons-Nous pas ouvert ta poitrine ? N'avons-Nous pas ôté de ton dos le fardeau qui pesait sur toi ? N'avons-Nous pas élevé ta renommée ? » Puis vient une promesse, répétée deux fois pour ne jamais l'oublier : « À côté de la difficulté, il y a certes une facilité. »",
+        "en": "In the hard years of Mecca, Allah comforted His Prophet ﷺ: “Have We not opened your chest? Have We not lifted from your back the burden that weighed on you? Have We not raised your renown?” Then comes a promise, repeated twice so it is never forgotten: “With hardship there is surely ease.”",
+        "ar": "في سنوات مكة العسيرة، واسى الله نبيه ﷺ: ألم نشرح لك صدرك؟ ووضعنا عنك وزرك الذي أنقض ظهرك؟ ورفعنا لك ذكرك؟ ثم يأتي وعد، يتكرر مرتين لئلا يُنسى: فإن مع العسر يسرا."
+      },
+      "verses": [
+        {
+          "surah": 94,
+          "from": 1,
+          "to": 8
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le voyage nocturne",
+        "en": "The night journey",
+        "ar": "الإسراء"
+      },
+      "trame": {
+        "fr": "Une nuit, Allah fit voyager Son serviteur, le Prophète ﷺ, de la Mosquée sacrée de La Mecque jusqu'à la mosquée Al-Aqsa, à Jérusalem, dont Allah a béni les alentours. Ce fut le voyage nocturne, un des grands miracles offerts à Son Messager.",
+        "en": "One night, Allah carried His servant, the Prophet ﷺ, from the sacred Mosque in Mecca to the Al-Aqsa Mosque in Jerusalem, whose surroundings Allah has blessed. This was the night journey, one of the great miracles given to His Messenger.",
+        "ar": "في ليلة، أسرى الله بعبده النبي ﷺ من المسجد الحرام بمكة إلى المسجد الأقصى بالقدس، الذي بارك الله حوله. كان ذلك الإسراء، من عظائم المعجزات التي أُكرم بها رسوله."
+      },
+      "verses": [
+        {
+          "surah": 17,
+          "from": 1,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La vision au Lotus de la limite",
+        "en": "The vision at the Lote Tree",
+        "ar": "الرؤية عند سدرة المنتهى"
+      },
+      "trame": {
+        "fr": "La sourate de l'Étoile confirme ce que le cœur du Prophète ﷺ a vu : « Votre compagnon ne s'est pas égaré. Il ne parle pas sous l'effet de la passion : ce n'est qu'une révélation. » Cette nuit-là, sa poitrine fut lavée à l'eau de Zamzam. Puis il monta de ciel en ciel, où les prophètes l'accueillirent comme un frère. Allah lui prescrivit d'abord cinquante prières par jour, puis les allégea jusqu'à cinq. Mais Il promit : ces cinq valent cinquante en récompense.",
+        "en": "The Surah of the Star confirms what the Prophet's ﷺ heart saw: “Your companion has not strayed. He does not speak from passion: it is only revelation.” That night, his chest was washed with Zamzam water. Then he rose from heaven to heaven, where the prophets welcomed him as a brother. Allah first prescribed fifty prayers a day, then lightened them to five. But He promised: these five count as fifty in reward.",
+        "ar": "تؤكّد سورة النجم ما رآه قلب النبي ﷺ: ما ضلّ صاحبكم. وما ينطق عن الهوى: إن هو إلا وحي. تلك الليلة، غُسل صدره بماء زمزم. ثم صعد من سماء إلى سماء، فاستقبله الأنبياء كأخ. وفرض الله عليه أولا خمسين صلاة في اليوم، ثم خففها إلى خمس. لكنه وعد: هذه الخمس بخمسين في الأجر."
+      },
+      "verses": [
+        {
+          "surah": 53,
+          "from": 1,
+          "to": 18
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 8,
+          "number": 349,
+          "label": "Sahih al-Bukhari 349"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La grotte",
+        "en": "The cave",
+        "ar": "الغار"
+      },
+      "trame": {
+        "fr": "Lors de l'émigration vers Médine, le Prophète ﷺ et son compagnon Abu Bakr se cachèrent dans une grotte. Les ennemis les cherchaient tout près. Abu Bakr eut peur, mais le Prophète ﷺ le rassura : « Ne sois pas triste, Allah est avec nous. » Alors Allah fit descendre sur lui la sérénité, et les protégea.",
+        "en": "During the migration to Medina, the Prophet ﷺ and his companion Abu Bakr hid in a cave. Their enemies were searching close by. Abu Bakr was afraid, but the Prophet ﷺ reassured him: “Do not grieve, Allah is with us.” Then Allah sent down tranquillity upon him, and protected them.",
+        "ar": "أثناء الهجرة إلى المدينة، اختبأ النبي ﷺ وصاحبه أبو بكر في غار. وكان الأعداء يبحثون عنهما قريبا. فخاف أبو بكر، فطمأنه النبي ﷺ: لا تحزن، إن الله معنا. فأنزل الله عليه السكينة، وحماهما."
+      },
+      "verses": [
+        {
+          "surah": 9,
+          "from": 40,
+          "to": 40
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Badr",
+        "en": "Badr",
+        "ar": "بدر"
+      },
+      "trame": {
+        "fr": "À Badr, une petite troupe de croyants mal armés fit face à une grande armée. Allah leur rappela : « Il vous a donné la victoire alors que vous étiez faibles. » Et Il les rassura : « Ne vous suffit-il pas que votre Seigneur vous envoie trois mille anges ? Et même cinq mille, si vous êtes patients et pieux. » Car le secours ne vient que d'Allah, le Puissant, le Sage.",
+        "en": "At Badr, a small band of poorly armed believers faced a large army. Allah reminded them: “He gave you victory when you were weak.” And He reassured them: “Is it not enough that your Lord sends you three thousand angels? Even five thousand, if you are patient and God-fearing.” For victory comes only from Allah, the Mighty, the Wise.",
+        "ar": "في بدر، واجهت فئة قليلة من المؤمنين ضعيفة السلاح جيشا كبيرا. فذكّرهم الله: ولقد نصركم الله وأنتم أذلة. وطمأنهم: ألن يكفيكم أن يمدّكم ربكم بثلاثة آلاف من الملائكة؟ بل بخمسة آلاف، إن صبرتم واتقيتم. فما النصر إلا من عند الله العزيز الحكيم."
+      },
+      "verses": [
+        {
+          "surah": 3,
+          "from": 123,
+          "to": 127
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Un excellent modèle",
+        "en": "An excellent example",
+        "ar": "أسوة حسنة"
+      },
+      "trame": {
+        "fr": "Au milieu des récits d'épreuves, le Coran donne aux croyants une boussole pour toujours : « Vous avez dans le Messager d'Allah un excellent modèle, pour celui qui espère en Allah et au Jour dernier, et qui invoque Allah souvent. » Un seul verset, et tout un programme de vie.",
+        "en": "Amid the accounts of trials, the Quran gives believers a compass for all time: “You have in the Messenger of Allah an excellent example, for the one who hopes in Allah and the Last Day, and remembers Allah often.” One single verse, and a whole way of life.",
+        "ar": "وسط أخبار المحن، يعطي القرآن المؤمنين بوصلة إلى الأبد: لقد كان لكم في رسول الله أسوة حسنة، لمن كان يرجو الله واليوم الآخر، وذكر الله كثيرا. آية واحدة، ومنهاج حياة كامل."
+      },
+      "verses": [
+        {
+          "surah": 33,
+          "from": 21,
+          "to": 21
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La victoire éclatante",
+        "en": "The manifest victory",
+        "ar": "الفتح المبين"
+      },
+      "trame": {
+        "fr": "Allah annonça à Son Prophète ﷺ : « Nous t'avons accordé une victoire éclatante. » Et la sourate se termine par le portrait de ses compagnons : « Muhammad est le Messager d'Allah. Ceux qui sont avec lui sont fermes face aux mécréants, et doux entre eux. Tu les vois inclinés et prosternés, cherchant la grâce d'Allah et Son agrément. »",
+        "en": "Allah announced to His Prophet ﷺ: “We have granted you a clear victory.” And the surah ends with a portrait of his companions: “Muhammad is the Messenger of Allah. Those with him are firm against the disbelievers, and gentle among themselves. You see them bowing and prostrating, seeking Allah's grace and His pleasure.”",
+        "ar": "بشّر الله نبيه ﷺ: إنا فتحنا لك فتحا مبينا. وتختم السورة بصورة أصحابه: محمد رسول الله. والذين معه أشداء على الكفار رحماء بينهم. تراهم ركعا سجدا، يبتغون فضلا من الله ورضوانا."
+      },
+      "verses": [
+        {
+          "surah": 48,
+          "from": 1,
+          "to": 3
+        },
+        {
+          "surah": 48,
+          "from": 29,
+          "to": 29
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Hunayn",
+        "en": "Hunayn",
+        "ar": "حنين"
+      },
+      "trame": {
+        "fr": "Le jour de Hunayn, les croyants étaient nombreux, et ils en furent fiers. Mais cela ne leur servit à rien : la terre leur parut étroite et ils reculèrent. Alors Allah fit descendre la paix sur Son Messager et sur les croyants, et envoya des soldats invisibles. La leçon est claire : ce n'est pas le nombre qui sauve, c'est Allah.",
+        "en": "On the day of Hunayn, the believers were many, and they took pride in it. But it availed them nothing: the earth felt narrow to them and they drew back. Then Allah sent down peace upon His Messenger and the believers, and sent unseen soldiers. The lesson is clear: numbers do not save, Allah saves.",
+        "ar": "يوم حنين، كان المؤمنون كثيرين، فأُعجبوا بكثرتهم. لكن ذلك لم ينفعهم: ضاقت عليهم الأرض فولّوا مدبرين. فأنزل الله السكينة على رسوله وعلى المؤمنين، وأرسل جنودا لم يروها. والعبرة واضحة: ليست الكثرة تنجي، بل الله ينجي."
+      },
+      "verses": [
+        {
+          "surah": 9,
+          "from": 25,
+          "to": 27
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le secours et la victoire",
+        "en": "The help and the victory",
+        "ar": "النصر والفتح"
+      },
+      "trame": {
+        "fr": "Vers la fin de sa mission, Allah révéla au Prophète ﷺ : « Quand vient le secours d'Allah et la victoire, et que tu vois les gens entrer en foule dans la religion d'Allah, célèbre la louange de ton Seigneur et demande-Lui pardon. »",
+        "en": "Near the end of his mission, Allah revealed to the Prophet ﷺ: “When Allah's help and the victory come, and you see people entering Allah's religion in crowds, celebrate the praise of your Lord and ask His forgiveness.”",
+        "ar": "قرب نهاية رسالته، أوحى الله إلى النبي ﷺ: إذا جاء نصر الله والفتح، ورأيت الناس يدخلون في دين الله أفواجا، فسبّح بحمد ربك واستغفره."
+      },
+      "verses": [
+        {
+          "surah": 110,
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le parachèvement",
+        "en": "The completion",
+        "ar": "إكمال الدين"
+      },
+      "trame": {
+        "fr": "Lors du pèlerinage d'adieu, Allah révéla ce verset que tout musulman connaît : « Aujourd'hui, J'ai parachevé pour vous votre religion. J'ai accompli sur vous Mon bienfait, et J'agrée pour vous l'islam comme religion. » La mission touchait à sa fin, et la religion était complète.",
+        "en": "During the farewell pilgrimage, Allah revealed this verse every Muslim knows: “This day I have perfected your religion for you. I have completed My favour upon you, and chosen Islam as your religion.” The mission was nearing its end, and the religion was complete.",
+        "ar": "في حجة الوداع، أنزل الله هذه الآية التي يعرفها كل مسلم: اليوم أكملت لكم دينكم. وأتممت عليكم نعمتي، ورضيت لكم الإسلام دينا. كانت الرسالة تقترب من نهايتها، والدين قد تمّ."
+      },
+      "verses": [
+        {
+          "surah": 5,
+          "from": 3,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Muhammad n'est qu'un messager",
+        "en": "Muhammad is only a messenger",
+        "ar": "وما محمد إلا رسول"
+      },
+      "trame": {
+        "fr": "Ce verset était descendu des années plus tôt, après Uhud : « Muhammad n'est qu'un messager. D'autres messagers sont passés avant lui. S'il mourait ou était tué, reviendriez-vous en arrière ? » Le jour de sa mort, Umar refusa d'y croire. Alors Abu Bakr embrassa le front du Prophète ﷺ, monta en chaire et dit : « Qui adorait Muhammad, qu'il sache que Muhammad est mort. Qui adore Allah, qu'il sache qu'Allah est Vivant et ne meurt jamais. » Puis il récita ce verset, comme si les gens l'entendaient pour la première fois.",
+        "en": "This verse had come down years earlier, after Uhud: “Muhammad is only a messenger. Other messengers passed before him. If he died or was killed, would you turn back?” On the day of his death, Umar refused to believe it. So Abu Bakr kissed the Prophet's ﷺ forehead, climbed the pulpit and said: “Whoever worshipped Muhammad, let him know that Muhammad has died. Whoever worships Allah, let him know that Allah is Living and never dies.” Then he recited this verse, as if the people were hearing it for the first time.",
+        "ar": "نزلت هذه الآية قبل سنوات، بعد أُحد: وما محمد إلا رسول. قد خلت من قبله الرسل. أفإن مات أو قُتل انقلبتم على أعقابكم؟ ويوم وفاته، أبى عمر أن يصدّق. فقبّل أبو بكر جبين النبي ﷺ، وصعد المنبر وقال: من كان يعبد محمدا فإن محمدا قد مات. ومن كان يعبد الله فإن الله حي لا يموت. ثم تلا هذه الآية، فكأن الناس يسمعونها لأول مرة."
+      },
+      "verses": [
+        {
+          "surah": 3,
+          "from": 144,
+          "to": 144
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 62,
+          "number": 3668,
+          "label": "Sahih al-Bukhari 3668"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le sceau des prophètes",
+        "en": "The seal of the prophets",
+        "ar": "خاتم النبيين"
+      },
+      "trame": {
+        "fr": "Muhammad ﷺ n'est le père d'aucun de vos hommes : il est le Messager d'Allah et le dernier des prophètes. C'est sur lui que se referme l'histoire des prophètes. Le Coran dit encore de lui : « Nous ne t'avons envoyé qu'en miséricorde pour l'univers. » Et : « Tu es certes d'un très noble caractère. »",
+        "en": "Muhammad ﷺ is not the father of any of your men: he is the Messenger of Allah and the last of the prophets. It is with him that the story of the prophets comes to a close. The Quran also says of him: “We have sent you only as a mercy for the worlds.” And: “You are truly of a most noble character.”",
+        "ar": "محمد ﷺ ليس أبا أحد من رجالكم: بل هو رسول الله وخاتم النبيين. وبه تُختم قصص الأنبياء. ويقول القرآن عنه أيضا: وما أرسلناك إلا رحمة للعالمين. و: إنك لعلى خلق عظيم."
+      },
+      "verses": [
+        {
+          "surah": 33,
+          "from": 40,
+          "to": 40
+        },
+        {
+          "surah": 21,
+          "from": 107,
+          "to": 107
+        },
+        {
+          "surah": 68,
+          "from": 4,
+          "to": 4
+        }
+      ]
+    }
+  ]
+}

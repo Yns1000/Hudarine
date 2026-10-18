@@ -1,0 +1,93 @@
+{
+  "id": "yunus",
+  "order": 21,
+  "name": "Yunus",
+  "arabicName": "يونس",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "Le départ courroucé",
+        "en": "The angry departure",
+        "ar": "الذهاب مغاضبا"
+      },
+      "trame": {
+        "fr": "Yunus quitta son peuple en colère, croyant qu'Allah ne le mettrait pas à l'épreuve. Il se retrouva dans le noir, au fond de la mer. Là, il appela : « Il n'y a pas de dieu à part Toi. Gloire à Toi. J'ai été du nombre des injustes. » Allah l'exauça et le sauva de son angoisse. C'est ainsi qu'Il sauve les croyants.",
+        "en": "Yunus left his people in anger, thinking Allah would not test him. He ended up in the dark, deep in the sea. There he called out: “There is no god but You. Glory to You. I have been among the wrongdoers.” Allah answered him and saved him from his distress. This is how He saves the believers.",
+        "ar": "ذهب يونس مغاضبا قومه، ظانا أن الله لن يبتليه. فوجد نفسه في الظلمات، في قاع البحر. فنادى هناك: لا إله إلا أنت، سبحانك، إني كنت من الظالمين. فاستجاب الله له ونجّاه من الغم. وكذلك ينجي المؤمنين."
+      },
+      "verses": [
+        {
+          "surah": 21,
+          "from": 87,
+          "to": 88
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le tirage au sort et le poisson",
+        "en": "The lot and the fish",
+        "ar": "القرعة والحوت"
+      },
+      "trame": {
+        "fr": "Yunus monta dans un bateau déjà plein. On tira au sort pour alléger le navire, et le sort tomba sur lui : il fut jeté à la mer. Un grand poisson l'avala. S'il n'avait pas été de ceux qui glorifient Allah, il serait resté dans son ventre jusqu'au Jour dernier. Allah le rejeta, malade, sur une terre nue, et fit pousser sur lui un plant de courge. Puis Il l'envoya vers cent mille personnes, ou plus.",
+        "en": "Yunus boarded a ship already full. Lots were drawn to lighten the ship, and it fell on him: he was thrown into the sea. A great fish swallowed him. Had he not been of those who glorify Allah, he would have stayed in its belly until the Last Day. Allah cast him, sick, onto a bare shore, and made a gourd plant grow over him. Then He sent him to a hundred thousand people, or more.",
+        "ar": "ركب يونس سفينة مملوءة. فاقترعوا لتخفيف السفينة، فوقعت القرعة عليه: فأُلقي في البحر. فالتقمه حوت عظيم. ولولا أنه كان من المسبّحين، للبث في بطنه إلى يوم القيامة. فنبذه الله سقيما بالعراء، وأنبت عليه شجرة من يقطين. ثم أرسله إلى مائة ألف أو يزيدون."
+      },
+      "verses": [
+        {
+          "surah": 37,
+          "from": 139,
+          "to": 148
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le peuple qui a cru",
+        "en": "The people who believed",
+        "ar": "القوم الذين آمنوا"
+      },
+      "trame": {
+        "fr": "Une seule cité a cru à temps et en a profité : le peuple de Yunus. Leur foi éloigna d'eux le châtiment humiliant dans cette vie. Et Allah leur accorda de jouir de la vie pour un temps.",
+        "en": "Only one town believed in time and benefited from it: the people of Yunus. Their faith kept away the disgraceful punishment in this life. And Allah let them enjoy life for a while.",
+        "ar": "قرية واحدة آمنت في الوقت فنفعها إيمانها: قوم يونس. فكشف عنهم إيمانهم عذاب الخزي في الدنيا. ومتّعهم الله إلى حين."
+      },
+      "verses": [
+        {
+          "surah": 10,
+          "from": 98,
+          "to": 98
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'homme au poisson",
+        "en": "The man of the fish",
+        "ar": "صاحب الحوت"
+      },
+      "trame": {
+        "fr": "Allah invita le Prophète Muhammad ﷺ à la patience : « Ne sois pas comme l'homme au poisson, qui appela dans une grande angoisse. » Sans la grâce de son Seigneur, Yunus aurait été rejeté couvert de honte. Mais Allah le choisit et le plaça parmi les gens de bien. Le Prophète ﷺ a dit aussi : « Nul ne doit dire qu'il est meilleur que Yunus fils de Matta. »",
+        "en": "Allah called the Prophet Muhammad ﷺ to patience: “Do not be like the man of the fish, who called out in great distress.” Without his Lord's grace, Yunus would have been cast out in disgrace. But Allah chose him and placed him among the righteous. The Prophet ﷺ also said: “No one should say that I am better than Yunus son of Matta.”",
+        "ar": "دعا الله النبي محمد ﷺ إلى الصبر: ولا تكن كصاحب الحوت، إذ نادى وهو مكظوم. ولولا فضل ربه لنُبذ بالعراء وهو مذموم. لكن اجتباه الله وجعله من الصالحين. وقال النبي ﷺ أيضا: لا ينبغي لعبد أن يقول إني خير من يونس بن متّى."
+      },
+      "verses": [
+        {
+          "surah": 68,
+          "from": 48,
+          "to": 50
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3413,
+          "label": "Sahih al-Bukhari 3413"
+        }
+      ]
+    }
+  ]
+}

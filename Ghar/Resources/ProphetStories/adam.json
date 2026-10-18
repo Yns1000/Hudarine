@@ -1,0 +1,209 @@
+{
+  "id": "adam",
+  "order": 1,
+  "name": "Adam",
+  "arabicName": "آدم",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'annonce aux anges",
+        "en": "The announcement to the angels",
+        "ar": "البشارة للملائكة"
+      },
+      "trame": {
+        "fr": "Allah dit aux anges : « Je vais établir sur la terre un représentant. » Les anges s'étonnèrent. Alors Allah apprit à Adam le nom de toutes les choses. Puis il demanda aux anges de les nommer, mais ils ne surent pas. Ils comprirent alors qu'Allah sait ce qu'ils ne savent pas.",
+        "en": "Allah said to the angels: “I am placing a successor on the earth.” The angels wondered. So Allah taught Adam the names of all things. Then he asked the angels to name them, but they could not. They understood then that Allah knows what they do not know.",
+        "ar": "قال الله للملائكة: إني جاعل في الأرض خليفة. فتعجبت الملائكة. فعلّم الله آدم أسماء كل شيء. ثم سأل الملائكة أن يسمّوها، فلم يستطيعوا. فعلموا أن الله يعلم ما لا يعلمون."
+      },
+      "verses": [
+        {
+          "surah": 2,
+          "from": 30,
+          "to": 33
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3326,
+          "label": "Sahih al-Bukhari 3326"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La création de Hawwa",
+        "en": "The creation of Hawwa",
+        "ar": "خلق حواء"
+      },
+      "trame": {
+        "fr": "D'un seul être, Allah créa son épouse, pour qu'Adam trouve auprès d'elle la paix. Et d'eux deux, Allah fit naître beaucoup d'hommes et de femmes sur la terre. Le Coran ne dit pas son nom, mais la sunna l'appelle Hawwa. Le Prophète ﷺ a dit à son sujet : « Prenez soin des femmes. » Car la femme a été créée d'une côte : si tu veux la redresser de force, tu la brises.",
+        "en": "From a single soul, Allah created his wife, so that Adam would find peace with her. And from the two of them, Allah brought forth many men and women on the earth. The Quran does not give her name, but the sunnah calls her Hawwa. The Prophet ﷺ said about her: “Take good care of women.” For woman was created from a rib: if you try to straighten it by force, you break it.",
+        "ar": "من نفس واحدة خلق الله زوجه، ليسكن آدم إليها. ومنهما بثّ الله رجالا كثيرا ونساء في الأرض. لم يذكر القرآن اسمها، لكن السنة تسميها حواء. وقال النبي ﷺ عنها: استوصوا بالنساء خيرا. فإن المرأة خلقت من ضلع، إن أردت أن تقيمه بالقوة كسرته."
+      },
+      "verses": [
+        {
+          "surah": 4,
+          "from": 1,
+          "to": 1
+        },
+        {
+          "surah": 7,
+          "from": 189,
+          "to": 189
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3331,
+          "label": "Sahih al-Bukhari 3331"
+        },
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3330,
+          "label": "Sahih al-Bukhari 3330"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La prosternation et la chute",
+        "en": "The prostration and the fall",
+        "ar": "السجود والهبوط"
+      },
+      "trame": {
+        "fr": "Allah demanda aux anges de se prosterner devant Adam. Tous le firent, sauf Iblis, qui refusa par orgueil. Adam et son épouse vivaient au Paradis. Le Diable leur murmura de manger de l'arbre interdit, et ils cédèrent. Mais Adam se tourna vers son Seigneur, apprit de Lui des paroles de pardon, et Allah accepta son repentir.",
+        "en": "Allah asked the angels to prostrate before Adam. All did, except Iblis, who refused out of pride. Adam and his wife lived in Paradise. The Devil whispered to them to eat from the forbidden tree, and they gave in. But Adam turned back to his Lord, learned words of forgiveness from Him, and Allah accepted his repentance.",
+        "ar": "أمر الله الملائكة أن تسجد لآدم، فسجدوا كلهم إلا إبليس، أبى واستكبر. وكان آدم وزوجه في الجنة. فوسوس لهما الشيطان أن يأكلا من الشجرة المحرمة، ففعلا. لكن آدم رجع إلى ربه، وتلقّى منه كلمات، فتاب الله عليه."
+      },
+      "verses": [
+        {
+          "surah": 2,
+          "from": 34,
+          "to": 39
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'orgueil d'Iblis",
+        "en": "The pride of Iblis",
+        "ar": "كبر إبليس"
+      },
+      "trame": {
+        "fr": "Iblis refusa de se prosterner. Il dit : « Je suis meilleur que lui : moi, Tu m'as créé de feu, et lui d'argile. » Allah lui accorda un délai jusqu'au Jour dernier. Iblis jura alors d'égarer les hommes. Par ruse, il fit tomber Adam et son épouse. Aussitôt, tous deux implorèrent : « Seigneur, nous nous sommes fait du tort à nous-mêmes. »",
+        "en": "Iblis refused to prostrate. He said: “I am better than him: You created me from fire, and him from clay.” Allah granted him respite until the Last Day. Iblis then swore to lead people astray. By trickery, he made Adam and his wife fall. At once, they both begged: “Our Lord, we have wronged ourselves.”",
+        "ar": "أبى إبليس أن يسجد. قال: أنا خير منه، خلقتني من نار وخلقته من طين. فأنظره الله إلى يوم القيامة. فأقسم إبليس أن يغوي الناس. وبمكره أوقع آدم وزوجه. فقالا في الحال: ربنا ظلمنا أنفسنا."
+      },
+      "verses": [
+        {
+          "surah": 7,
+          "from": 11,
+          "to": 25
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'argile et le délai",
+        "en": "The clay and the respite",
+        "ar": "الطين والإمهال"
+      },
+      "trame": {
+        "fr": "Allah créa l'homme d'une argile venue d'une boue façonnée. Quand Iblis refusa de se prosterner, il fut chassé. Il demanda un délai jusqu'au Jour connu, et Allah le lui accorda. Mais Allah lui dit : « Tu n'auras aucun pouvoir sur Mes serviteurs sincères. »",
+        "en": "Allah created man from clay taken from moulded mud. When Iblis refused to prostrate, he was cast out. He asked for respite until the appointed Day, and Allah granted it. But Allah told him: “You will have no power over My sincere servants.”",
+        "ar": "خلق الله الإنسان من صلصال من حمإ مسنون. فلما أبى إبليس السجود، طُرد. فطلب النظرة إلى يوم معلوم، فأعطاه الله ذلك. لكن الله قال له: ليس لك على عبادي المخلصين سلطان."
+      },
+      "verses": [
+        {
+          "surah": 15,
+          "from": 26,
+          "to": 44
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le serment d'Iblis",
+        "en": "The oath of Iblis",
+        "ar": "قسم إبليس"
+      },
+      "trame": {
+        "fr": "Allah créa Adam de Ses deux mains, et les anges se prosternèrent. Iblis, lui, se gonfla d'orgueil et fut banni. Il jura : « Je séduirai tous les hommes, sauf Tes serviteurs sincères. » Alors Allah décida : l'Enfer sera rempli de lui et de tous ceux qui le suivront.",
+        "en": "Allah created Adam with His two hands, and the angels prostrated. But Iblis swelled with pride and was banished. He swore: “I will lead all people astray, except Your sincere servants.” So Allah decreed: Hell will be filled with him and all who follow him.",
+        "ar": "خلق الله آدم بيديه، فسجد الملائكة. أما إبليس فاستكبر فطُرد. فأقسم: لأغوينّ الناس أجمعين إلا عبادك المخلصين. فقضى الله: لأملأنّ جهنم منه وممّن تبعه."
+      },
+      "verses": [
+        {
+          "surah": 38,
+          "from": 71,
+          "to": 85
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le pacte oublié",
+        "en": "The forgotten covenant",
+        "ar": "العهد المنسي"
+      },
+      "trame": {
+        "fr": "Allah avait fait une recommandation à Adam, mais il l'oublia. Allah l'avait pourtant prévenu : « Iblis est ton ennemi et celui de ton épouse. » Le Diable lui murmura : « Veux-tu l'arbre de l'éternité ? » Adam céda. Puis son Seigneur le choisit, accepta son repentir et le guida.",
+        "en": "Allah had given Adam an instruction, but he forgot it. Yet Allah had warned him: “Iblis is an enemy to you and to your wife.” The Devil whispered to him: “Shall I show you the tree of eternity?” Adam gave in. Then his Lord chose him, accepted his repentance and guided him.",
+        "ar": "كان الله قد عهد إلى آدم، فنسي. وقد حذّره الله: إن إبليس عدو لك ولزوجك. فوسوس له الشيطان: هل أدلّك على شجرة الخلد؟ فاستجاب آدم. ثم اجتباه ربه، فتاب عليه وهداه."
+      },
+      "verses": [
+        {
+          "surah": 20,
+          "from": 115,
+          "to": 123
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les deux fils d'Adam",
+        "en": "The two sons of Adam",
+        "ar": "ابنا آدم"
+      },
+      "trame": {
+        "fr": "Les deux fils d'Adam offrirent chacun un sacrifice. Celui de l'un fut accepté, pas celui de l'autre. Par jalousie, le premier tua son frère. Puis il ne sut quoi faire du corps. Allah envoya un corbeau qui gratta la terre, pour lui montrer comment enterrer son frère. Il resta rongé par le regret.",
+        "en": "The two sons of Adam each offered a sacrifice. One was accepted, the other was not. Out of jealousy, the first killed his brother. Then he did not know what to do with the body. Allah sent a crow that scratched the ground, to show him how to bury his brother. He was left full of regret.",
+        "ar": "قرّب ابنا آدم قربانا، فتُقبّل من أحدهما ولم يُتقبّل من الآخر. فقتل الأول أخاه حسدا. ثم لم يدرِ ماذا يصنع بالجثة. فبعث الله غرابا يبحث في الأرض، ليريه كيف يواري أخاه. فأصبح من النادمين."
+      },
+      "verses": [
+        {
+          "surah": 5,
+          "from": 27,
+          "to": 31
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Au premier ciel",
+        "en": "At the nearest heaven",
+        "ar": "في السماء الدنيا"
+      },
+      "trame": {
+        "fr": "La sunna nous donne des nouvelles d'Adam longtemps après sa mort. Pendant le voyage nocturne, le Prophète Muhammad ﷺ le rencontra au ciel le plus proche, entouré des âmes de ses enfants. Quand Adam regardait à sa droite, vers les gens du Paradis, il souriait. Quand il regardait à sa gauche, vers les gens du Feu, il pleurait. Il accueillit le Prophète ﷺ ainsi : « Bienvenue, ô prophète vertueux, ô fils vertueux. »",
+        "en": "The sunnah gives us news of Adam long after his death. During the night journey, the Prophet Muhammad ﷺ met him in the nearest heaven, surrounded by the souls of his children. When Adam looked to his right, toward the people of Paradise, he smiled. When he looked to his left, toward the people of the Fire, he wept. He welcomed the Prophet ﷺ with these words: “Welcome, O righteous prophet, O righteous son.”",
+        "ar": "تعطينا السنة خبر آدم بعد موته بزمن طويل. في رحلة الإسراء، لقيه النبي محمد ﷺ في السماء الدنيا، وحوله أرواح بنيه. إذا نظر آدم عن يمينه إلى أهل الجنة ابتسم، وإذا نظر عن شماله إلى أهل النار بكى. واستقبل النبي ﷺ قائلا: مرحبا بالنبي الصالح والابن الصالح."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 8,
+          "number": 349,
+          "label": "Sahih al-Bukhari 349"
+        }
+      ]
+    }
+  ]
+}

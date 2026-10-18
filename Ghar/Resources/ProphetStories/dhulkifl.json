@@ -1,0 +1,33 @@
+{
+  "id": "dhulkifl",
+  "order": 16,
+  "name": "Dhul-Kifl",
+  "arabicName": "ذو الكفل",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "Parmi les endurants",
+        "en": "Among the steadfast",
+        "ar": "من الصابرين"
+      },
+      "trame": {
+        "fr": "Le Coran cite Dhul-Kifl deux fois, aux côtés d'Ismail et d'Idris. Il était parmi les patients. Allah les a fait entrer dans Sa miséricorde, car ils étaient parmi les meilleurs.",
+        "en": "The Quran names Dhul-Kifl twice, alongside Ismail and Idris. He was among the patient. Allah brought them into His mercy, for they were among the best.",
+        "ar": "يذكر القرآن ذا الكفل مرتين، مع إسماعيل وإدريس. كان من الصابرين. أدخلهم الله في رحمته، لأنهم من الصالحين."
+      },
+      "verses": [
+        {
+          "surah": 21,
+          "from": 85,
+          "to": 86
+        },
+        {
+          "surah": 38,
+          "from": 48,
+          "to": 48
+        }
+      ]
+    }
+  ]
+}

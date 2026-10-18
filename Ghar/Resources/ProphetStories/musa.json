@@ -1,0 +1,331 @@
+{
+  "id": "musa",
+  "order": 14,
+  "name": "Musa",
+  "arabicName": "موسى",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "L'enfant sur le fleuve",
+        "en": "The child on the river",
+        "ar": "الرضيع في اليم"
+      },
+      "trame": {
+        "fr": "Pharaon opprimait les fils d'Israël et tuait leurs garçons. Allah inspira à la mère de Musa de mettre son bébé dans le fleuve, sans peur. Le courant le porta jusqu'au palais. C'est la femme de Pharaon qui obtint qu'on l'épargne : le Coran la donnera en exemple aux croyants, et la sunna la nomme Asiya. Le bébé refusa toutes les nourrices. Sa sœur, qui le suivait de loin, guida alors la famille vers sa propre mère.",
+        "en": "Pharaoh oppressed the children of Israel and killed their boys. Allah inspired Musa's mother to place her baby in the river, without fear. The current carried him to the palace. It was Pharaoh's wife who had him spared: the Quran will hold her up as an example for the believers, and the sunnah names her Asiya. The baby refused every wet nurse. His sister, following from afar, then guided the family to his own mother.",
+        "ar": "كان فرعون يستضعف بني إسرائيل ويقتل أبناءهم. فأوحى الله إلى أم موسى أن تُلقي رضيعها في اليم دون خوف. فحمله التيار إلى القصر. وامرأة فرعون هي التي قالت لا تقتلوه: سيضربها القرآن مثلا للمؤمنين، وتسميها السنة آسية. ورفض الرضيع كل المراضع. فدلّت أخته، التي تتبعه من بعيد، الأسرة على أمه."
+      },
+      "verses": [
+        {
+          "surah": 28,
+          "from": 1,
+          "to": 13
+        },
+        {
+          "surah": 66,
+          "from": 11,
+          "to": 11
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3411,
+          "label": "Sahih al-Bukhari 3411"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La fuite à Madyan",
+        "en": "The flight to Madyan",
+        "ar": "الفرار إلى مدين"
+      },
+      "trame": {
+        "fr": "Devenu adulte, Musa frappa un Égyptien pour défendre un homme de son peuple, et l'Égyptien mourut. Musa regretta aussitôt et demanda pardon à Allah. Menacé de mort, il s'enfuit vers Madyan. Là, il aida deux femmes à abreuver leur troupeau. Leur père l'accueillit, et lui donna l'une d'elles en mariage, en échange de huit à dix ans de travail.",
+        "en": "As a grown man, Musa struck an Egyptian to defend one of his own people, and the Egyptian died. Musa regretted it at once and asked Allah's forgiveness. Threatened with death, he fled to Madyan. There, he helped two women water their flock. Their father took him in, and gave him one of them in marriage, in exchange for eight to ten years of work.",
+        "ar": "لما كبر موسى، وكز مصريا دفاعا عن رجل من قومه، فمات المصري. فندم موسى في الحال واستغفر الله. وإذ هُدّد بالقتل، فرّ إلى مدين. فسقى هناك لامرأتين غنمهما. فآواه أبوهما، وزوّجه إحداهما، على أن يعمل ثماني إلى عشر سنين."
+      },
+      "verses": [
+        {
+          "surah": 28,
+          "from": 14,
+          "to": 28
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La vallée sacrée de Tuwa",
+        "en": "The sacred valley of Tuwa",
+        "ar": "الوادي المقدس طوى"
+      },
+      "trame": {
+        "fr": "Une nuit, Musa vit un feu au loin et s'en approcha. Là, dans la vallée sacrée, il entendit l'appel d'Allah : « Retire tes sandales. » Allah lui donna deux signes : son bâton devint un serpent, et sa main sortit toute blanche, sans maladie. Puis vint la mission : « Va vers Pharaon, il s'est rebellé. » Musa pria : « Seigneur, ouvre ma poitrine, et soutiens-moi par mon frère Harun. »",
+        "en": "One night, Musa saw a fire in the distance and drew near. There, in the sacred valley, he heard Allah's call: “Take off your sandals.” Allah gave him two signs: his staff became a serpent, and his hand came out shining white, with no illness. Then came the mission: “Go to Pharaoh, he has rebelled.” Musa prayed: “My Lord, open my chest, and support me through my brother Harun.”",
+        "ar": "ذات ليلة رأى موسى نارا من بعيد فاقترب. فسمع هناك، في الوادي المقدس، نداء الله: اخلع نعليك. وأعطاه الله آيتين: صارت عصاه حية، وخرجت يده بيضاء من غير سوء. ثم جاءت المهمة: اذهب إلى فرعون، إنه طغى. فدعا موسى: ربّ اشرح لي صدري، وأعنّي بأخي هارون."
+      },
+      "verses": [
+        {
+          "surah": 20,
+          "from": 9,
+          "to": 48
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les magiciens",
+        "en": "The magicians",
+        "ar": "السحرة"
+      },
+      "trame": {
+        "fr": "Musa se présenta devant Pharaon et annonça le Seigneur des cieux et de la terre. Pharaon le défia et réunit ses magiciens. Ceux-ci jetèrent leurs cordes et leurs bâtons, qui semblèrent ramper. Mais Musa jeta son bâton, qui avala toutes leurs illusions. Alors les magiciens tombèrent prosternés et dirent : « Nous croyons au Seigneur de Musa et de Harun. »",
+        "en": "Musa stood before Pharaoh and proclaimed the Lord of the heavens and the earth. Pharaoh challenged him and gathered his magicians. They threw their ropes and staffs, which seemed to crawl. But Musa threw his staff, which swallowed all their illusions. Then the magicians fell down in prostration and said: “We believe in the Lord of Musa and Harun.”",
+        "ar": "وقف موسى أمام فرعون وأعلن رب السماوات والأرض. فتحدّاه فرعون وجمع سحرته. فألقوا حبالهم وعصيّهم، فخُيّل أنها تسعى. فألقى موسى عصاه، فابتلعت كل ما صنعوا. فخرّ السحرة ساجدين وقالوا: آمنا برب موسى وهارون."
+      },
+      "verses": [
+        {
+          "surah": 26,
+          "from": 10,
+          "to": 51
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les signes détaillés",
+        "en": "The detailed signs",
+        "ar": "الآيات المفصلات"
+      },
+      "trame": {
+        "fr": "Allah envoya des signes clairs, l'un après l'autre : l'inondation, les sauterelles, les poux, les grenouilles, et le sang. À chaque fois, Pharaon promettait de croire, puis reniait sa parole. Finalement, le peuple qui était opprimé hérita des terres bénies.",
+        "en": "Allah sent clear signs, one after another: the flood, the locusts, the lice, the frogs, and the blood. Each time, Pharaoh promised to believe, then broke his word. In the end, the people who had been oppressed inherited the blessed lands.",
+        "ar": "أرسل الله آيات واضحة، واحدة بعد أخرى: الطوفان والجراد والقمل والضفادع والدم. وفي كل مرة كان فرعون يعد بالإيمان، ثم ينكث. وفي النهاية ورث القوم المستضعفون الأرض المباركة."
+      },
+      "verses": [
+        {
+          "surah": 7,
+          "from": 103,
+          "to": 137
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La mer fendue",
+        "en": "The sea split open",
+        "ar": "انفلاق البحر"
+      },
+      "trame": {
+        "fr": "Allah ordonna à Musa : « Pars de nuit avec Mes serviteurs. » Au lever du soleil, les deux armées se virent. Les compagnons de Musa s'écrièrent : « Nous allons être rattrapés ! » Mais Musa répondit avec calme : « Non, mon Seigneur est avec moi, Il me guidera. » Alors il frappa la mer, qui s'ouvrit : chaque côté se dressa comme une immense montagne.",
+        "en": "Allah commanded Musa: “Set out by night with My servants.” At sunrise, the two armies saw each other. Musa's companions cried out: “We are about to be caught!” But Musa answered calmly: “No, my Lord is with me, He will guide me.” Then he struck the sea, and it opened: each side rose like a great mountain.",
+        "ar": "أمر الله موسى: أسرِ بعبادي ليلا. عند شروق الشمس تراءى الجمعان. فصاح أصحاب موسى: إنا لمدركون! فأجاب موسى بهدوء: كلا، إن معي ربي سيهدين. فضرب البحر، فانفلق: فصار كل جانب كالطود العظيم."
+      },
+      "verses": [
+        {
+          "surah": 26,
+          "from": 52,
+          "to": 68
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le corps de Pharaon",
+        "en": "The body of Pharaoh",
+        "ar": "بدن فرعون"
+      },
+      "trame": {
+        "fr": "Quand l'eau l'engloutit, Pharaon cria : « Je crois ! » Mais il était trop tard. Il lui fut répondu : « Maintenant ? Alors que tu as désobéi tout ce temps ? Aujourd'hui, Nous sauverons ton corps, pour qu'il soit un signe pour ceux qui viendront après toi. »",
+        "en": "As the water swallowed him, Pharaoh cried out: “I believe!” But it was too late. He was answered: “Now? After you disobeyed all this time? Today, We will save your body, so it may be a sign for those who come after you.”",
+        "ar": "لما أدركه الغرق، صاح فرعون: آمنت! لكن فات الأوان. فقيل له: آلآن؟ وقد عصيت طوال الوقت؟ اليوم ننجّيك ببدنك، لتكون لمن خلفك آية."
+      },
+      "verses": [
+        {
+          "surah": 10,
+          "from": 90,
+          "to": 92
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le veau d'or",
+        "en": "The golden calf",
+        "ar": "العجل"
+      },
+      "trame": {
+        "fr": "Pendant que Musa était parti recevoir les Tables, un homme nommé le Samiri fabriqua un veau d'or qui semblait mugir. Le peuple se mit à l'adorer. Musa revint en colère et reprocha à son frère Harun de ne pas les avoir arrêtés. Harun s'expliqua. Puis Musa fit brûler le veau et le dispersa dans la mer, en disant : « Votre seul Dieu est Allah. »",
+        "en": "While Musa was away receiving the Tablets, a man called the Samiri made a golden calf that seemed to low. The people began to worship it. Musa returned in anger and blamed his brother Harun for not stopping them. Harun explained. Then Musa burned the calf and scattered it in the sea, saying: “Your only God is Allah.”",
+        "ar": "بينما موسى غائب يتلقّى الألواح، صنع رجل يُدعى السامري عجلا من ذهب له خوار. فعبده القوم. فرجع موسى غاضبا، وعاتب أخاه هارون لأنه لم يمنعهم. فاعتذر هارون. ثم أحرق موسى العجل ونسفه في البحر، وقال: إنما إلهكم الله."
+      },
+      "verses": [
+        {
+          "surah": 20,
+          "from": 83,
+          "to": 98
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le rendez-vous et les Tables",
+        "en": "The appointment and the Tablets",
+        "ar": "الميقات والألواح"
+      },
+      "trame": {
+        "fr": "Allah donna rendez-vous à Musa pour trente nuits, puis les compléta par dix. Là, Musa demanda : « Seigneur, montre-Toi à moi. » Allah répondit : « Tu ne Me verras pas. Mais regarde la montagne. » La montagne fut réduite en poussière, et Musa tomba évanoui. En revenant à lui, il se repentit. Puis Allah lui donna les Tables, remplies de conseils et d'explications sur toute chose.",
+        "en": "Allah appointed thirty nights for Musa, then completed them with ten more. There, Musa asked: “My Lord, show Yourself to me.” Allah answered: “You will not see Me. But look at the mountain.” The mountain was crushed to dust, and Musa fell unconscious. When he came to, he repented. Then Allah gave him the Tablets, filled with guidance and an explanation of all things.",
+        "ar": "واعد الله موسى ثلاثين ليلة، ثم أتمّها بعشر. فسأل موسى هناك: ربّ أرني أنظر إليك. فأجاب الله: لن تراني. ولكن انظر إلى الجبل. فجُعل الجبل دكا، وخرّ موسى مغشيا عليه. فلما أفاق تاب. ثم آتاه الله الألواح، فيها موعظة وتفصيل لكل شيء."
+      },
+      "verses": [
+        {
+          "surah": 7,
+          "from": 142,
+          "to": 145
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le serviteur au savoir",
+        "en": "The servant with knowledge",
+        "ar": "العبد ذو العلم"
+      },
+      "trame": {
+        "fr": "Au confluent des deux mers, Musa rencontra un serviteur à qui Allah avait donné une science particulière. Musa voulut le suivre pour apprendre, à condition de ne poser aucune question. Mais il ne put se retenir : le serviteur troua un bateau, ôta la vie à un jeune garçon, puis redressa un mur sans salaire. À la fin, le serviteur lui expliqua le sens caché de chaque acte, que Musa n'avait pas pu supporter.",
+        "en": "At the meeting of the two seas, Musa met a servant to whom Allah had given special knowledge. Musa wished to follow him to learn, on the condition that he ask no questions. But he could not hold back: the servant made a hole in a boat, took a young boy's life, then rebuilt a wall for no pay. In the end, the servant explained the hidden meaning of each act, which Musa had not been able to bear.",
+        "ar": "عند مجمع البحرين، لقي موسى عبدا آتاه الله علما خاصا. فأراد موسى أن يتبعه ليتعلّم، على ألا يسأل عن شيء. لكنه لم يصبر: خرق العبد سفينة، وقتل غلاما، ثم أقام جدارا بلا أجر. وفي النهاية، شرح له العبد المعنى الخفي لكل فعل، الذي لم يستطع موسى عليه صبرا."
+      },
+      "verses": [
+        {
+          "surah": 18,
+          "from": 60,
+          "to": 82
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3401,
+          "label": "Sahih al-Bukhari 3401"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le récit t'est-il parvenu ?",
+        "en": "Has the story reached you?",
+        "ar": "هل أتاك حديث موسى؟"
+      },
+      "trame": {
+        "fr": "La sourate An-Nazi'at résume toute l'histoire en peu de versets. L'appel dans la vallée sacrée de Tuwa. L'ordre d'aller vers Pharaon, qui s'était rebellé. Le grand signe montré, puis le refus. Alors Pharaon rassembla son peuple et osa dire : « C'est moi votre seigneur, le très haut ! » Allah le saisit d'un châtiment exemplaire, dans cette vie et dans l'autre. Il y a là, dit le Coran, une leçon pour celui qui craint Allah.",
+        "en": "The Surah of An-Nazi'at sums up the whole story in a few verses. The call in the sacred valley of Tuwa. The order to go to Pharaoh, who had rebelled. The great sign shown, then the denial. So Pharaoh gathered his people and dared to say: “I am your lord, the most high!” Allah seized him with an exemplary punishment, in this life and the next. In this, says the Quran, is a lesson for the one who fears Allah.",
+        "ar": "تلخّص سورة النازعات القصة كلها في آيات قليلة. النداء في الوادي المقدس طوى. والأمر بالذهاب إلى فرعون، وقد طغى. والآية الكبرى، ثم التكذيب. فجمع فرعون قومه وتجرّأ فقال: أنا ربكم الأعلى! فأخذه الله نكال الآخرة والأولى. وفي ذلك، يقول القرآن، عبرة لمن يخشى."
+      },
+      "verses": [
+        {
+          "surah": 79,
+          "from": 15,
+          "to": 26
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La vache",
+        "en": "The cow",
+        "ar": "البقرة"
+      },
+      "trame": {
+        "fr": "C'est l'épisode qui donne son nom à la plus longue sourate du Coran. Musa transmit un ordre simple : « Allah vous ordonne de sacrifier une vache. » Mais le peuple discuta, crut à une moquerie, et demanda détail sur détail : sa couleur, son âge, son usage. Ils compliquèrent ce qui était facile. Ils finirent par la sacrifier, de justesse. Alors, avec un morceau de la vache, un mort revint à la vie pour désigner son meurtrier. Ainsi Allah rend la vie aux morts et montre Ses signes, pour que les gens réfléchissent.",
+        "en": "This is the episode that gives its name to the longest surah of the Quran. Musa passed on a simple order: “Allah commands you to sacrifice a cow.” But the people argued, thought it a joke, and asked detail after detail: its colour, its age, its use. They complicated what was easy. They finally sacrificed it, only just. Then, with a piece of the cow, a dead man came back to life to name his killer. So Allah gives life to the dead and shows His signs, that people may reflect.",
+        "ar": "هذه القصة التي سُميت بها أطول سور القرآن. بلّغ موسى أمرا بسيطا: إن الله يأمركم أن تذبحوا بقرة. لكن القوم جادلوا، وظنوها هزءا، وسألوا تفصيلا بعد تفصيل: لونها وسنّها وعملها. فعقّدوا ما كان يسيرا. ثم ذبحوها بالكاد. فبجزء منها عاد ميت إلى الحياة ليدلّ على قاتله. هكذا يحيي الله الموتى ويريكم آياته لعلكم تعقلون."
+      },
+      "verses": [
+        {
+          "surah": 2,
+          "from": 67,
+          "to": 73
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La terre sainte",
+        "en": "The holy land",
+        "ar": "الأرض المقدسة"
+      },
+      "trame": {
+        "fr": "Musa dit à son peuple : « Entrez dans la terre sainte qu'Allah vous a promise, et ne reculez pas. » Mais ils répondirent : « Il y a là un peuple de géants. Va donc, toi et ton Seigneur, combattez, nous restons ici. » Deux hommes pieux tentèrent de les raisonner, en vain. Alors cette terre leur fut interdite : ils errèrent pendant quarante ans. La sunna raconte qu'à la fin de sa vie, Musa demanda à Allah de le rapprocher de la terre sainte, à un jet de pierre.",
+        "en": "Musa said to his people: “Enter the holy land Allah has promised you, and do not turn back.” But they answered: “There is a people of giants there. Go then, you and your Lord, and fight; we will stay here.” Two God-fearing men tried to reason with them, in vain. So that land was forbidden to them: they wandered for forty years. The sunnah tells that near the end of his life, Musa asked Allah to bring him close to the holy land, a stone's throw away.",
+        "ar": "قال موسى لقومه: ادخلوا الأرض المقدسة التي وعدكم الله، ولا ترتدّوا. فقالوا: إن فيها قوما جبارين. فاذهب أنت وربك فقاتلا، إنا هاهنا قاعدون. وحاول رجلان يخافان الله إقناعهم، دون جدوى. فحُرّمت عليهم الأرض: تاهوا أربعين سنة. وتروي السنة أن موسى، قرب نهاية حياته، سأل الله أن يدنيه من الأرض المقدسة رمية بحجر."
+      },
+      "verses": [
+        {
+          "surah": 5,
+          "from": 20,
+          "to": 26
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3407,
+          "label": "Sahih al-Bukhari 3407"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Qarun",
+        "en": "Qarun",
+        "ar": "قارون"
+      },
+      "trame": {
+        "fr": "Qarun était du peuple de Musa, et il possédait des trésors immenses : les clefs seules étaient si lourdes qu'il fallait un groupe d'hommes forts pour les porter. Les siens l'avertirent : « Ne sois pas orgueilleux. Cherche l'au-delà avec ce qu'Allah t'a donné, sans oublier ta part ici-bas. » Mais il répondit : « Je n'ai eu tout cela que grâce à mon savoir. » Alors Allah l'engloutit sous la terre, lui et sa maison. Et ceux qui, la veille, enviaient sa place, comprirent : c'est Allah qui donne et qui retient à qui Il veut.",
+        "en": "Qarun was of Musa's people, and he owned vast treasures: the keys alone were so heavy that a band of strong men was needed to carry them. His people warned him: “Do not be proud. Seek the Hereafter with what Allah has given you, without forgetting your share in this world.” But he answered: “I gained all this only through my own knowledge.” So Allah made the earth swallow him and his house. And those who, the day before, envied his place, understood: it is Allah who gives and withholds from whom He wills.",
+        "ar": "كان قارون من قوم موسى، ويملك كنوزا هائلة: كانت مفاتيحه وحدها ثقيلة، يحملها جماعة من الأقوياء. فنصحه قومه: لا تفرح ولا تستكبر. وابتغِ الآخرة فيما آتاك الله، ولا تنسَ نصيبك من الدنيا. فأجاب: إنما أوتيته على علم عندي. فخسف الله به وبداره الأرض. وأدرك الذين تمنوا مكانه بالأمس: أن الله يبسط الرزق لمن يشاء ويقدر."
+      },
+      "verses": [
+        {
+          "surah": 28,
+          "from": 76,
+          "to": 82
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'innocenté",
+        "en": "The one proven innocent",
+        "ar": "المبرأ"
+      },
+      "trame": {
+        "fr": "Le Coran met en garde les croyants : « Ne soyez pas comme ceux qui ont blessé Musa. » Allah l'a lavé de leurs accusations, car il était honorable auprès de Lui. La sunna raconte l'histoire : Musa était très pudique et ne se dénudait jamais. Certains l'accusèrent alors de cacher un défaut. Un jour qu'il se lavait seul, la pierre sur laquelle il avait posé ses vêtements s'enfuit avec eux. Les fils d'Israël le virent : il était l'un des plus beaux de la création d'Allah, sans aucun des défauts qu'ils imaginaient.",
+        "en": "The Quran warns the believers: “Do not be like those who hurt Musa.” Allah cleared him of their accusations, for he was honourable in His sight. The sunnah tells the story: Musa was very modest and never uncovered himself. Some then accused him of hiding a flaw. One day, as he bathed alone, the stone on which he had placed his clothes ran off with them. The children of Israel saw him: he was one of the most beautiful of Allah's creation, with none of the defects they imagined.",
+        "ar": "يحذّر القرآن المؤمنين: لا تكونوا كالذين آذوا موسى. فبرّأه الله مما قالوا، فقد كان عنده وجيها. وتروي السنة القصة: كان موسى شديد الحياء لا يكشف جسده أبدا. فاتهمه بعضهم بأنه يستر عيبا. وذات يوم اغتسل وحده، ففرّ الحجر الذي وضع عليه ثيابه بها. فرآه بنو إسرائيل: كان من أجمل خلق الله، ليس فيه شيء مما تخيّلوا."
+      },
+      "verses": [
+        {
+          "surah": 33,
+          "from": 69,
+          "to": 69
+        }
+      ],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 60,
+          "number": 3404,
+          "label": "Sahih al-Bukhari 3404"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "yahya",
+  "order": 23,
+  "name": "Yahya",
+  "arabicName": "يحيى",
+  "reviewed": false,
+  "chapters": [
+    {
+      "title": {
+        "fr": "La sagesse dès l'enfance",
+        "en": "Wisdom from childhood",
+        "ar": "الحكمة صبيا"
+      },
+      "trame": {
+        "fr": "Allah dit à Yahya : « Tiens fermement au Livre. » Il lui donna la sagesse dès l'enfance, avec la douceur et la pureté du cœur. Yahya était bon envers ses parents, ni violent ni désobéissant. Et la paix fut sur lui le jour de sa naissance.",
+        "en": "Allah said to Yahya: “Hold firmly to the Book.” He gave him wisdom while still a child, with tenderness and purity of heart. Yahya was kind to his parents, neither harsh nor disobedient. And peace was upon him the day he was born.",
+        "ar": "قال الله ليحيى: خذ الكتاب بقوة. وآتاه الحكمة صبيا، مع الحنان وطهارة القلب. كان يحيى بارا بوالديه، لم يكن جبارا عصيا. وكان السلام عليه يوم ولد."
+      },
+      "verses": [
+        {
+          "surah": 19,
+          "from": 12,
+          "to": 15
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'exaucement",
+        "en": "The answered prayer",
+        "ar": "الاستجابة"
+      },
+      "trame": {
+        "fr": "Pendant que Zakariyya priait, debout dans le sanctuaire, les anges l'appelèrent : « Allah t'annonce Yahya. Il confirmera une parole d'Allah. Il sera un chef, un homme chaste, un prophète parmi les gens de bien. » Le Coran rappelle l'invocation qui précéda ce don, et conclut : ils se hâtaient vers le bien, ils appelaient Allah par amour et par crainte, et ils étaient humbles devant Lui.",
+        "en": "As Zakariyya prayed, standing in the sanctuary, the angels called him: “Allah gives you the good news of Yahya. He will confirm a word from Allah. He will be a leader, a chaste man, a prophet among the righteous.” The Quran recalls the prayer that came before this gift, and concludes: they hastened to good deeds, they called upon Allah in love and fear, and they were humble before Him.",
+        "ar": "بينما زكريا يصلي قائما في المحراب، ناداه الملائكة: إن الله يبشّرك بيحيى. مصدّقا بكلمة من الله. سيدا وحصورا ونبيا من الصالحين. ويذكر القرآن الدعاء الذي سبق هذه الهبة، ويختم: كانوا يسارعون في الخيرات، ويدعون الله رغبا ورهبا، وكانوا له خاشعين."
+      },
+      "verses": [
+        {
+          "surah": 3,
+          "from": 39,
+          "to": 39
+        },
+        {
+          "surah": 21,
+          "from": 89,
+          "to": 90
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Salué lors de l'ascension",
+        "en": "Greeted during the ascension",
+        "ar": "التحية في المعراج"
+      },
+      "trame": {
+        "fr": "La sunna montre Yahya une dernière fois, aux côtés de son cousin Isa. Pendant le voyage nocturne, le Prophète Muhammad ﷺ les rencontra ensemble en montant vers les cieux. Ils l'accueillirent par ces mots : « Bienvenue, ô frère vertueux et prophète vertueux. »",
+        "en": "The sunnah shows Yahya one last time, beside his cousin Isa. During the night journey, the Prophet Muhammad ﷺ met them together as he rose through the heavens. They welcomed him with these words: “Welcome, O righteous brother and righteous prophet.”",
+        "ar": "تُظهر السنة يحيى مرة أخيرة، إلى جانب ابن خالته عيسى. في رحلة الإسراء، لقيهما النبي محمد ﷺ معا وهو يصعد عبر السماوات. فاستقبلاه بقولهما: مرحبا بالأخ الصالح والنبي الصالح."
+      },
+      "verses": [],
+      "hadiths": [
+        {
+          "collection": "bukhari",
+          "section": 59,
+          "number": 3207,
+          "label": "Sahih al-Bukhari 3207"
+        }
+      ]
+    }
+  ]
+}
